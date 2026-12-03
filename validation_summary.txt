@@ -1,0 +1,65 @@
+HR DATA CLEANING - VALIDATION SUMMARY
+============================================================
+Rows before cleaning : 1065
+Rows after cleaning  : 1000  (65 duplicates removed)
+Columns after        : 21 (incl. 2 derived + 2 imputation flags)
+
+CONSISTENCY CHECKS
+  [PASS] employee_id is unique
+  [PASS] no duplicate rows
+  [PASS] salary within 10,000-500,000
+  [PASS] performance_rating only 1-5 or blank
+  [PASS] engagement_score within 0-100
+  [PASS] absence_days within 0-60
+  [PASS] all hire_date <= reference date
+  [PASS] termination_date >= hire_date
+  [PASS] no Active/On Leave with termination date
+  [PASS] age between 18 and 70
+  [PASS] only 6 canonical departments (+blank)
+  [PASS] only canonical gender labels
+  [PASS] dates are datetime type
+  [PASS] all emails valid or blank
+
+REMAINING MISSING VALUES (intentional)
+  email                  80  (8.0%)
+  date_of_birth          30  (3.0%)
+  hire_date              20  (2.0%)
+  termination_date      851  (85.1%)
+  performance_rating     99  (9.9%)
+  age                    30  (3.0%)
+  tenure_years           20  (2.0%)
+
+NUMERIC SUMMARY
+          salary  bonus_pct  performance_rating  engagement_score  absence_days     age  tenure_years
+count    1000.00    1000.00              901.00           1000.00       1000.00  970.00        980.00
+mean    63094.25       8.39                3.40             71.92          5.88   47.59          9.24
+std     20524.46       4.71                0.95             11.01          5.80   10.82          6.03
+min     30000.00       0.00                1.00             41.00          0.00   28.60          0.10
+25%     47500.00       5.00                3.00             65.00          2.00   38.12          4.19
+50%     61000.00       8.00                3.00             72.00          4.00   48.20          8.52
+75%     76250.00      12.00                4.00             79.00          8.00   56.88         13.70
+max    129000.00      15.00                5.00            100.00         40.00   66.80         21.84
+
+HEADCOUNT BY DEPARTMENT
+department
+Finance            177
+Marketing          176
+Human Resources    170
+IT Support         169
+Engineering        155
+Sales              153
+
+EMPLOYMENT STATUS
+employment_status
+Active        799
+Terminated    157
+On Leave       44
+
+AVERAGE SALARY BY DEPARTMENT
+department
+Engineering        84513
+Finance            67948
+Human Resources    50553
+IT Support         56593
+Marketing          59355
+Sales              61198

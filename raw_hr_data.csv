@@ -1,0 +1,1066 @@
+employee_id,first_name,last_name,email,gender,date_of_birth,hire_date,termination_date,department,job_title,employment_status,location,salary,bonus_pct,performance_rating,engagement_score,absence_days
+E0032,Anjali,Verma,anjali.verma32@acmecorp.com,non binary,"May 21, 1981",12/04/2016,2022-04-26,Human Resources,Recruiter,terminated,Lucknow,42500,5,3,67,4
+E0833,Manish,gupta ,john.doe@,Male,09/01/1995,"October 04, 2026",,Engineering,QA Analyst,Active,Hyderabad,"Rs. 63,000",0,Good,64,8
+E0414,Olivia,Brown,olivia.brown414@acmecorp.com,Male,"May 11, 1978","August 21, 2020",,Engineering,Software Engineer,Active,Mumbai,120000,8,NULL,89,3
+E0654,  RITU,khan ,RITU.KHAN654@ACMECORP.COM,Male,22-Feb-1977,05-Sep-2016,,human resources,Recruiter,On Leave,Hyderabad,"Rs. 43,500",5,Excellent,-,2
+E0875,Kavya,Singh,kavya.singh875@acmecorp.com,m ,11/06/1986,"April 04, 2006",,Finance,Financial Analyst,Active,Bengaluru,52500,10,2,83,14
+E0623,Amit,Patel,amit.patel623@acmecorp.com,m ,16-Jul-1964,2021-04-07,,Marketing,Marketing Executive,Active,Pune,61500,5,3,83,3
+E0583,  MEERA,Iyer,meera.iyer583@acmecorp.com,Female,06-Dec-1975,17/04/2012,,Engineering,Senior Engineer,Active,Bengaluru,46000,12,2,58,0
+E0582,Karan,taylor ,karan.taylor582@acmecorp.com,Female,09-Jun-1965,"November 16, 2012",2026-07-16,Human Resources,HR Manager,TERMINATED ,Pune,35000,12,2.0,73,11
+E0087,  POOJA,Singh,pooja.singh87@acmecorp.com,Female,12-Jun-1986,"January 19, 2022",,Sales,Sales Manager,Active,Mumbai,50500,5,3,82,-
+E0412,Ananya,Gupta,ananya.gupta412@acmecorp.com,Male,"November 03, 1976",11-Aug-2008,,Sales,Sales Executive,Active,Hyderabad,79000,10,2.0,59,1
+E0114,Priya,Mishra,priya.mishra114@acmecorp.com,Female,1995-07-18,"December 10, 2016",,Finance,Finance Manager,Active,Hyderabad,97000,8,?,NaN,7
+E0524,  NEHA,Nair,NEHA.NAIR524@ACMECORP.COM,m ,"March 20, 1960",2028-06-07,,fin.,Accountant,Active,Mumbai,59500,5,Below Average,68,0
+E0665,Priya,Khan,,F,1983-05-10,15-Jun-2007,,IT Support,Support Engineer,Active,Bengaluru,5,15,3,74,1
+E0465,Rohan,Johnson,rohan.johnson465@acmecorp.com,male,1997-06-19,2026-07-14,, Human Resources ,HR Executive,active,Pune,51000,0,N/A,88,3
+E0307,Rahul,Reddy,rahul.reddy307@acmecorp.com,Male,1964-03-04,23-May-2018,,sales,Sales Manager,ACTIVE ,Bengaluru,39000,N/A,3,80,7
+E0522,Ritu,Gupta,ritu.gupta522@acmecorp.com,Female,27-May-1989,25-Aug-2012,,Engineering,QA Analyst,active,Mumbai,0,10,5,66,1
+E0901,Sneha,Smith,sneha.smith901@acmecorp.com,Male,"May 03, 1967",01-Nov-2020,,Finance,Financial Analyst,Active,Mumbai,56500,?,3,NULL,1
+E0558,Pooja,Patel,pooja.patel558@acmecorp.com,male,"June 24, 1960","July 11, 2009",24-Mar-2021,FINANCE,Financial Analyst,Terminated,Hyderabad,61000,12,3,80,4
+E0992,Ananya,patel ,ananya.patel992@acmecorp.com,female,1985-07-12,22-Mar-2016,,Human Resources,HR Manager,Active,Hyderabad,37500,15,Average,71,6
+E0627,  OLIVIA,srivastava ,@acmecorp.com,female,2031-05-01,2022-02-21,,Sale,Account Manager,ACTIVE ,Hyderabad,34000,12,3,81,3
+E0801,Anjali,Mishra,anjali.mishra801@acmecorp.com,Male,"January 05, 1984","May 26, 2011",, Engineering,QA Analyst,ACTIVE ,mumbai ,"Rs. 86,000",0,5,55,40
+E0324,Sneha,Yadav,sneha.yadav324@acmecorp.com,Female,1961-01-05,2024-01-18,,IT Support,Support Engineer,Active,Pune,"Rs. 63,000",5,4,79,8
+E0679,Liam,Wilson,liam.wilson679@acmecorp.com,Female,03-Oct-1972,"September 16, 2018",,Engineering,QA Analyst,Active,Hyderabad,50000,5,5,68,6
+E0508,Rajesh,Johnson,N/A,Male,09-Mar-1983,10-Jun-2023,,Sales,Sales Executive,Active,Lucknow,74000,8,4,51,0
+E0895,  OLIVIA,Verma,olivia.verma895@acmecorp.com,Male,02-Feb-1990,"January 26, 2026",,Sales,Sales Manager,Active,Hyderabad,86000.0,12,3,83,7
+E0446,Olivia,joshi ,olivia.joshi446@acmecorp.com,Female,"March 06, 1973","March 11, 2007",,Marketing,Marketing Executive,Active,NaN,,5,3,71,n/a
+E0334,Divya,Smith,divya.smith334@acmecorp.com,male,"March 10, 1985",NaN,,Engineering,Senior Engineer,Active,Bengaluru,114500,-,3.0,77,1
+E0261,  ANANYA,Smith,ananya.smith261@acmecorp.com,Female,04/03/1987,2013-07-15,,Finance,Finance Manager,Active,Bengaluru ,96500,5,,58,17
+E0654,  RITU,khan ,ritu.khan654@acmecorp.com,Male,22-Feb-1977,05-Sep-2016,,Human Resources,Recruiter,On Leave,Hyderabad,"Rs. 43,500",5,Excellent,-,2
+E0705,Noah,Iyer,noah.iyer705@acmecorp.com,Female,20/04/1996,03/04/2026,,IT  Support,IT Manager,Active,Lucknow,"Rs. 52,500",15,Excellent,44,7
+E0782,Aarav,Nair,aarav.nair782@acmecorp.com,Non-Binary,06-Sep-1966,2025-06-30,,Engineering,QA Analyst,Active,Lucknow,71500,10,5,74,27
+E0179,Rohan,Tiwari,rohan.tiwari179@acmecorp.com,Female,"October 13, 1965",2018-05-07,,IT Support,System Administrator,Active,Pune,57000,8,4,70,3
+E0850,Noah,Singh,noah.singh850@acmecorp.com,,06-Jan-1974,20-Jan-2021,,Finance,Accountant,Active,Bengaluru ,"Rs. 59,000",15,3,69,3
+E0328,Emma,Smith,emma.smith328@acmecorp.com,FEMALE,02-Nov-1968,2015-04-07,,Sales,Account Manager,Active,Pune,82000,8,2,77,6
+E0978,Manish,Singh,manish.singh978@acmecorp.com,Male,01/11/1960,2011-01-14,,IT Support,Support Engineer,Active,Bangalore,39500,15,3,85,8
+E0248,  OLIVIA,Taylor,sam smith@acmecorp.com,-,08-Mar-1972,30-Jan-2008,,Marketing,Brand Manager,Active,Bengaluru ,41000,15,Good,77,4
+E0774,Neha,iyer ,neha.iyer774@acmecorp.com,Female,"October 04, 1981",20-Jul-2016,,Engineering,Software Engineer,Active,Mumbai,66500,10,5,58,0
+E0591,Sanjay,Mishra,sanjay.mishra591@acmecorp.com,Non-Binary,"March 31, 1984",20/12/2025,,Finance,Financial Analyst,Active,Pune,90000,12,4,80,4
+E0732,Pooja,Smith,pooja.smith732@acmecorp.com,Male,1989-06-10,"December 21, 2013",31-Aug-2014,Marketing,Marketing Executive,Terminated,Hyderabad,44000,0,4,70,4
+E0108,  SNEHA,Mishra,sneha.mishra108@acmecorp.com,Female,1997-09-28,2025-12-19,,Human Resources,HR Executive,Active,Pune,71500,8,3,69,10
+E0657,Olivia,Singh,olivia.singh657@acmecorp.com,Male,29-Mar-1974,10-Jul-2006,,Marketing,Marketing Executive,Active,Delhi,35000,15,4.0,70,6
+E0860,Manish,Reddy,sam smith@acmecorp.com,F,23-Nov-1971,"January 25, 2006",,Engineering,Senior Engineer,ACTIVE ,Hyderabad,122500.0,15,4,66,4
+E0276,Ananya,taylor ,ananya.taylor276@acmecorp.com,Female,20-Jul-1978,"September 28, 2011",, Marketing ,Marketing Executive,Active,lucknow,64000,15,3,72,3
+E0742,  RAHUL,Brown,rahul.brown742@acmecorp.com,M,26-May-1990,13-Nov-2023,, Marketing ,Content Strategist,On Leave,Lucknow,83500,0,4,68,33
+E0714,Amit,Srivastava,amit.srivastava714@acmecorp.com,Female,1990-10-01,"February 10, 2022",,Marketing,Marketing Executive,Active,Pune,80500,0,2.0,70,9
+E0360,Ritu,Gupta,ritu.gupta360@acmecorp.com,FEMALE,1965-01-21,"May 29, 2010",,FINANCE,Financial Analyst,Active,Lucknow,94500,8,4,72,11
+E0855,  LIAM,Gupta,liam.gupta855@acmecorp.com,Female,"December 31, 1973",17/04/2018,,Eng,QA Analyst,Active,Lucknow,"Rs. 126,000",8,4,69,16
+E0382,Arjun,Khan,arjun.khan382@acmecorp.com,Male,1997-04-25,14-Aug-2022,10/03/2025,Fin.,Finance Manager,Active,Delhi,"Rs. 64,500",5,-,74,19
+E0612,Kavya,Mishra,kavya.mishra612@acmecorp.com,Male,n/a,"June 24, 2005",,Finance,Finance Manager,Active,Lucknow,35500,NULL,4,70,2
+E0910,Pooja,Mishra,pooja.mishra910@acmecorp.com,MALE,1967-04-23,2013-09-18,,Human Resources,HR Executive,Active,Bengaluru,56500,10,4,57,5
+E0089,Sneha,Sharma,sneha.sharma89@acmecorp.com,F,30-Aug-1965,"April 23, 2019",2024-11-22,Sales,Sales Manager,TERMINATED ,Bengaluru,91500,10,Excellent,NULL,4
+E0888,Ritu,joshi ,ritu.joshi888@acmecorp.com,male,1962-03-26,2013-12-30,,IT  Support,Support Engineer,Active,Mumbai,51500,5,Good,64,3
+E0293,Sneha,Singh,sneha.singh293@acmecorp.com,F,27/03/1990,2017-11-17,21-Dec-2019,Mktg,Brand Manager,Terminated,Delhi,42000,5,4,n/a,4
+E0297,Priya,khan ,priya.khan297@acmecorp.com,Male,11/04/1964,26-Jan-2025,,Sale,Sales Manager,Active,Pune,"80,000",12,Below Average,69,0
+E0526,Arjun,mishra ,arjun.mishra526@acmecorp.com,FEMALE,1988-12-15,19-Jul-2020,,human resources,HR Executive,active,Delhi,35000,8,3,75,13
+E0970,Aarav,Singh,aarav.singh970@acmecorp.com,Female,01/09/1993,2022-04-30,,Marketing,Marketing Executive,Active,Hyderabad,54000,5,Average,73,0
+E0071,Olivia,Brown,olivia.brown71@acmecorp.com,Male,NaN,10/04/2017,,Finance,Financial Analyst,Active,Mumbai,77500,5,4,92,6
+E0935,Pooja,Khan,pooja.khan935@acmecorp.com,m ,1995-08-05,28-Nov-2022,04-Oct-2025,finance,Accountant,Terminated,Lucknow,59500,0,3,66,
+E0366,Sanjay,Wilson,sanjay.wilson366@acmecorp.com,F,"December 19, 1970",08/12/2006,14-Aug-2009,Engineering,Software Engineer,Terminated,Mumbai,"59,500",15,1,73,1
+E0514,Olivia,Taylor,olivia.taylor514@acmecorp.com,Male,1992-04-23,2024-03-01,,hr,Recruiter,Active,DELHI,60000,8,3,59,9
+E0175,  LIAM,Iyer,liam.iyer175@acmecorp.com,NB,25/12/1988,03/11/2010,,H.R.,Recruiter,Active,Hyderabad,32000,12,4,65,0
+E0322,Sneha,Mishra,@acmecorp.com,Male,1978-08-29,25/08/2025,,human resources,HR Manager,on leave,Mumbai,53000,10,3,72,3
+E0761,  AARAV,Yadav,aarav.yadav761@acmecorp.com,Female,20-Nov-1970,24-Sep-2020,, Marketing ,Marketing Executive,Active,Mumbai,80500,0,3,100,3
+E0060,Sneha,Iyer,sneha.iyer60@acmecorp.com,male,"November 02, 1980",16-Feb-2006,,I.T. Support,IT Manager,Active,Bengaluru,58000,15,NULL,72,6
+E0262,RAJESH,Iyer,RAJESH.IYER262@ACMECORP.COM,NULL,"November 08, 1993",15-Mar-2025,06-Jul-2025,engineering,QA Analyst,Terminated,Mumbai,"80,500",0,2,92,2
+E0500,  ANJALI,Gupta,anjali.gupta500@acmecorp.com,M,"October 25, 1994","February 21, 2017",,Marketing,Marketing Executive,Active,Delhi,"61,000",15,3,85,7
+E0351,Noah,Khan,noah.khan351@acmecorp.com,Male,23/01/1988,24/11/2012,, Human Resources ,HR Manager,Active,Bangalore,37500,15,3,80,5
+E0343,Rahul,Khan,rahul.khan343@acmecorp.com,FEMALE,"December 14, 1965",2010-08-08,,Eng,QA Analyst,Active,Pune,81000,10,4,85,28
+E0024,Manish,Taylor,john.doe@,MALE,1984-03-09,20/12/2007,,Finance,Accountant,Active,Bengaluru,49500,10,3,67,1
+E0653,Vikram,Srivastava,vikram.srivastava653@acmecorp.com,Female,22/11/1984,2026-04-16,,Finance,Accountant,Active,Pune,72000,5,3,64,2
+E0843,Meera,Wilson,meera.wilson843@acmecorp.com,Female,04-Dec-1993,09/05/2026,"September 07, 2026",Marketing,Content Strategist,Terminated,Bengaluru,79500,12,3,45,2
+E0689,Meera,verma ,meera.verma689@acmecorp.com,Female,"May 27, 1997",20/12/2022,26/09/2025,Engineering,Senior Engineer,TERMINATED ,Bengaluru,123500,5,4,67,3
+E0214,Sophia,Pandey,sophia.pandey214@acmecorp.com,Female,"October 30, 1991",2025-07-09,,Eng,QA Analyst,Active,Lucknow,75500,5,2,69,5
+E0287,Rahul,Khan,@acmecorp.com,M,"September 24, 1978","August 16, 2011",,Marketing,Brand Manager,ACTIVE ,Bangalore,36000,10,4,71,8
+E0337,Ananya,Verma,ananya.verma337@acmecorp.com,f,"October 08, 1994",08/12/2024,17-Jan-2026,Human Resources,HR Manager,TERMINATED ,Bengaluru,67000,12,5,62,-
+E0662,Olivia,Patel,olivia.patel662@acmecorp.com,Female,1972-02-08,25-Apr-2026,,FINANCE,Accountant,active,?,62000,5,2.0,52,2
+E0483,  ANJALI,Smith,anjali.smith483@acmecorp.com,Male,08/10/1976,2020-09-30,,Marketing,Brand Manager,Active,Pune,49000,15,4,62,0
+E0536,Kavya,smith ,kavya.smith536@acmecorp.com,Female,1969-12-30,"August 01, 2016",,Sales,Account Manager,active,Hyderabad,89000,0,Good,93,12
+E0762,Sneha,singh ,sneha.singh762@acmecorp.com,Female,"August 28, 1967",27-Sep-2023,,Finance ,Finance Manager,active,Hyderabad,44500,5,2,78,15
+E0320,Rajesh,Brown,rajesh.brown320@acmecorp.com,Female,10/08/1971,2009-12-24,,human resources,HR Executive,Active,Hyderabad,40000,5,4,64,7
+E0600,Ananya,Sharma,ananya.sharma600@acmecorp.com,Male,"May 20, 1974",08/06/2005,,Finance,Accountant,Active,Bangalore,44500,8,-1,70,19
+E0784,Karan,Mishra,karan.mishra784@acmecorp.com,MALE,03/02/1991,"June 28, 2025",,MARKETING,Marketing Executive,Active,Delhi,"$75,000",15,1,54,11
+E0274,Vikram,Johnson,vikram.johnson274@acmecorp.com,Non-Binary,"September 29, 1969",02/12/2021,2022-04-26,Engineering,QA Analyst,Terminated,Delhi,111000,15,3,65,1
+E0345,Kavya,Iyer,@acmecorp.com,female,19-Aug-1993,2017-11-10,,finance,Finance Manager,Active,Mumbai,52500,12,2,63,3
+E0050,  DIVYA,sharma ,divya.sharma50@acmecorp.com,F,"July 11, 1968",18/09/2010,,Finance,Finance Manager,active,mumbai ,52000.0,15,4,69,6
+E0713,Sanjay,Yadav,NULL,Male,05/08/1974,14-Jun-2017,,Marketing,Content Strategist,active,Bengaluru,"73,500",0,5,74,10
+E0290,Rohan,mishra ,rohan.mishra290@acmecorp.com,?,NaN,2008-02-01,10/05/2013,hr,HR Executive,Terminated,Hyderabad,51500,10,2,65,5
+E0615,Noah,Johnson,noah.johnson615@acmecorp.com,m ,17-Apr-1984,"March 27, 2013",,Sales,Account Manager,Active,Delhi,61000,0,3.0,76,2
+E0077,Rajesh,Srivastava,rajesh.srivastava77@acmecorp.com,m ,20/03/1979,2019-11-03,,sales,Sales Manager,active,Bengaluru,72500,10,3,73,5
+E0011,Olivia,Brown,not_an_email,-,1966-05-29,10-Dec-2010,10/03/2025,it support,System Administrator,Active,Pune,-45000,12,Excellent,86,1
+E0529,  NOAH,Taylor,noah.taylor529@acmecorp.com,Female,29-May-1976,21-Oct-2013,,it support,Support Engineer,Active,Mumbai,"Rs. 71,500",5,,87,2
+E0238,  ARJUN,Taylor,arjun.taylor238@acmecorp.com,Female,1988-03-23,23-Oct-2006,,I.T. Support,IT Manager,Active,Pune,"35,000",0,3,79,NULL
+E0584,Sophia,Srivastava,sophia.srivastava584@acmecorp.com,Male,"May 02, 1988","July 27, 2009","January 07, 2024",Sales,Account Manager,TERMINATED ,Hyderabad,38000,12,3,n/a,3
+E0791,Noah,Taylor,noah.taylor791@acmecorp.com,Female,10/02/1989,"October 30, 2017",,Marketing,Marketing Executive,active,Pune,79500,5,Good,70,21
+E0478,Rohan,smith ,rohan.smith478@acmecorp.com,Male,04/08/1980,18/12/2014,"February 03, 2025",Engineering,Software Engineer,terminated,Lucknow,NaN,10,3,77,12
+E0356,Emma,Iyer,emma.iyer356@acmecorp.com,F,16-Oct-1966,"August 19, 2025",,IT Support,IT Manager,Active,DELHI,37000,0,4,79,7
+E0543,Emma,Srivastava,emma.srivastava543@acmecorp.com,Female,1982-11-30,07/12/2010,,Marketing,Brand Manager,Active,Hyderabad,"$65,000",12,4,70,13
+E0291,Ritu,Smith,ritu.smith291@acmecorp.com,Female,1987-09-18,02/01/2020,,Sales,Sales Executive,Active,Bangalore,"89,000",0,4,57,6
+E0391,Arjun,Iyer,arjun.iyer391@acmecorp.com,F,"November 17, 1975",2009-10-25,24-Jan-2016,Finance,Accountant,Terminated,Lucknow,?,12,4,88,3
+E0097,Daniel,Mishra,daniel.mishra97@acmecorp.com,Female,26/01/1979,2007-07-30,,IT Support,,active,Delhi,72500,0,2.0,91,14
+E0448,  PRIYA,Taylor,priya.taylor448@acmecorp.com,Female,1973-03-10,"May 28, 2015","January 14, 2026",Sales,Sales Manager,Terminated,Hyderabad,79000,0,2,73,13
+E0431,Sanjay,Patel,sanjay.patel431@acmecorp.com,F,1987-02-19,08/08/2019,,IT Support,System Administrator,Active,Bengaluru,"$63,500",15,4,65,6
+E0539,Divya,Sharma,divya.sharma539@acmecorp.com,Male,14-Jun-1969,2018-04-02,,FINANCE,Financial Analyst,Active,Delhi,66000,12,4,85,3
+E0110,Noah,Nair,noah.nair110@acmecorp.com,m ,1993-06-23,"July 11, 2014",2020-10-20,Marketing,Brand Manager,Terminated,Hyderabad,88000,8,Good,75,4
+E0142,Sophia,Khan,sophia.khan142@acmecorp.com,f,29/11/1965,2005-05-02,,IT,Support Engineer,active,Lucknow,?,5,3,64,1
+E0232,  RAJESH,Iyer,rajesh.iyer232@acmecorp.com,FEMALE,25-Oct-1984,23-Jun-2011,,Engineering,Senior Engineer,Active,Mumbai,129000,12,4,91,4
+E0169,Daniel,Gupta,?,M,08/01/1987,2008-06-08,,Engineering,Software Engineer,Active,Bengaluru ,60000,10,Good,82,3
+E0216,Liam,Smith,liam.smith216@acmecorp.com,female,"December 13, 1962","December 09, 2011",,Marketing,Marketing Executive,Active,Bengaluru,72000,12,Average,80,4
+E0410,Meera,Taylor,meera.taylor410@acmecorp.com,female,29/06/1984,2013-06-02,,Finance,Financial Analyst,Active,n/a,71000,5,4.0,89,1
+E0680,Noah,Tiwari,noah.tiwari680@acmecorp.com,M,20/12/1985,2013-01-29,"April 01, 2015",Finance ,Finance Manager,Terminated,Bengaluru,78500,0,9,77,10
+E0479,Priya,Brown,priya.brown479@acmecorp.com,Female,18/10/1960,21/04/2007,,IT  Support,IT Manager,Active,Lucknow,46000,12,4,76,10
+E0634,Divya,Nair,divya.nair634@acmecorp.com,female,1994-07-31,"January 25, 2020",,Human Resources,HR Executive,Active,Bengaluru ,49000,5,2,,7
+E0804,Aarav,Brown,aarav.brown804@acmecorp.com,Non-binary,18-Jul-1980,"October 23, 2025",,Finance,Accountant,Active,Mumbai,"74,500",15,3,83,4
+E0667,Priya,Johnson,priya.johnson667@acmecorp.com,Female,"June 20, 1967",2014-06-23,,sales,Account Manager,Active,Bengaluru,n/a,15,4,84,6
+E0491,Karan,patel ,karan.patel491@acmecorp.com,f,19/01/1993,15/06/2023,,Sale,Sales Manager,ACTIVE ,Mumbai,68000,15,2,81,4
+E0137,Priya,Pandey,,m ,1978-04-22,23/01/2026,,Finance,Finance Manager,On Leave,Bengaluru,42500,5,N/A,83,7
+E0266,Manish,Gupta,manish.gupta266@acmecorp.com,Male,05-Oct-1977,2010-09-16,2015-09-05,IT Support,Support Engineer,Terminated,Mumbai,,15,4,81,11
+E0102,Meera,Gupta,meera.gupta102@acmecorp.com,Male,"April 04, 1986",2014-10-11,,Sales ,Sales Executive,Active,Bengaluru,34500,8,4,N/A,4
+E0505,Kavya,Tiwari,N/A,n/a,27-Jul-1969,18/11/2019,,Sales,Sales Executive,active,Hyderabad,37000,12,3,45,3
+E0974,Emma,Yadav,emma.yadav974@acmecorp.com,Male,01-Dec-1966,19-Nov-2011,,SALES,Sales Executive,On Leave,Mumbai,41500,5,4,84,5
+E0281,Priya,Gupta,priya.gupta281@acmecorp.com,Male,"December 01, 1976",10-Feb-2020,,hr,HR Manager,Active,Hyderabad,"62,000",15,3,85,10
+E0962,Priya,Johnson,priya.johnson962@acmecorp.com,Male,"June 03, 1965",16/04/2013,,Fin.,Accountant,Active,Mumbai,38000,8,4,42,N/A
+E0079,Sanjay,nair ,sanjay.nair79@acmecorp.com,f,18/08/1987,28/09/2023,14/07/2026,IT Support,System Administrator,Terminated,Bengaluru ,"55,000",8,4,73,3
+E0140,Noah,Brown,noah.brown140@acmecorp.com,Male,1995-04-20,13-Dec-2025,,Engineering,Software Engineer,Active,Delhi,69000,5,5,56,5
+E0480,Karan,Iyer,karan.iyer480@acmecorp.com,Female,1973-08-30,2024-12-18,,marketing,Brand Manager,Active,Mumbai,33000,0,4,66,2
+E0559,  PRIYA,Pandey,PRIYA.PANDEY559@ACMECORP.COM,Male,1970-05-23,"October 19, 2018",,marketing,Brand Manager,Active,Lucknow,45000,5,3,72,6
+E0084,Emma,Taylor,emma.taylor84@acmecorp.com,Male,"February 20, 1978",08-Jul-2020,,Sales ,Sales Executive,Active,Hyderabad,94000,12,2,57,9
+E0553,Olivia,Mishra,olivia.mishra553@acmecorp.com,FEMALE,12/06/1975,"May 14, 2022",,Sales,Sales Manager,Active,Pune,52500,0,3.0,70,18
+E0993,Vikram,gupta ,vikram.gupta993@acmecorp.com,male,08-May-1985,08/12/2008,,IT Support,IT Manager,Active,Hyderabad,60000,5,4.0,42,?
+E0632,Rohan,Srivastava,rohan.srivastava632@acmecorp.com,Female,1977-12-07,06-Oct-2017,29-Jan-2026,hr,Recruiter,Terminated,Delhi,73500,10,3,60,2
+E0040,Rohan,Nair,@acmecorp.com,Female,07-Apr-1971,2025-04-22,13-Jul-2025,Mktg,Content Strategist,Terminated,Lucknow,72000,0,Good,70,1
+E0031,Olivia,Brown,olivia.brown31@acmecorp.com,Male,1969-10-06,"September 23, 2026",,Eng,Senior Engineer,Active,Mumbai,"$126,500",0,3,52,2
+E0750,Priya,gupta ,priya.gupta750@acmecorp.com,Male,22-Oct-1979,"January 17, 2021",,IT Support,Support Engineer,Active,Pune,77500,8,5,93,28
+E0055,Karan,Johnson,karan.johnson55@acmecorp.com,Male,NaN,29/11/2014,,IT Support,System Administrator,Active,Pune,76500,5,3,66,5
+E0576,Noah,Pandey,noah.pandey576@acmecorp.com,male,06/01/1979,2009-09-21,,Engineering,Senior Engineer,Active,,"Rs. 110,000",8,5,68,11
+E0995,Sanjay,Sharma,sanjay.sharma995@acmecorp.com,F,06/05/1971,"April 08, 2020",,Mktg,Brand Manager,Active,Bengaluru ,"78,500",15,Excellent,67,15
+E0523,  MANISH,Mishra,manish.mishra523@acmecorp.com,Female,25/08/1987,03-Jun-2020,,Fin.,Financial Analyst,Active,Mumbai,66500,8,3.0,66,20
+E0925,Vikram,Smith,vikram.smith925@acmecorp.com,Male,"November 11, 1963","October 02, 2011",,Marketing,Marketing Executive,Active,Lucknow,38000,,5,64,5
+E0209,Sanjay,Gupta,sanjay.gupta209@acmecorp.com,Female,1990-06-17,2018-07-15,2022-10-15,Marketing,Marketing Executive,terminated,Bengaluru ,33500,8,,54,0
+E0004,Karan,Srivastava,karan.srivastava4@acmecorp.com,Male,1978-12-16,19/08/2012,, Engineering,QA Analyst,ACTIVE ,Bengaluru,70500.0,0,1,83,2
+E0731,Arjun,Verma,arjun.verma731@acmecorp.com,Female,1973-08-21,2021-04-22,,Marketing,Brand Manager,Active,Hyderabad,47500,5,3,60,-
+E0851,Ananya,Yadav,ananya.yadav851@acmecorp.com,Female,-,"November 01, 2017",,Marketing,Brand Manager,Active,Bengaluru,55500,8,4,87,0
+E0389,Sophia,mishra ,sophia.mishra389@acmecorp.com,Male,1968-11-13,30/03/2025,,Human Resources,HR Executive,Active,Bangalore,45500,0,4,86,1
+E0716,Sanjay,Patel,sanjay.patel716@acmecorp.com,MALE,1973-01-27,30-Sep-2013,,finance,Finance Manager,Active,Mumbai,65000,8,3,64,10
+E0211,Liam,Iyer,liam.iyer211@acmecorp.com,Male,13-Apr-1965,15/11/2010,,Finance,Finance Manager,Active,Hyderabad,"$41,500",8,4,68,4
+E0810,Liam,Nair,liam.nair810@acmecorp.com,Male,n/a,29-Dec-2015,, Marketing ,Marketing Executive,ACTIVE ,Mumbai,71000,0,4,73,3
+E0059,Noah,Singh,noah.singh59@acmecorp.com,female,31-Mar-1960,08/01/2025,,IT Support,IT Manager,Active,Delhi,-45000,5,4,75,NULL
+E0064,Liam,Mishra,liam.mishra64@acmecorp.com,Female,17/03/1966,20-May-2008,,MARKETING,Marketing Executive,Active,Lucknow,"$33,500",10,3,?,4
+E0618,Priya,Mishra,priya.mishra618@acmecorp.com,Male,26/04/1964,"September 26, 2016",,Sales,Sales Executive,Active,Lucknow,81000,5,4,53,3
+E0449,Rajesh,Tiwari,rajesh.tiwari449@acmecorp.com,m ,1982-06-13,"September 09, 2007",2016-04-30,Fin.,Accountant,Terminated,Delhi,92000,5,3.0,78,4
+E0101,Noah,Yadav,john.doe@,M,05/11/1996,2020-11-16,,Human Resources,Recruiter,Active,mumbai ,"$40,000",10,3,84,30
+E0487,Manish,Smith,manish.smith487@acmecorp.com,Female,1984-10-25,2025-12-24,,IT Support,Support Engineer,Active,Delhi,62500,15,4,80,11
+E0313,Manish,khan ,NULL,MALE,1992-12-18,,,Sales,Account Manager,Active,Mumbai,55500,10,3,76,6
+E0199,Sanjay,Smith,sanjay.smith199@acmecorp.com,Female,08/11/1967,17-Aug-2023,,Sales,Sales Manager,Active,Delhi,57500,,5,80,2
+E0200,  SOPHIA,Patel,sophia.patel200@acmecorp.com,Female,28-Aug-1961,01/08/2011,,IT Support,System Administrator,Active,Mumbai,37500,8,NaN,73,2
+E0060,Sneha,Iyer,sneha.iyer60@acmecorp.com,male,"November 02, 1980",16-Feb-2006,,I.T. Support,IT Manager,Active,Bengaluru,58000,15,NULL,72,6
+E0219,Rajesh,Tiwari,rajesh.tiwari219@acmecorp.com,Female,26-Oct-1991,11-Nov-2014,,Engineering,Senior Engineer,Active,Mumbai,125000,5,Good,71,11
+E0159,Sanjay,Nair,john.doe@,Female,"March 26, 1962","February 13, 2020",,engineering,QA Analyst,ACTIVE ,Bengaluru,82000,10,3,,2
+E0498,Divya,Srivastava,divya.srivastava498@acmecorp.com,NaN,"February 08, 1962",12-Oct-2025,,IT Support,IT Manager,Active,Lucknow,58000,0,4,70,3
+E0236,Rahul,johnson ,rahul.johnson236@acmecorp.com,Female,1987-08-27,"March 22, 2022",2025-08-18,Engineering,Senior Engineer,Terminated,Hyderabad,104000,10,Good,67,2
+E0597,Arjun,Gupta,arjun.gupta597@acmecorp.com,m ,25/06/1977,2023-08-01,,IT Support,IT Manager,Active,Delhi,N/A,12,2,,7
+E0067,Neha,Smith,neha.smith67@acmecorp.com,-,30-Jun-1984,2022-12-10,,IT Support,IT Manager,Active,Bengaluru,69500,10,3.0,77,2
+E0994,Emma,Sharma,emma.sharma994@acmecorp.com,N/A,"February 02, 1995",25/03/2019,,Marketing,Brand Manager,Active,Pune,43000,15,4,74,5
+E0068,Amit,Yadav,amit.yadav68@acmecorp.com,Female,29-Jan-1975,02/01/2020,,Human Resources,HR Manager,active,Delhi,65500,12,3,52,0
+E0463,Rajesh,Patel,rajesh.patel463@acmecorp.com,Male,1987-04-26,13-Oct-2009,,finance,Accountant,Active,Bengaluru,40000,8,3,79,12
+E0013,Ritu,Gupta,ritu.gupta13@acmecorp.com,Male,06-Mar-1967,"October 07, 2022",,Engineering,QA Analyst,Active,Hyderabad,52500,10,2,53,-3
+E0963,Vikram,mishra ,vikram.mishra963@acmecorp.com,Female,1973-03-09,"November 25, 2015",,Sales,Account Manager,Active,Bengaluru,0,0,3,74,4
+E0245,Sophia,Joshi,sophia.joshi245@acmecorp.com,M,10-Jul-1981,28/10/2012,,Finance ,Financial Analyst,Active,Hyderabad,90000,15,4,81,11
+E0899,  DIVYA,Yadav,divya.yadav899@acmecorp.com,,18/03/1997,"February 10, 2021",,Sale,Sales Manager,Active,Bengaluru,"$44,000",5,4,76,0
+E0768,  ANJALI,Wilson,anjali.wilson768@acmecorp.com,Female,1983-06-19,2015-02-07,,IT Support,System Administrator,Active,Hyderabad,76500,5,3,66,0
+E0590,Anjali,Sharma,anjali.sharma590@acmecorp.com,Male,"February 07, 1988",2008-12-03,,SALES,Account Manager,ACTIVE ,Mumbai,52500,8,4,56,22
+E0690,Sophia,Nair,sophia.nair690@acmecorp.com,Female,"February 01, 1984",04-Feb-2025,,IT Support,System Administrator,Active,Lucknow,66000.0,12,Average,66,1
+E0300,Rahul,Reddy,rahul.reddy300@acmecorp.com,Female,"June 02, 1985",2023-09-21,2026-11-01, Marketing ,Marketing Executive,Terminated,Delhi,41500,15,4,87,4
+E0476,Meera,Smith,meera.smith476@acmecorp.com,female,"November 10, 1988",14-May-2010,,HR,HR Executive,Active,Lucknow,34500,10,2,45,12
+E0452,Rohan,Mishra,rohan.mishra452@acmecorp.com,Female,17/12/1981,2022-08-12,,Marketing,Marketing Executive,Active,Pune,,10,5.0,65,20
+E0914,Meera,Johnson,meera.johnson914@acmecorp.com,Female,13/10/1990,"October 10, 2024",,Engineering,QA Analyst,Active,Hyderabad,90500,0,4,100,1
+E0185,  SOPHIA,Smith,sophia.smith185@acmecorp.com,FEMALE,"June 30, 1970",23-Dec-2016,,IT Support,System Administrator,ACTIVE ,Delhi,"$72,500",8,?,N/A,3
+E0709,Liam,Singh,liam.singh709@acmecorp.com,Male,18-Sep-1965,24/05/2016,,marketing,Brand Manager,ACTIVE ,Pune,72000,0,3,57,14
+E0666,Priya,Patel,priya.patel666@acmecorp.com,MALE,18/05/1977,30/07/2016,,Human Resources,Recruiter,Active,Bengaluru,56500,8,5,87,2
+E0751,Aarav,Verma,aarav.verma751@acmecorp.com,Female,29-Apr-1982,04/05/2008,,Finance,Accountant,active,Mumbai,84000,5,5,150,3
+E0257,Neha,Sharma,neha.sharma257@acmecorp.com,Male,15/04/1968,26/02/2008,,IT,Support Engineer,Active,Delhi,31000,10,3,48,9
+E0295,Rohan,Verma,rohan.verma295@acmecorp.com,m ,"April 11, 1991",30-Apr-2014,,Marketing,Marketing Executive,Active,Bengaluru,52500,,,76,3
+E0003,Divya,Khan,divya.khan3@acmecorp.com,Male,13/02/1992,2024-09-05,,Marketing,Marketing Executive,ACTIVE ,Mumbai,33000,0,3,66,1
+E0466,Pooja,Joshi,pooja.joshi466@acmecorp.com,Male,15/05/1970,2015-03-31,,Sales ,Sales Manager,On Leave,Lucknow,62000,5,3,84,1
+E0544,Aarav,Patel,aarav.patel544@acmecorp.com,female,"December 18, 1976",2013-08-24,,Human Resources,HR Executive,Active,DELHI,32500,15,3.0,84,4
+E0534,Daniel,joshi ,daniel.joshi534@acmecorp.com,Female,2031-05-01,14-Oct-2020,,IT Support,System Administrator,On Leave,Mumbai,64000.0,12,3,57,0
+E0193,Sneha,verma ,sneha.verma193@acmecorp.com,Male,25/10/1994,2027-05-17,,Finance,Accountant,active,lucknow,78000,12,3,61,14
+E0299,Liam,Reddy,liam.reddy299@acmecorp.com,female,1969-04-17,02-Mar-2018,,Sales,Sales Executive,Active,?,58000,,Good,55,7
+E0778,Manish,Verma,manish.verma778@acmecorp.com,Male,"January 25, 1975",2007-11-09,,Sales,Sales Executive,Active,Lucknow,39000.0,10,2,NaN,4
+E0815,Meera,Verma,meera.verma815@acmecorp.com,f,02/05/1997,"November 19, 2023",,Eng,Software Engineer,Active,Mumbai,68500,12,4,84,6
+E0329,Kavya,pandey ,kavya.pandey329@acmecorp.com,Female,"June 03, 1987",2014-03-18,,marketing,Content Strategist,Active,Hyderabad,"Rs. 73,500",5,3,53,1
+E0363,Divya,Reddy,divya.reddy363@acmecorp.com,male,"December 19, 1991","March 10, 2021",,Sales,Sales Manager,Active,Hyderabad,35000,12,2,68,7
+E0877,Sophia,Verma,sophia.verma877@acmecorp.com,Female,"March 05, 1987","December 10, 2005",2001-01-15,Human Resources,Recruiter,Terminated,Pune,"67,000",5,3,80,2
+E0869,Vikram,Sharma,vikram.sharma869@acmecorp.com,MALE,N/A,13/07/2009,,Finance,Finance Manager,Active,Mumbai,78000,15,2,76,2
+E0954,Olivia,Sharma,olivia.sharma954@acmecorp.com,MALE,"August 05, 1965",25/01/2015,,Human Resources,Recruiter,Active,Delhi,56500,15,3,82,1
+E0355,  RITU,Yadav,ritu.yadav355@acmecorp.com,Male,25/01/1963,24/11/2016,,IT Support,Support Engineer,Active,Pune,58500,5,3,75,8
+E0571,Manish,Joshi,manish.joshi571@acmecorp.com,Female,31/01/1982,22/02/2025,,marketing,Content Strategist,on leave,Hyderabad,9999999,8,4,62,7
+E0663,Sanjay,Khan,sanjay.khan663@acmecorp.com,m ,"December 23, 1981",2020-06-05,,Finance,Finance Manager,Active,Lucknow,48000,12,2,70,2
+E0825,  RITU,Johnson,ritu.johnson825@acmecorp.com,?,31-Jul-1982,2009-12-17,28/07/2022,Engineering,Software Engineer,Terminated,Pune,68000,12,3,66,3
+E0181,  KARAN,Srivastava,KARAN.SRIVASTAVA181@ACMECORP.COM,Female,06-Apr-1976,06-Dec-2011,,sales,Sales Executive,Active,Bengaluru,"39,500",5,-1,70,35
+E0335,Neha,tiwari ,neha.tiwari335@acmecorp.com,Male,"May 12, 1985",2005-09-10,,Engineering,Software Engineer,Active,Delhi,96500,12,4,999,14
+E0881,Liam,Nair,liam.nair881@acmecorp.com,Female,"January 21, 1993",21/04/2020,2024-02-12,Finance,Financial Analyst,Terminated,Lucknow,69000,5,4,58,10
+E0495,Noah,Yadav,noah.yadav495@acmecorp.com,Non-binary,1990-01-24,"April 27, 2009",, Engineering,Software Engineer,active,Pune,85000,8,3,47,1
+E0650,Sanjay,Brown,sanjay.brown650@acmecorp.com,female,1968-05-12,"June 18, 2009",,marketing,Marketing Executive,Active,Lucknow,42000,0,9,89,3
+E0859,Karan,Smith,not_an_email,FEMALE,1973-06-08,24/02/2013,,Engineering,QA Analyst,On Leave,Lucknow,90500,12,10,86,3
+E0939,  SNEHA,Wilson,sneha.wilson939@acmecorp.com,Female,"October 01, 1997",18-Mar-2024,,Finance,Financial Analyst,ACTIVE ,Bangalore,87500,12,Good,78,19
+E0378,Olivia,Tiwari,olivia.tiwari378@acmecorp.com,Male,16/01/1994,09/10/2026,,sales,Sales Executive,ACTIVE ,Hyderabad,"Rs. 79,000",5,3,59,1
+E0107,Anjali,Tiwari,anjali.tiwari107@acmecorp.com,Female,24/04/1987,2023-03-23,,Human Resources,Recruiter,Active,Hyderabad,60500,10,4,90,3
+E0585,Rahul,srivastava ,rahul.srivastava585@acmecorp.com,f,20/07/1963,20/08/2008,,Finance,Accountant,Active,Pune,69500,8,3,72,4
+E0056,Ritu,Srivastava,ritu.srivastava56@acmecorp.com,Male,1972-09-23,"July 24, 2016",,IT Support,Support Engineer,Active,Delhi,"Rs. 81,000",NaN,4,93,1
+E0121,Emma,Khan,emma.khan121@acmecorp.com,FEMALE,1987-05-04,"November 08, 2024",,Engineering,Software Engineer,Active,Hyderabad,78500,5,4.0,n/a,18
+E0627,  OLIVIA,srivastava ,@acmecorp.com,female,2031-05-01,2022-02-21,,Sale,Account Manager,ACTIVE ,Hyderabad,34000,12,3,81,3
+E0026,Olivia,Srivastava,olivia.srivastava26@acmecorp.com,Female,"December 26, 1988",2009-03-07,,IT Support,IT Manager,Active,Lucknow,74000,5,5,74,14
+E0073,Karan,Iyer,karan.iyer73@acmecorp.com,FEMALE,29/03/1981,"January 07, 2020",,Engineering,Software Engineer,Active,Mumbai,46000,5,3,94,1
+E0905,Emma,Singh,emma.singh905@acmecorp.com,Male,01/03/1961,"May 18, 2011",,Human Resources,HR Manager,Active,Hyderabad,?,0,4,n/a,3
+E0045,  DIVYA,Khan,divya.khan45@acmecorp.com,Male,1993-01-14,2018-06-23,,Human Resources,HR Executive,Active,Pune,37000,0,4,82,0
+E0310,Neha,Smith,neha.smith310@acmecorp.com,Female,09/02/1995,2014-10-27,,Sales,Account Manager,Active,Bangalore,91000,-,3,96,6
+E0790,Ananya,Patel,sam smith@acmecorp.com,Male,"January 27, 1989",2019-08-05,,Sales,Sales Executive,Active,NaN,"$42,000",5,3,63,1
+E0332,Daniel,yadav ,?,Female,1981-10-30,"April 04, 2019",,Finance ,Accountant,Active,Bengaluru,97500,8,-,71,5
+E0352,Manish,Khan,manish.khan352@acmecorp.com,female,"July 28, 1969",12-Sep-2015,,Human Resources,HR Executive,Active,Bengaluru,34000,0,5,NULL,3
+E0368,Anjali,Pandey,n/a,Male,"March 15, 1983",25/07/2022,05-Feb-2024,Sales,Sales Manager,terminated,Mumbai,50000,15,1,76,1
+E0812,Olivia,Nair,olivia.nair812@acmecorp.com,Male,"December 11, 1972","September 03, 2008",06-Apr-2018,FINANCE,Financial Analyst,Terminated,Hyderabad,57000,12,4.0,-20,2
+E0991,Ritu,Patel,,Male,08-Feb-1982,15/04/2025,,human resources,HR Manager,Active,Pune,63000,10,3,68,17
+E0309,  VIKRAM,Gupta,vikram.gupta309@acmecorp.com,m ,1972-01-23,2011-10-03,,ENGINEERING,Software Engineer,Active,Mumbai,118500,10,4,61,11
+E0441,Pooja,Tiwari,pooja.tiwari441@acmecorp.com,Female,"March 08, 1985","July 10, 2019",,IT,System Administrator,Active,Bengaluru,76500,0,4,100,1
+E0496,Noah,Brown,@acmecorp.com,m ,1990-12-23,22/07/2026,,Engineering,Software Engineer,Active,Bengaluru,96500,0,3,64,4
+E0779,Pooja,wilson ,pooja.wilson779@acmecorp.com,Male,"September 05, 1967",20/01/2022,,Finance ,Financial Analyst,active,Pune,?,12,2,67,10
+E0599,Sanjay,Wilson,sanjay.wilson599@acmecorp.com,Male,1966-02-16,"July 01, 2011",,Human Resources,HR Executive,Active,Pune,51000,12,4,79,0
+E0926,Meera,Sharma,meera.sharma926@acmecorp.com,Female,08/07/1991,2019-06-28,,Engineering,QA Analyst,On Leave,Bangalore,"Rs. 52,000",5,4,99,2
+E0786,Liam,Reddy,liam.reddy786@acmecorp.com,?,20/10/1980,"April 24, 2022",,H.R.,HR Manager,Active,Mumbai,50000,15,3,76,1
+E0210,Sneha,Sharma,@acmecorp.com,Female,"February 19, 1989",17/05/2013,,Fin.,Financial Analyst,Active,Bengaluru,67000,12,2,84,9
+E0876,Vikram,Pandey,vikram.pandey876@acmecorp.com,Male,"June 16, 1972",22/09/2024,,IT Support,Support Engineer,Active,Mumbai,50500,8,3,73,3
+E0371,Olivia,johnson ,olivia.johnson371@acmecorp.com,Male,"March 28, 1990","June 08, 2024",,H.R.,Recruiter,Active,Lucknow,32500,5,,67,1
+E0721,Amit,Pandey,amit.pandey721@acmecorp.com,Female,20-Apr-1981,"February 14, 2008",,IT Support,Support Engineer,active,Bengaluru ,"$50,000",8,3,65,4
+E0524,  NEHA,Nair,neha.nair524@acmecorp.com,m ,"March 20, 1960",2028-06-07,,Fin.,Accountant,Active,Mumbai,59500,5,Below Average,68,0
+E0371,Olivia,johnson ,olivia.johnson371@acmecorp.com,Male,"March 28, 1990","June 08, 2024",,H.R.,Recruiter,Active,Lucknow,32500,5,,67,1
+E0061,Sanjay,Wilson,sanjay.wilson61@acmecorp.com,f,n/a,"February 13, 2012",,Marketing,Brand Manager,on leave,Hyderabad,72500,10,4,74,2
+E0437,Neha,Patel,neha.patel437@acmecorp.com,male,24/12/1994,2017-10-09,10/02/2025,ENGINEERING,QA Analyst,Terminated,Bengaluru,124500,12,-,65,2
+E0405,  ANJALI,Sharma,anjali.sharma405@acmecorp.com,Female,"December 03, 1992",09/05/2026,,Finance ,Financial Analyst,Active,Hyderabad,82500,10,5,85,4
+E0093,Divya,Tiwari,divya.tiwari93@acmecorp.com,Female,1973-05-03,17-Apr-2024,,Finance,Financial Analyst,Active,Lucknow,44000,12,4,88,1
+E0696,Noah,Srivastava,noah.srivastava696@acmecorp.com,male,08/09/1981,"June 06, 2021",02/04/2023,engineering,Senior Engineer,Terminated,?,NULL,12,4,46,4
+E0244,Noah,Tiwari,noah.tiwari244@acmecorp.com,F,22-May-1973,17/01/2010,"October 20, 2016",SALES,Sales Manager,Terminated,Pune,"Rs. 47,000",15,4,76,6
+E0531,Manish,Taylor,manish.taylor531@acmecorp.com,Female,18-Apr-1966,2015-01-04,,Eng,QA Analyst,Active,Delhi,n/a,15,4,50,1
+E0719,  SNEHA,Tiwari,sneha.tiwari719@acmecorp.com,Female,13-Feb-1985,"May 30, 2023",,Human Resources,Recruiter,on leave,Delhi,46500,10,3,88,35
+E0548,Arjun,Smith,arjun.smith548@acmecorp.com,Female,03-Feb-1996,"April 08, 2016",,Sales,Sales Manager,Active,Lucknow,N/A,8,3,82,0
+E0616,Olivia,Gupta,olivia.gupta616@acmecorp.com,f,23/10/1994,"September 15, 2026",,Marketing,Content Strategist,Active,NULL,55000,10,7,53,8
+E0836,Neha,Nair,neha.nair836@acmecorp.com,Male,1977-01-10,07/07/2014,,Engineering,Senior Engineer,Active,Mumbai,114500,0,Average,77,3
+E0656,Rajesh,Mishra,rajesh.mishra656@acmecorp.com,M,12/03/1966,07/12/2011,,I.T. Support,Support Engineer,Active,Delhi,45500,15,Excellent,64,-3
+E0443,Vikram,Sharma,vikram.sharma443@acmecorp.com,F,1978-02-15,2019-10-26,,hr,Recruiter,Active,Mumbai,"Rs. 54,000",8,Average,62,4
+E0372,Priya,Brown,priya.brown372@acmecorp.com,Female,"April 29, 1976",04-Aug-2013,"September 08, 2017",Human Resources,HR Manager,Terminated,lucknow,43500,15,4,64,0
+E0347,Rahul,Tiwari,rahul.tiwari347@acmecorp.com,M,"December 31, 1996","September 27, 2019",,Engineering,Senior Engineer,Active,Hyderabad,64500,n/a,4,73,6
+E0985,Sanjay,Wilson,sanjay.wilson985@acmecorp.com,Male,NaN,2014-11-27,,sales,Sales Executive,Active,Pune,40000,5,5,56,5
+E0964,Aarav,Singh,aarav.singh964@acmecorp.com,Female,"September 02, 1969",08-Feb-2009,2020-02-25,Sales,Account Manager,Terminated,Lucknow,34000,0,4,63,5
+E0550,Rahul,Nair,rahul.nair550@acmecorp.com,Male,12/05/1989,15-Dec-2011,,Human Resources,HR Manager,ACTIVE ,mumbai ,NULL,10,Good,86,9
+E0823,Liam,Pandey,liam.pandey823@acmecorp.com,male,01-Feb-1997,29-Oct-2021,,sales,Account Manager,Active,Hyderabad,30000,8,4,59,3
+E0183,Ritu,Reddy,ritu.reddy183@acmecorp.com,M,"September 10, 1989","March 26, 2015",2001-01-15,Marketing,Marketing Executive,Terminated,Delhi,44000,15,3,74,1
+E0894,  PRIYA,Verma,priya.verma894@acmecorp.com,Male,30/06/1971,22-Aug-2006,,IT Support,IT Manager,Active,Delhi,72500,10,-,63,2
+E0278,Noah,Brown,noah.brown278@acmecorp.com,?,10/09/1966,2011-09-23,,Finance,Financial Analyst,Active,-,"71,500",8,4,79,1
+E0111,Emma,Smith,emma.smith111@acmecorp.com,Female,1992-07-26,2017-04-01,"November 01, 2023",Human Resources,HR Manager,Terminated,Bengaluru,48500,12,3,71,12
+E0353,Divya,Mishra,NULL,NaN,1975-05-31,2023-04-30,,hr,Recruiter,Active,Delhi,59500,10,3,55,1
+E0912,Ritu,Nair,ritu.nair912@acmecorp.com,m ,"May 29, 1977",2015-09-08,,FINANCE,Financial Analyst,Active,Bengaluru,82000,8,-,75,0
+E0651,Olivia,Yadav,olivia.yadav651@acmecorp.com,Male,04-Sep-1973,"June 25, 2012",,ENGINEERING,QA Analyst,Active,n/a,56000,8,2,60,12
+E0424,Ananya,Srivastava,ananya.srivastava424@acmecorp.com,Female,1963-11-26,15-Sep-2013,,IT Support,Support Engineer,Active,Hyderabad,76000,10,Good,49,5
+E0306,Ananya,Johnson,ananya.johnson306@acmecorp.com,Male,28-May-1968,01-Sep-2014,,Engineering,Software Engineer,Active,Lucknow,83500,0,2,100,7
+E0450,Vikram,Srivastava,vikram.srivastava450@acmecorp.com,Female,"May 10, 1978",2017-10-09,26-Dec-2022,Eng,Senior Engineer,Terminated,Delhi,128500,0,3,n/a,14
+E0262,Rajesh,Iyer,rajesh.iyer262@acmecorp.com,NULL,"November 08, 1993",15-Mar-2025,06-Jul-2025,engineering,QA Analyst,Terminated,Mumbai,"80,500",0,2,92,2
+E0984,Daniel,Joshi,daniel.joshi984@acmecorp.com,Non-Binary,1995-12-23,"February 06, 2021",09-Jan-2025,marketing,Brand Manager,Terminated,Bangalore,56000.0,10,4,51,5
+E0502,Vikram,Srivastava,NULL,FEMALE,01/12/1980,"December 01, 2020","June 12, 2021",Human Resources,HR Manager,Terminated,Pune,48500,12,4,70,8
+E0934,Meera,Mishra,meera.mishra934@acmecorp.com,MALE,"December 25, 1990",2025-10-09,,Engineering,Senior Engineer,Active,Delhi,66000,12,N/A,60,21
+E0138,Daniel,Pandey,daniel.pandey138@acmecorp.com,Male,04/10/1990,25-Dec-2016,,SALES,Sales Executive,Active,Mumbai,81000,5,Average,72,5
+E0319,Noah,Srivastava,noah.srivastava319@acmecorp.com,non binary,22/05/1990,"November 18, 2022",,Marketing,Brand Manager,Active,Bengaluru,54500,0,2.0,68,3
+E0847,Rajesh,Joshi,rajesh.joshi847@acmecorp.com,f,"March 02, 1973","November 07, 2019",,Finance,Accountant,Active,Hyderabad,62000,12,4.0,61,17
+E0308,Neha,Taylor,neha.taylor308@acmecorp.com,N/A,05/02/1985,2025-04-21,,Human Resources,Recruiter,On Leave,Pune,73500,10,4,64,4
+E0614,Ananya,Yadav,ananya.yadav614@acmecorp.com,m ,1981-01-04,06-Mar-2011,2024-09-07,Sales ,Sales Manager,Terminated,Delhi,77000,10,3,62,0
+E0594,Noah,Mishra,noah.mishra594@acmecorp.com,Male,"August 13, 1973","March 28, 2005",,Sales,Sales Executive,Active,Bengaluru,33500,12,4,73,0
+E0030,Sophia,Brown,sophia.brown30@acmecorp.com,Female,22/12/1978,16/08/2020,,Fin.,Financial Analyst,ON LEAVE ,Bengaluru,68500,5,3,89,21
+E0166,Divya,Taylor,divya.taylor166@acmecorp.com,Male,14/12/1963,18/10/2014,"May 02, 2020",IT Support,System Administrator,Terminated,Lucknow,48500,10,5,67,1
+E0249,Divya,Srivastava,divya.srivastava249@acmecorp.com,Female,1988-08-13,2029-01-24,,Mktg,Marketing Executive,Active,Lucknow,"32,000",15,4,54,24
+E0568,Anjali,Patel,anjali.patel568@acmecorp.com,f,1969-10-20,22/01/2025,,Sales,Account Manager,Active,Delhi,53000,5,4,66,2
+E0986,Aarav,Yadav,aarav.yadav986@acmecorp.com,Male,23-Apr-1987,25/12/2015,,IT  Support,Support Engineer,Active,Pune,"Rs. 41,500",15,4,65,5
+E0500,  ANJALI,Gupta,anjali.gupta500@acmecorp.com,M,"October 25, 1994","February 21, 2017",,Marketing,Marketing Executive,Active,Delhi,"61,000",15,3,85,7
+E0712,Olivia,taylor ,olivia.taylor712@acmecorp.com,f,1967-10-06,12/11/2019,,IT Support,Support Engineer,Active,Lucknow,64500,,Below Average,82,0
+E0622,Olivia,gupta ,olivia.gupta622@acmecorp.com,f,1996-12-11,22/11/2020,,IT Support,Support Engineer,Active,Lucknow,82000,5,2,96,5
+E0540,Manish,Mishra,manish.mishra540@acmecorp.com,male,16/01/1966,2019-02-14,, Marketing ,Marketing Executive,Active,Mumbai,48500,5,NULL,63,3
+E0066,Kavya,Tiwari,kavya.tiwari66@acmecorp.com,Female,23-Jan-1977,2015-09-13,,Human Resources,Recruiter,Active,Bengaluru,"32,000",12,5,94,6
+E0395,Neha,Sharma,neha.sharma395@acmecorp.com,Female,25/01/1968,02-Aug-2005,,finance,Financial Analyst,Active,Mumbai,87500,0,3,76,2
+E0915,  POOJA,Mishra,pooja.mishra915@acmecorp.com,non binary,1979-08-14,2006-10-11,27-Jul-2017,Sales,Account Manager,Terminated,Pune,65500,8,5,53,3
+E0255,Aarav,Srivastava,aarav.srivastava255@acmecorp.com,Female,1989-01-29,01/11/2012,,it support,System Administrator,Active,NULL,49000,15,3,74,12
+E0820,Rahul,Iyer,rahul.iyer820@acmecorp.com,Female,"April 22, 1967",2018-01-17,,Human Resources,HR Manager,Active,Delhi,50000,8,2,72,4
+E0579,Ananya,Srivastava,ananya.srivastava579@acmecorp.com,Female,"January 12, 1966",13-Jan-2025,26-Jul-2026,Finance ,Financial Analyst,Terminated,lucknow,43500,8,5,82,2
+E0222,Manish,Joshi,manish.joshi222@acmecorp.com,female,1962-01-14,11/04/2026,,Human Resources,HR Executive,Active,Hyderabad,32500,10,4,49,9
+E0236,Rahul,johnson ,rahul.johnson236@acmecorp.com,Female,1987-08-27,"March 22, 2022",2025-08-18,Engineering,Senior Engineer,Terminated,Hyderabad,104000,10,Good,67,2
+E0537,  RAJESH,Joshi,rajesh.joshi537@acmecorp.com,male,25/09/1979,"September 18, 2008",,Mktg,Marketing Executive,Active,Delhi,39500,5,3,75,
+E0883,Sanjay,mishra ,sanjay.mishra883@acmecorp.com,Male,"October 08, 1988",22-Feb-2021,,Human Resources,HR Executive,Active,Delhi,46000,15,Excellent,62,0
+E0854,Divya,Pandey,divya.pandey854@acmecorp.com,Male,"March 16, 1979",2012-09-28,,Finance,Accountant,On Leave,Delhi,,5,-,53,8
+E0602,Kavya,iyer ,kavya.iyer602@acmecorp.com,female,1973-12-22,16/08/2022,,Sales,Account Manager,Active,Lucknow,34500,8,Good,65,4
+E0997,Olivia,khan ,olivia.khan997@acmecorp.com,Male,15-Mar-1983,2022-01-09,,Finance ,Financial Analyst,Active,Bengaluru,51000,12,4,50,5
+E0250,  DANIEL,Smith,daniel.smith250@acmecorp.com,M,07-Sep-1984,"November 03, 2025",,engineering,Software Engineer,Active,Delhi,98500,8,4,56,5
+E0592,Daniel,Taylor,daniel.taylor592@acmecorp.com,M,21/10/1986,"March 30, 2015",,Engineering,QA Analyst,Active,mumbai ,78500,15,3,70,2
+E0430,Olivia,iyer ,olivia.iyer430@acmecorp.com,Female,23/03/1970,"January 06, 2008",,IT Support,Support Engineer,Active,Mumbai,54000,8,4,81,1
+E0072,Neha,Patel,neha.patel72@acmecorp.com,NULL,1995-01-16,06-Dec-2013,,it support,Support Engineer,active,Hyderabad,"Rs. 53,000",5,3,57,9
+E0095,Ritu,Smith,ritu.smith95@acmecorp.com,Male,13/02/1960,01/03/2014,,Human Resources,HR Executive,Active,Delhi,61500,8,Good,66,18
+E0034,Rajesh,srivastava ,rajesh.srivastava34@acmecorp.com,FEMALE,"October 21, 1978","September 30, 2019",,Mktg,Marketing Executive,Active,Delhi,40000,15,4,72,2
+E0661,Meera,Mishra,meera.mishra661@acmecorp.com,M,1976-10-09,16-Feb-2009,25/03/2020,IT Support,IT Manager,Terminated,Delhi,36000,0,5,65,7
+E0260,  NEHA,Khan,?,FEMALE,25/08/1988,"April 02, 2013",,IT Support,Support Engineer,Active,Bengaluru,68000,5,4,88,2
+E0205,Liam,Nair,liam.nair205@acmecorp.com,male,05-Apr-1973,16/11/2011,,Sales,Sales Manager,Active,Bengaluru,63500,8,n/a,74,365
+E0897,Rohan,Srivastava,rohan.srivastava897@acmecorp.com,Female,20-Mar-1975,2029-02-18,,Marketing,Content Strategist,Active,Bengaluru,56500,5,4,63,2
+E0637,Rohan,Khan,rohan.khan637@acmecorp.com,Male,08/10/1993,NaN,,Finance,Financial Analyst,Active,Bengaluru,"40,000",5,5,77,1
+E0818,Rohan,Wilson,rohan.wilson818@acmecorp.com,Female,"May 09, 1965",2022-02-25,,engineering,Software Engineer,Active,Hyderabad,124500,10,3,58,16
+E0078,Liam,Mishra,liam.mishra78@acmecorp.com,Male,31/03/1976,04/04/2019,29-Jun-2024,Human Resources,HR Manager,Terminated,Bangalore,-,12,2,87,-
+E0085,Liam,Iyer,john.doe@,Male,17-Jun-1993,16/10/2023,,SALES,Account Manager,Active,Mumbai,52000.0,5,Excellent,67,8
+E0953,Kavya,Joshi,kavya.joshi953@acmecorp.com,Female,"December 14, 1964","June 02, 2021",,Finance,NaN,Active,lucknow,63500,0,N/A,,0
+E0083,Daniel,Smith,daniel.smith83@acmecorp.com,m ,"January 03, 1994",2017-05-20,,Finance,Finance Manager,Active,Lucknow,53000,0,4,63,10
+E0433,  ANJALI,Patel,anjali.patel433@acmecorp.com,Female,04-Jan-1995,02/10/2024,30/11/2024,Finance,Accountant,Terminated,Delhi,93500,0,3.0,61,9
+E0454,Olivia,Khan,olivia.khan454@acmecorp.com,MALE,20/10/1960,"March 06, 2020",,Mktg,Marketing Executive,Active,?,65500,8,4,NaN,3
+E0494,Divya,Sharma,divya.sharma494@acmecorp.com,Female,28-Sep-1997,"September 18, 2021",,IT Support,IT Manager,Active,Lucknow,"64,500",10,-,,3
+E0882,Ritu,Brown,ritu.brown882@acmecorp.com,f,17-Sep-1982,2006-06-28,,IT Support,System Administrator,active,Bengaluru,"Rs. 71,500",15,3,70,2
+E0381,Emma,Mishra,emma.mishra381@acmecorp.com,male,20-Jul-1986,26/09/2017,,FINANCE,NaN,Active,Mumbai,,8,1,67,3
+E0698,Priya,Singh,priya.singh698@acmecorp.com,Female,27/11/1963,23/06/2012,,IT Support,IT Manager,Active,Pune,77000,,3,91,6
+E0347,Rahul,Tiwari,rahul.tiwari347@acmecorp.com,M,"December 31, 1996","September 27, 2019",,Engineering,Senior Engineer,Active,Hyderabad,64500,n/a,4,73,6
+E0006,Liam,gupta ,liam.gupta6@acmecorp.com,m ,1997-03-15,20-Apr-2023,,Mktg,Content Strategist,Active,DELHI,58000,8,3,79,4
+E0311,Ritu,Reddy,ritu.reddy311@acmecorp.com,Female,1973-08-31,25/02/2005,07/09/2012,hr,N/A,Terminated,n/a,69000,10,Average,73,16
+E0542,Divya,Wilson,divya.wilson542@acmecorp.com,MALE,09-Aug-1981,29-Oct-2008,,Marketing,Content Strategist,ACTIVE ,Hyderabad,88500,5,-1,68,9
+E0105,Kavya,Wilson,kavya.wilson105@acmecorp.com,f,15/07/1978,2006-03-21,,Marketing,Content Strategist,Active,Pune,48000.0,10,3,56,3
+E0098,Manish,tiwari ,manish.tiwari98@acmecorp.com,M,22/07/1995,09-Jun-2020,,Human Resources,HR Executive,Active,Bengaluru,"Rs. 35,000",15,3,72,4
+E0333,Priya,Pandey,priya.pandey333@acmecorp.com,Female,10/02/1974,20/11/2023,,engineering,Software Engineer,Active,Bengaluru ,48500,5,?,74,6
+E0459,Emma,Singh,emma.singh459@acmecorp.com,Female,1962-03-07,2018-04-28,,Marketing,Brand Manager,On Leave,Lucknow,36500,0,4,75,4
+E0315,Pooja,Gupta,pooja.gupta315@acmecorp.com,Female,10/10/1991,18-Jun-2014,,IT,System Administrator,Active,Bengaluru ,61000,15,4,76,3
+E0517,  AARAV,Brown,n/a,Female,2031-05-01,"March 11, 2020",16-Jun-2024,I.T. Support,Support Engineer,Terminated,Delhi,50000,0,5,-,7
+E0959,Sanjay,Smith,sanjay.smith959@acmecorp.com,Female,18-Mar-1986,"March 10, 2016",,FINANCE,Financial Analyst,active,Bengaluru,72000,5,5,79,4
+E0282,  RAHUL,Tiwari,rahul.tiwari282@acmecorp.com,female,25-Sep-1969,2015-10-03,,IT Support,IT Manager,Active,NaN,34000,5,4,83,10
+E0267,Priya,Tiwari,priya.tiwari267@acmecorp.com,MALE,1962-09-14,18/12/2025,15/09/2026,Human Resources,Recruiter,Terminated,Bangalore,64000,15,3,n/a,0
+E0519,Vikram,Yadav,vikram.yadav519@acmecorp.com,Male,01/07/1969,04/04/2014,2025-10-31,IT Support,System Administrator,Terminated,Hyderabad,78500,8,n/a,67,0
+E0595,Pooja,Sharma,pooja.sharma595@acmecorp.com,female,"January 24, 1982",29-Mar-2026,,Human Resources,Recruiter,Active,Mumbai,46000,12,3,65,1
+E0865,Rajesh,patel ,rajesh.patel865@acmecorp.com,male,24/05/1985,"April 19, 2021",,Marketing,Content Strategist,Active,Delhi,71500,5,4,,NaN
+E0561,Pooja,Brown,pooja.brown561@acmecorp.com,Female,"January 29, 1963","August 13, 2025",,IT  Support,IT Manager,Active,Mumbai,57500,8,5,57,6
+E0967,  NEHA,reddy ,neha.reddy967@acmecorp.com,Male,1989-10-22,12/10/2021,,Human Resources,Recruiter,Active,Lucknow,72500,15,3,82,0
+E0577,Emma,Khan,emma.khan577@acmecorp.com,Female,18/08/1985,2007-12-11,,Finance,Accountant,On Leave,Pune,"48,500",8,NULL,97,N/A
+E0119,Aarav,Verma,aarav.verma119@acmecorp.com,Male,26-Nov-1979,24/09/2008,,IT  Support,?,Active,Lucknow,37500,8,2.0,89,3
+E0966,Sanjay,Iyer,sanjay.iyer966@acmecorp.com,Male,1982-08-23,"April 11, 2019",,Engineering,Software Engineer,Active,Pune,,8,5,79,999
+E0251,Daniel,Taylor,daniel.taylor251@acmecorp.com,M,21-Dec-1988,14/04/2008,2010-05-16,Sales,Account Manager,Terminated,Pune,80500,15,4,-,5
+E0426,Sophia,tiwari ,sophia.tiwari426@acmecorp.com,Female,07/01/1994,"April 02, 2014","August 06, 2016",Marketing,Brand Manager,Terminated,Mumbai,?,10,3,81,4
+E0286,Neha,Mishra,neha.mishra286@acmecorp.com,M,"July 26, 1978",10-Jan-2006,,Sales,Account Manager,Active,Hyderabad,44500,12,2,79,7
+E0856,Emma,Nair,emma.nair856@acmecorp.com,Female,25/02/1984,25-Apr-2012,,Engineering,Software Engineer,Active,Bengaluru,122500,8,5,89,3
+E0010,Manish,Srivastava,manish.srivastava10@acmecorp.com,Male,1977-12-29,03-Jan-2011,,Human Resources,N/A,Active,Bengaluru,31500,10,3,77,7
+E1000,  ARJUN,Khan,sam smith@acmecorp.com,Male,1981-07-12,09/09/2014,2022-04-08, Human Resources ,HR Executive,Terminated,Bangalore,48000,8,5.0,86,10
+E0197,Aarav,Pandey,aarav.pandey197@acmecorp.com,female,"May 09, 1977","May 17, 2013",,Human Resources,Recruiter,Active,Mumbai,NaN,5,2,65,18
+E0669,Anjali,Iyer,anjali.iyer669@acmecorp.com,Female,"July 20, 1978",03/04/2012,,Engineering,Senior Engineer,Active,Pune,125000,5,3.0,75,5
+E0082,Rajesh,Patel,rajesh.patel82@acmecorp.com,Male,28/09/1986,23-Sep-2020,"December 03, 2020",Sales,Account Manager,Terminated,Pune,70500.0,10,4,79,10
+E0468,Sanjay,Wilson,sanjay.wilson468@acmecorp.com,Male,1989-01-11,03-Nov-2010,,Eng,QA Analyst,Active,Pune,83000,0,4,87,6
+E0694,Pooja,patel ,pooja.patel694@acmecorp.com,Female,29/08/1970,2013-05-03,,Human Resources,HR Manager,ACTIVE ,Delhi,46000,0,4,66,9
+E0685,Aarav,Iyer,aarav.iyer685@acmecorp.com,f,"January 11, 1973",2009-05-05,,engineering,QA Analyst,ACTIVE ,Lucknow,"Rs. 111,500",15,Excellent,63,2
+E0240,Sanjay,srivastava ,sanjay.srivastava240@acmecorp.com,M,04-Jun-1991,2011-11-16,,human resources,Recruiter,Active,Bengaluru,33500,15,2,999,2
+E0362,Priya,Verma,priya.verma362@acmecorp.com,female,11-Jan-1963,"April 23, 2005",,HR,Recruiter,Active,lucknow,69000,12,4,79,2
+E0212,  ROHAN,Iyer,rohan.iyer212@acmecorp.com,m ,"December 23, 1968","October 02, 2007",,IT Support,System Administrator,Active,,"Rs. 67,500",10,2,67,10
+E0793,Sneha,Smith,sneha.smith793@acmecorp.com,,1981-10-23,31/03/2016,,Sale,Account Manager,Active,Pune,"Rs. 53,500",12,4,62,11
+E0596,  ANANYA,Nair,ananya.nair596@acmecorp.com,MALE,"August 03, 1984",2013-05-19,,Engineering,Software Engineer,Active,Delhi,97500,15,4,89,1
+E0533,Amit,Smith,amit.smith533@acmecorp.com,Female,10/04/1969,13/08/2016,"September 30, 2020",HR,Recruiter,Terminated,Lucknow,74500,0,Good,83,5
+E0228,Rajesh,Iyer,rajesh.iyer228@acmecorp.com,FEMALE,25-Mar-1994,16-Oct-2015,,Sales,Sales Executive,Active,Mumbai,45500,10,3,62,2
+E0947,Rajesh,Tiwari,rajesh.tiwari947@acmecorp.com,M,01/05/1988,2022-04-26,,marketing,Marketing Executive,Active,Pune,36500,15,4,76,1
+E0636,Liam,khan ,liam.khan636@acmecorp.com,Male,"May 04, 1985",10-May-2008,,Sale,Sales Manager,ACTIVE ,Pune,82000,15,5,51,6
+E0425,Divya,Singh,divya.singh425@acmecorp.com,male,1987-12-13,11/02/2019,,Human Resources,Recruiter,Active,Delhi,"$38,000",12,2,58,0
+E0980,Divya,Brown,divya.brown980@acmecorp.com,m ,1995-01-29,2018-07-25,,Mktg,Marketing Executive,Active,Lucknow,"$82,000",10,4,68,1
+E0178,Vikram,Pandey,vikram.pandey178@acmecorp.com,Male,"December 14, 1974","October 30, 2006",,Mktg,Marketing Executive,Active,Pune,45000,?,2,70,1
+E0948,Arjun,Johnson,arjun.johnson948@acmecorp.com,F,1992-05-13,21/05/2017,22/07/2017,Marketing,Content Strategist,Terminated,Delhi,59500,15,?,77,9
+E0486,Rajesh,Mishra,rajesh.mishra486@acmecorp.com,NULL,07-Jul-1980,09-Oct-2019,,human resources,HR Manager,Active,Lucknow,9999999,12,3,72,11
+E0451,  PRIYA,Sharma,priya.sharma451@acmecorp.com,Male,21/04/1988,04/04/2010,,Finance,Financial Analyst,Active,Delhi,70000,5,3,72,6
+E0546,Ritu,Brown,ritu.brown546@acmecorp.com,Female,1981-08-19,16/10/2019,,Human Resources,HR Executive,Active,Pune,61000,15,3,63,3
+E0535,Kavya,Taylor,kavya.taylor535@acmecorp.com,female,19/10/1967,13/06/2013,,Marketing,Brand Manager,Active,DELHI,59500,12,2,75,20
+E0809,Amit,Patel,NaN,female,"February 14, 1990",25/01/2010,,Finance ,Finance Manager,On Leave,Hyderabad,83500,12,4.0,67,2
+E0458,Sophia,Verma,sophia.verma458@acmecorp.com,Male,"July 10, 1965",2013-03-23,,marketing,n/a,Active,Pune,69500,8,-1,58,6
+E0008,Ritu,Yadav,ritu.yadav8@acmecorp.com,F,1991-06-25,18/10/2024,,IT Support,System Administrator,Active,Delhi,"$33,500",5,n/a,83,1
+E0884,Neha,Johnson,neha.johnson884@acmecorp.com,Female,"October 30, 1985",05-Nov-2006,,SALES,Account Manager,Active,Pune,32000,5,5,62,1
+E0156,Vikram,taylor ,vikram.taylor156@acmecorp.com,Female,"September 30, 1975",2005-02-20,,SALES,Account Manager,Active,,39000,5,3,79,1
+E0358,Olivia,wilson ,olivia.wilson358@acmecorp.com,-,"February 17, 1971",2017-05-31,,it support,Support Engineer,Active,Pune,34500,0,3,80,2
+E0598,Olivia,Brown,olivia.brown598@acmecorp.com,f,"September 17, 1990",2014-10-18,, Marketing ,Brand Manager,Active,Bengaluru,47000,5,4,69,2
+E0224,Sanjay,Nair,sanjay.nair224@acmecorp.com,Female,"April 10, 1963",2020-06-12,,Sales,Account Manager,Active,Delhi,45000,8,4,73,10
+E0330,Emma,Mishra,emma.mishra330@acmecorp.com,M,"November 30, 1995",27-Jul-2020,2021-08-08,IT Support,IT Manager,Terminated,NaN,39500,8,3.0,79,4
+E0885,Meera,Mishra,meera.mishra885@acmecorp.com,Male,28-May-1978,2022-10-12,"May 23, 2025", Marketing ,Brand Manager,Terminated,Pune,69000,12,N/A,68,14
+E0492,Anjali,Johnson,anjali.johnson492@acmecorp.com,F,1965-12-13,2020-12-07,,Sales,Sales Manager,Active,Pune,36500,8,3,43,6
+E0860,Manish,Reddy,sam smith@acmecorp.com,F,23-Nov-1971,"January 25, 2006",,Engineering,Senior Engineer,ACTIVE ,Hyderabad,122500.0,15,4,66,4
+E0399,Karan,smith ,karan.smith399@acmecorp.com,F,1985-06-18,"August 23, 2017",,IT  Support,System Administrator,Active,Delhi,45500,10,4,75,11
+E0744,Ritu,Patel,ritu.patel744@acmecorp.com,Female,23-Jan-1961,2018-11-23,,engineering,Software Engineer,Active,Pune,50500,0,4,62,10
+E0921,Aarav,Reddy,aarav.reddy921@acmecorp.com,Male,1964-10-08,"September 24, 2014",,SALES,Sales Manager,Active,Delhi,75000,15,Good,82,12
+E0559,  PRIYA,Pandey,priya.pandey559@acmecorp.com,Male,1970-05-23,"October 19, 2018",,Marketing,Brand Manager,Active,Lucknow,45000,5,3,72,6
+E0717,Liam,Pandey,liam.pandey717@acmecorp.com,Non-binary,"August 29, 1973",08-Aug-2025,17/04/2026,marketing,Brand Manager,Terminated,Hyderabad,84000.0,0,3,83,5
+E0903,Arjun,Taylor,arjun.taylor903@acmecorp.com,Female,14-Jun-1997,19/03/2019,,Sales,Sales Executive,Active,Hyderabad,65500,5,3.0,62,7
+E0629,Vikram,tiwari ,vikram.tiwari629@acmecorp.com,m ,"October 04, 1972","May 13, 2018",,it support,Support Engineer,active,Delhi,72000,5,3,77,13
+E0567,Rahul,Gupta,rahul.gupta567@acmecorp.com,F,03/03/1964,2013-12-13,,ENGINEERING,Senior Engineer,Active,Delhi,"Rs. 105,000",10,3,86,1
+E0586,Olivia,Taylor,olivia.taylor586@acmecorp.com,Female,27-Sep-1977,01/02/2011,25/04/2019,Marketing,Brand Manager,TERMINATED ,Bengaluru,87500,10,5,75,2
+E0645,  ANANYA,Patel,@acmecorp.com,Male,"January 07, 1961",11/06/2012,,Finance,Financial Analyst,Active,Hyderabad,96500,8,1,71,1
+E0781,Olivia,Khan,olivia.khan781@acmecorp.com,M,"July 09, 1972","April 29, 2005",,finance,Financial Analyst,Active,Bengaluru,72000,12,4,80,12
+E0737,  ANJALI,iyer ,anjali.iyer737@acmecorp.com,M,"November 10, 1971",11-Dec-2021,2022-04-27,Human Resources,Recruiter,Terminated,Mumbai,39500,10,2,79,7
+E0164,Rahul,Taylor,rahul.taylor164@acmecorp.com,Male,15/08/1980,2025-08-30,,Finance,Accountant,Active,Bengaluru,"93,000",15,3,,2
+E0229,Neha,Patel,neha.patel229@acmecorp.com,F,1977-08-21,2016-05-03,,Human Resources,HR Executive,Active,Lucknow,43000,0,2,58,7
+E0440,Ritu,Reddy,ritu.reddy440@acmecorp.com,f,21/07/1973,10/03/2020,,Engineering,Senior Engineer,Active,Lucknow,54500,12,3,65,2
+E0875,KAVYA,Singh,KAVYA.SINGH875@ACMECORP.COM,m ,11/06/1986,"April 04, 2006",,finance,Financial Analyst,Active,Bengaluru,52500,10,2,83,14
+E0213,Liam,Gupta,liam.gupta213@acmecorp.com,FEMALE,"December 05, 1997",02-Jul-2019,,hr,Recruiter,Active,Mumbai,65500,8,2,83,5
+E0846,Sneha,Gupta,sam smith@acmecorp.com,Female,1966-11-07,"October 17, 2011",,IT  Support,System Administrator,active,Hyderabad,"Rs. 83,000",10,5,78,0
+E0080,  SANJAY,Khan,sanjay.khan80@acmecorp.com,Female,1997-04-06,11/03/2017,,Sale,Sales Executive,Active,Hyderabad,-45000,12,3,74,2
+E0149,Divya,singh ,divya.singh149@acmecorp.com,,"July 24, 1978",2012-08-08,"August 17, 2021",Finance,Accountant,Terminated,Mumbai,67500,15,3,,6
+E0303,Anjali,Taylor,anjali.taylor303@acmecorp.com,F,1984-10-21,09-Feb-2026,,engineering,Senior Engineer,ACTIVE ,Lucknow,90000,12,3,60,16
+E0421,Amit,Verma,amit.verma421@acmecorp.com,Female,27-Jul-1970,"September 07, 2015",,finance,Finance Manager,Active,Hyderabad,56000,12,3,70,1
+E0406,Sophia,Wilson,sophia.wilson406@acmecorp.com,M,1968-03-02,06-Jul-2018,,Marketing,Marketing Executive,Active,Hyderabad,49000,0,Excellent,79,12
+E0812,Olivia,Nair,olivia.nair812@acmecorp.com,Male,"December 11, 1972","September 03, 2008",06-Apr-2018,FINANCE,Financial Analyst,Terminated,Hyderabad,57000,12,4.0,-20,2
+E0762,Sneha,singh ,sneha.singh762@acmecorp.com,Female,"August 28, 1967",27-Sep-2023,,Finance ,Finance Manager,active,Hyderabad,44500,5,2,78,15
+E0044,Neha,Yadav,neha.yadav44@acmecorp.com,Non-binary,1978-03-25,03-Dec-2018,,Sales,Sales Manager,Active,Delhi,77000,10,4,87,1
+E0902,Olivia,Mishra,olivia.mishra902@acmecorp.com,?,"July 13, 1980",22/01/2016,,Marketing,Content Strategist,Active,Lucknow,,5,3,69,3
+E0134,Daniel,Nair,daniel.nair134@acmecorp.com,M,15/12/1996,"May 10, 2025",14/04/2026,Human Resources,Recruiter,Terminated,Lucknow,53000,0,0,73,4
+E0844,Arjun,Smith,arjun.smith844@acmecorp.com,FEMALE,13/06/1994,19-Aug-2022,,Sales,Sales Executive,Active,Pune,90500,5,?,95,0
+E0312,Ritu,Patel,ritu.patel312@acmecorp.com,male,"July 30, 1996",14-Aug-2017,,Sales,Account Manager,Active,Delhi,74500,10,2,80,6
+E0409,Sanjay,Nair,sanjay.nair409@acmecorp.com,Non-binary,1992-04-25,2010-05-01,,Sales ,Sales Executive,Active,Bengaluru,36000,10,5,67,1
+E0528,Arjun,Brown,arjun.brown528@acmecorp.com,Female,17/07/1969,30-Apr-2025,,Finance,Finance Manager,Active,Hyderabad,70000,10,4,58,5
+E0811,Ananya,Gupta,ananya.gupta811@acmecorp.com,Male,05/10/1975,2011-11-29,,Sales,Account Manager,ON LEAVE ,Bengaluru,34000,15,?,74,2
+E0530,  RAJESH,Sharma,rajesh.sharma530@acmecorp.com,Female,"November 23, 1982",2007-01-12,,Finance,Finance Manager,Active,Hyderabad,51500,15,2,62,20
+E0918,Olivia,Iyer,olivia.iyer918@acmecorp.com,M,"June 24, 1994","October 04, 2023",,marketing,Marketing Executive,Active,Delhi,82500.0,10,3,84,2
+E0831,Sophia,Singh,sophia.singh831@acmecorp.com,Female,1989-12-11,29-Feb-2008,,Human Resources,HR Manager,Active,Delhi,"$47,500",12,n/a,78,1
+E0001,Neha,Mishra,neha.mishra1@acmecorp.com,Female,1961-02-13,2021-08-19,,IT Support,Support Engineer,active,Pune,50500.0,N/A,2,76,1
+E0361,Kavya,Brown,kavya.brown361@acmecorp.com,f,1977-05-08,"April 22, 2024",26/07/2025,Sales,Sales Executive,Terminated,Bengaluru,"Rs. 43,500",0,Average,86,n/a
+E0383,Sanjay,Srivastava,sanjay.srivastava383@acmecorp.com,m ,21/12/1966,?,,Marketing,Marketing Executive,Active,Hyderabad,77500,n/a,NaN,59,3
+E0317,Rajesh,Nair,rajesh.nair317@acmecorp.com,female,"June 30, 1981",22-Jan-2018,,Finance,Finance Manager,Active,Mumbai,86500,15,Excellent,69,1
+E0942,Neha,Smith,neha.smith942@acmecorp.com,Male,1978-08-25,03/04/2022,,Eng,Senior Engineer,Active,Hyderabad,58500.0,5,3,80,0
+E0605,Karan,Smith,karan.smith605@acmecorp.com,Male,01/08/1994,2014-09-04,,Finance,Finance Manager,Active,Mumbai,97000,8,Average,76,2
+E0429,Sophia,tiwari ,sophia.tiwari429@acmecorp.com,Male,"September 15, 1976",15/06/2005,,Finance,Financial Analyst,Active,Bengaluru,43500,15,4.0,67,4
+E0588,Rohan,smith ,rohan.smith588@acmecorp.com,?,1967-06-27,2013-11-27,,HR,HR Executive,Active,Lucknow,35500,10,3,74,2
+E0987,Daniel,Gupta,daniel.gupta987@acmecorp.com,Female,20/02/1984,"October 27, 2006",,Finance,Financial Analyst,Active,Pune,51500,10,4,93,10
+E0789,Amit,Pandey,amit.pandey789@acmecorp.com,Male,06-Apr-1990,30/05/2016,26/09/2017,Human Resources,Recruiter,Terminated,Lucknow,"Rs. 46,500",8,3,77,5
+E0173,  SOPHIA,Verma,sophia.verma173@acmecorp.com,Male,"March 31, 1977",19/05/2015,,Marketing,Brand Manager,Active,Hyderabad,56500,15,4,73,16
+E0126,Pooja,Khan,pooja.khan126@acmecorp.com,Female,15/03/1987,25/11/2021,,IT Support,Support Engineer,ACTIVE ,Mumbai,79000,5,5,68,NaN
+E0658,Sanjay,Joshi,sanjay.joshi658@acmecorp.com,Male,28/07/1978,2026-07-24,,Human Resources,HR Manager,Active,N/A,60000,0,2,78,
+E0520,Priya,Brown,priya.brown520@acmecorp.com,Male,1968-02-19,"January 19, 2020",, Engineering,Software Engineer,Active,Hyderabad,99500,0,2,87,0
+E0799,Vikram,Tiwari,vikram.tiwari799@acmecorp.com,Male,1979-12-22,"April 10, 2015",,Marketing,Brand Manager,Active,Mumbai,,5,3,63,14
+E0996,Divya,Joshi,divya.joshi996@acmecorp.com,male,"April 20, 1998",25-Oct-2026,,IT Support,Support Engineer,Active,Hyderabad,61000.0,10,3,63,1
+E0091,Vikram,Taylor,vikram.taylor91@acmecorp.com,Female,1890-01-01,"August 13, 2021",, Human Resources ,Recruiter,Active,Lucknow,65500,5,3,72,5
+E0622,Olivia,gupta ,olivia.gupta622@acmecorp.com,f,1996-12-11,22/11/2020,,IT Support,Support Engineer,Active,Lucknow,82000,5,2,96,5
+E0182,  SOPHIA,Singh,sophia.singh182@acmecorp.com,Female,13-Dec-1966,25/09/2006,,Engineering,Software Engineer,Active,Hyderabad,87500,15,3,74,8
+E0364,  RAJESH,Patel,rajesh.patel364@acmecorp.com,non binary,12-Jun-1972,16-Nov-2006,,marketing,Marketing Executive,Active,Delhi,52000,12,3,74,10
+E0275,Rahul,Khan,rahul.khan275@acmecorp.com,Male,1985-11-26,31-May-2018,,Marketing,Content Strategist,ACTIVE ,Delhi,46000,15,5,72,7
+E0787,Amit,Srivastava,amit.srivastava787@acmecorp.com,Female,"May 30, 1988",2006-06-06,05-Feb-2008,finance,Finance Manager,Terminated,Mumbai,96500,10,4,57,5
+E0987,Daniel,Gupta,daniel.gupta987@acmecorp.com,Female,20/02/1984,"October 27, 2006",,Finance,Financial Analyst,Active,Pune,51500,10,4,93,10
+E0070,Sanjay,Srivastava,sanjay.srivastava70@acmecorp.com,Male,1971-09-02,"July 03, 2013",,ENGINEERING,Software Engineer,Active,Bangalore,58000,8,Good,53,8
+E0292,Olivia,Joshi,olivia.joshi292@acmecorp.com,Female,14/06/1978,2005-04-08,,Marketing,Brand Manager,Active,Mumbai,n/a,0,Good,64,14
+E0132,Olivia,Joshi,olivia.joshi132@acmecorp.com,FEMALE,17/07/1965,15-Mar-2015,,Sales,Sales Manager,ACTIVE ,Pune,70000,8,3,46,8
+E0301,Priya,Singh,priya.singh301@acmecorp.com,Male,18/06/1982,"September 20, 2021",,IT Support,Support Engineer,On Leave,Lucknow,76000.0,8,4,88,12
+E0527,Aarav,johnson ,aarav.johnson527@acmecorp.com,F,1963-06-06,"April 26, 2021",,IT Support,IT Manager,Active,mumbai ,63000,12,2,54,2
+E0327,Arjun,Gupta,arjun.gupta327@acmecorp.com,Female,13/03/1960,"October 22, 2020",,Finance,Financial Analyst,Active,Hyderabad,"66,500",5,?,60,2
+E0145,Meera,Reddy,meera.reddy145@acmecorp.com,Male,09/11/1988,"July 18, 2007",,Sales,Account Manager,Active,Lucknow,37000,10,4,71,12
+E0573,Anjali,Iyer,anjali.iyer573@acmecorp.com,Non-binary,"August 29, 1977",19-Apr-2024,,Mktg,Content Strategist,Active,Pune,77000,12,3,74,3
+E0644,Pooja,Sharma,pooja.sharma644@acmecorp.com,m ,1962-06-12,"June 15, 2010",2013-11-05,Human Resources,Recruiter,Terminated,Lucknow,45000,8,NULL,83,5
+E0707,Emma,Srivastava,emma.srivastava707@acmecorp.com,Female,20/04/1976,2013-10-17,,Marketing,Content Strategist,active,Mumbai,82000.0,?,4,99,1
+E0136,Olivia,Mishra,olivia.mishra136@acmecorp.com,f,1984-03-25,"May 27, 2014",,IT  Support,IT Manager,Active,Pune,31000,?,Below Average,64,2
+E0507,Sophia,Singh,sophia.singh507@acmecorp.com,Male,15/10/1961,23-Apr-2020,01-Sep-2024,Mktg,Marketing Executive,Terminated,Hyderabad,36500,15,4,70,-3
+E0740,Rahul,Joshi,rahul.joshi740@acmecorp.com,Male,"November 15, 1975",13-Jun-2026,20-Sep-2026,Mktg,Brand Manager,terminated,Lucknow,33500,8,3,78,5
+E0165,Rahul,Yadav,rahul.yadav165@acmecorp.com,Female,26-Dec-1972,02-Aug-2007,,IT Support,System Administrator,ACTIVE ,Hyderabad,43500,10,5.0,77,13
+E0029,  ANJALI,Reddy,anjali.reddy29@acmecorp.com,Male,"August 04, 1981",18-Oct-2009,"March 12, 2011",Finance ,Financial Analyst,Terminated,Bengaluru,"Rs. 42,500",8,4,70,2
+E0621,Kavya,Brown,kavya.brown621@acmecorp.com,f,1980-12-29,2022-12-19,,Finance,Accountant,active,Bengaluru,37000,8,Good,70,2
+E0194,Aarav,Johnson,aarav.johnson194@acmecorp.com,?,"December 21, 1964",08/10/2023,08-Nov-2026,Fin.,Accountant,terminated,Pune,35500,5,2,93,365
+E0482,Aarav,Srivastava,aarav.srivastava482@acmecorp.com,m ,15-May-1964,2022-01-12,,Finance,Accountant,Active,Pune,,8,2,68,5
+E0704,Sanjay,Wilson,sanjay.wilson704@acmecorp.com,n/a,27/03/1988,22/12/2024,,Marketing,Brand Manager,Active,Mumbai,44500,5,4.0,77,5
+E0434,Karan,Joshi,karan.joshi434@acmecorp.com,M,22/06/1980,"February 19, 2006",08-Jan-2022,Engineering,Software Engineer,terminated,Bengaluru,83000,12,3.0,72,0
+E0606,Ananya,Johnson,ananya.johnson606@acmecorp.com,Male,31-Aug-1992,07/08/2011,,ENGINEERING,QA Analyst,Active,Bengaluru,82000,15,3,74,6
+E0170,Manish,Wilson,manish.wilson170@acmecorp.com,m ,"January 31, 1994",2025-01-25,,Finance ,Finance Manager,Active,Pune,65000,8,Good,100,
+E0555,Anjali,Reddy,anjali.reddy555@acmecorp.com,Non-binary,"April 08, 1991",09-Aug-2024,,marketing,Brand Manager,Active,lucknow,36000.0,0,5,72,7
+E0141,Vikram,Mishra,n/a,Female,18-May-1995,24/09/2026,,SALES,Sales Executive,Active,Delhi,53000,0,3,74,2
+E0174,  PRIYA,Iyer,priya.iyer174@acmecorp.com,Male,1987-02-20,2015-10-17,,Engineering,Senior Engineer,Active,Mumbai,83000,15,5,78,3
+E0007,Daniel,Pandey,daniel.pandey7@acmecorp.com,Male,"July 12, 1964",11/07/2013,,Human Resources,HR Executive,Active,Mumbai,56500,5,Good,66,1
+E0708,Meera,Iyer,meera.iyer708@acmecorp.com,Female,06/12/1962,2015-08-30,,Finance,Accountant,Active,Mumbai,74000,8,3,63,1
+E0549,Liam,Sharma,liam.sharma549@acmecorp.com,female,01-May-1978,13-Oct-2010,,Marketing,Brand Manager,Active,Lucknow,74500,12,4,81,1
+E0718,Pooja,Verma,pooja.verma718@acmecorp.com,MALE,1978-02-17,05-Jan-2024,,Marketing,Brand Manager,Active,Hyderabad,"$88,000",0,4,65,0
+E0569,Neha,Wilson,@acmecorp.com,Male,27/11/1971,21-Aug-2009,,IT Support,Support Engineer,Active,Lucknow,"Rs. 73,000",0,3,83,14
+E0074,Anjali,Tiwari,anjali.tiwari74@acmecorp.com,Male,1993-07-20,"February 08, 2014",,Marketing,Brand Manager,Active,Lucknow,60500,8,-,71,3
+E0755,Priya,Reddy,priya.reddy755@acmecorp.com,female,"January 21, 1989",07-Aug-2011,,Finance,Financial Analyst,Active,Mumbai,"73,500",15,3,64,7
+E0515,Ritu,Gupta,ritu.gupta515@acmecorp.com,Male,"December 31, 1972",26/08/2022,,Marketing,Marketing Executive,Active,Bengaluru ,"$57,500",10,-,78,12
+E0239,Ritu,Reddy,ritu.reddy239@acmecorp.com,Male,25/08/1967,"October 04, 2016",,marketing,Content Strategist,Active,Pune,83500,5,4,85,5
+E0146,Ritu,Mishra,ritu.mishra146@acmecorp.com,Male,19-Apr-1963,03-Mar-2025,,IT Support,System Administrator,Active,Mumbai,74500,12,3,66,7
+E0874,Vikram,Singh,vikram.singh874@acmecorp.com,m ,1993-05-16,25/08/2016,05/03/2019,Finance,Finance Manager,terminated,Mumbai,73000,10,Good,71,5
+E0235,Rajesh,Mishra,rajesh.mishra235@acmecorp.com,Male,1983-04-18,"April 02, 2015",,SALES,Account Manager,Active,Hyderabad,87000,8,3,NULL,9
+E0221,Olivia,Wilson,olivia.wilson221@acmecorp.com,Male,"December 01, 1966","November 03, 2008",,MARKETING,Brand Manager,Active,Hyderabad,36000,0,2,87,8
+E0215,Ananya,taylor ,ananya.taylor215@acmecorp.com,Male,"June 15, 1995","July 09, 2024",,Engineering,Software Engineer,Active,Hyderabad,119000.0,5,4,79,6
+E0729,  NOAH,Sharma,noah.sharma729@acmecorp.com,male,14-May-1962,08/04/2025,,Sales,Sales Manager,Active,Hyderabad,68500,10,4,n/a,5
+E0133,Ananya,srivastava ,ananya.srivastava133@acmecorp.com,Female,1970-06-27,2015-07-30,, Human Resources ,Recruiter,Active,Delhi,31500,15,4.0,60,14
+E0651,OLIVIA,Yadav,OLIVIA.YADAV651@ACMECORP.COM,Male,04-Sep-1973,"June 25, 2012",,engineering,QA Analyst,Active,n/a,56000,8,2,60,12
+E0735,Rohan,Mishra,rohan.mishra735@acmecorp.com,f,"November 09, 1995",02-Sep-2025,2026-03-26,Finance,Accountant,TERMINATED ,lucknow,80000,10,3,71,
+E0724,Ananya,Iyer,ananya.iyer724@acmecorp.com,MALE,"January 24, 1968",2015-03-12,,Finance,Finance Manager,Active,Bangalore,,5,Good,90,0
+E0423,  DANIEL,Mishra,daniel.mishra423@acmecorp.com,Female,07/07/1963,"April 28, 2020",,HR,HR Manager,Active,Mumbai,58500,8,3,75,3
+E0186,Noah,Reddy,noah.reddy186@acmecorp.com,Female,06-Oct-1979,11-May-2015,,IT,IT Manager,Active,Bengaluru,52000,5,2,74,1
+E0042,Kavya,Taylor,kavya.taylor42@acmecorp.com,Female,2031-05-01,"April 29, 2012",,Human Resources,HR Executive,Active,Bengaluru,66500,5,5,100,2
+E0676,Aarav,khan ,aarav.khan676@acmecorp.com,Female,1979-10-27,13-Oct-2006,,Finance,Financial Analyst,Active,Mumbai,76000,12,Good,60,1
+E0109,Neha,iyer ,neha.iyer109@acmecorp.com,Female,06-Apr-1972,27-Apr-2014,"December 28, 2024",marketing,Brand Manager,Terminated,Bengaluru,89000,5,4,59,3
+E0759,Rajesh,Iyer,rajesh.iyer759@acmecorp.com,Female,20-Apr-1965,2028-07-09,2024-10-18,Human Resources,HR Manager,Terminated,Hyderabad,38000,?,3,94,7
+E0057,Priya,Khan,priya.khan57@acmecorp.com,Non-binary,1996-03-06,2018-08-19,,sales,Sales Executive,Active,Hyderabad,69500,0,4,73,8
+E0722,Aarav,Mishra,aarav.mishra722@acmecorp.com,NULL,1966-01-09,06/04/2005,,IT Support,Support Engineer,Active,Bengaluru,69500,15,5,84,365
+E0661,Meera,Mishra,meera.mishra661@acmecorp.com,M,1976-10-09,16-Feb-2009,25/03/2020,IT Support,IT Manager,Terminated,Delhi,36000,0,5,65,7
+E0802,Anjali,Patel,anjali.patel802@acmecorp.com,FEMALE,N/A,2014-11-21,,Sale,?,Active,Lucknow,"Rs. 80,000",15,4,68,1
+E0484,Karan,Singh,karan.singh484@acmecorp.com,Female,1964-10-18,2010-09-15,,IT Support,System Administrator,Active,Bengaluru,"$79,500",5,4,83,5
+E0469,  SANJAY,Joshi,sanjay.joshi469@acmecorp.com,Female,"March 15, 1968",2007-07-22,,Sales,Account Manager,active,Pune,52500,10,3,87,23
+E0951,Rohan,johnson ,n/a,Female,1983-05-07,17-Feb-2017,,IT Support,Support Engineer,Active,Hyderabad,66500,8,5,n/a,18
+E0436,Arjun,Gupta,arjun.gupta436@acmecorp.com,Male,09-Sep-1975,21-Sep-2012,,MARKETING,Brand Manager,Active,Bengaluru ,52000,0,4,73,5
+E0025,Divya,Nair,divya.nair25@acmecorp.com,Male,07-May-1964,13/10/2019,,Engineering,Software Engineer,Active,Pune,124000,0,4,86,12
+E0683,Rahul,Joshi,rahul.joshi683@acmecorp.com,F,1995-05-10,2019-10-13,,IT Support,IT Manager,Active,Hyderabad,50000,8,4,81,5
+E0532,Meera,Khan,meera.khan532@acmecorp.com,Male,04/02/1976,28/11/2005,10/03/2025,IT Support,System Administrator,Active,Mumbai,54000,5,Average,100,3
+E0906,  LIAM,Smith,liam.smith906@acmecorp.com,Male,18/04/1961,27-Oct-2006,,sales,Sales Executive,Active,Mumbai,89500,12,2,,8
+E0968,Anjali,Sharma,anjali.sharma968@acmecorp.com,Female,10/06/1972,2019-06-28,,finance,Finance Manager,Active,Pune,46000,8,2,73,3
+E0766,Aarav,Smith,aarav.smith766@acmecorp.com,m ,1995-06-26,"November 27, 2021",,ENGINEERING,Software Engineer,Active,Lucknow,118000,5,3,75,8
+E0175,  LIAM,Iyer,liam.iyer175@acmecorp.com,NB,25/12/1988,03/11/2010,,H.R.,Recruiter,Active,Hyderabad,32000,12,4,65,0
+E0199,Sanjay,Smith,sanjay.smith199@acmecorp.com,Female,08/11/1967,17-Aug-2023,,Sales,Sales Manager,Active,Delhi,57500,,5,80,2
+E0339,Sneha,Khan,sneha.khan339@acmecorp.com,male,20/08/1996,28-Jul-2016,,Sales ,Account Manager,Active,Pune,77500,12,3,77,1
+E0052,Pooja,Johnson,pooja.johnson52@acmecorp.com,Male,"January 14, 1998",2017-06-03,,Sales,Sales Manager,Active,Bengaluru,42500,8,3,84,0
+E0384,Sneha,Gupta,sneha.gupta384@acmecorp.com,Male,"October 30, 1973",24/05/2015,,Engineering,Senior Engineer,Active,Pune,NaN,8,3,83,6
+E0631,  KAVYA,Taylor,kavya.taylor631@acmecorp.com,MALE,15-Dec-1975,02-Jul-2008,,hr,HR Manager,Active,Mumbai,35500,8,4,41,0
+E0974,Emma,Yadav,emma.yadav974@acmecorp.com,Male,01-Dec-1966,19-Nov-2011,,SALES,Sales Executive,On Leave,Mumbai,41500,5,4,84,5
+E0826,Vikram,Sharma,vikram.sharma826@acmecorp.com,Male,1978-09-20,01/05/2015,2001-01-15,I.T. Support,Support Engineer,Terminated,Bengaluru ,53500,15,4,93,2
+E0320,Rajesh,Brown,rajesh.brown320@acmecorp.com,Female,10/08/1971,2009-12-24,,human resources,HR Executive,Active,Hyderabad,40000,5,4,64,7
+E0265,Manish,Verma,manish.verma265@acmecorp.com,Female,"December 01, 1965","July 06, 2016",,Human Resources,HR Manager,ACTIVE ,Pune,68500,8,4,?,1
+E0550,Rahul,Nair,rahul.nair550@acmecorp.com,Male,12/05/1989,15-Dec-2011,,Human Resources,HR Manager,ACTIVE ,mumbai ,NULL,10,Good,86,9
+E0754,  DANIEL,Gupta,daniel.gupta754@acmecorp.com,Male,"August 01, 1973",2013-12-26,,Sales,Sales Manager,Active,Mumbai,93500,0,,,8
+E0445,Meera,Pandey,meera.pandey445@acmecorp.com,Female,14-Oct-1990,2020-10-05,,IT Support,Support Engineer,Active,mumbai ,65500,15,3,73,4
+E0396,Neha,Yadav,neha.yadav396@acmecorp.com,Male,1976-01-13,2022-03-14,,Finance,Finance Manager,Active,Pune,n/a,5,3,57,3
+E0177,Emma,Reddy,emma.reddy177@acmecorp.com,Male,15-Dec-1962,2029-02-25,,IT Support,System Administrator,Active,Pune,"49,000",15,5,62,4
+E0019,Ananya,Mishra,-,Male,30-Oct-1992,"September 19, 2021",2026-01-23,Human Resources,HR Executive,Terminated,Bengaluru,69500,12,7,71,7
+E0552,Anjali,Pandey,anjali.pandey552@acmecorp.com,Female,1984-10-06,"July 31, 2022",,ENGINEERING,Senior Engineer,active,Bengaluru,51500,8,2,52,0
+E0630,Ananya,Taylor,ananya.taylor630@acmecorp.com,F,"August 10, 1994","October 13, 2018","August 06, 2024",Sales,Sales Executive,Terminated,Delhi,N/A,0,3,52,0
+E0062,Arjun,Khan,arjun.khan62@acmecorp.com,Female,20-Feb-1967,2021-09-06,2024-04-14,Mktg,Content Strategist,Terminated,Mumbai,53500,N/A,4,62,0
+E0273,Priya,Khan,priya.khan273@acmecorp.com,FEMALE,"October 25, 1986",28/01/2020,,Human Resources,HR Manager,Active,Bengaluru,57000,10,NULL,59,12
+E0184,KAVYA,Khan,KAVYA.KHAN184@ACMECORP.COM,Non-binary,"May 07, 1992","February 25, 2020",,marketing,Marketing Executive,Active,Hyderabad,"$34,000",8,5,59,0
+E0279,Divya,Nair,sam smith@acmecorp.com,Female,22-Feb-1996,"July 07, 2024",04/03/2026,IT Support,Support Engineer,Terminated,Delhi,39000,10,4,62,7
+E0961,Ananya,Pandey,ananya.pandey961@acmecorp.com,Female,,"September 25, 2005",10/03/2025,Engineering,Senior Engineer,Active,Lucknow,"$58,500",12,NULL,65,3
+E0369,Rajesh,Gupta,rajesh.gupta369@acmecorp.com,Male,10/01/1975,07/02/2023,,Human Resources,HR Executive,Active,Hyderabad,58500,15,4,57,6
+E0988,Kavya,Reddy,kavya.reddy988@acmecorp.com,Male,"November 01, 1975",20-Oct-2026,28/11/2026,IT Support,Support Engineer,Terminated,Pune,70000,0,3,100,1
+E0635,Noah,Reddy,noah.reddy635@acmecorp.com,M,1998-02-07,05/11/2022,"June 25, 2026",IT Support,IT Manager,terminated,Hyderabad,74500,0,?,58,14
+E0603,Rohan,Brown,rohan.brown603@acmecorp.com,Male,07-Jul-1962,24-Dec-2010,,human resources,HR Executive,Active,Delhi,54500,,3.0,71,1
+E0674,Karan,sharma ,karan.sharma674@acmecorp.com,F,"April 10, 1965",2025-02-25,,IT Support,Support Engineer,Active,Mumbai,80000,0,2,67,3
+E0693,Pooja,Srivastava,pooja.srivastava693@acmecorp.com,F,12/09/1986,16/08/2007,23/07/2024,Finance,Accountant,Terminated,Mumbai,55000,10,3,52,5
+E0457,Neha,Mishra,neha.mishra457@acmecorp.com,Male,-,2023-06-16,,engineering,Software Engineer,Active,Lucknow,68500,12,3,-,13
+E0394,Meera,Pandey,meera.pandey394@acmecorp.com,Female,09-Feb-1976,05-Oct-2015,,Fin.,Finance Manager,Active,Hyderabad,86500,8,Excellent,94,8
+E0701,Kavya,Brown,kavya.brown701@acmecorp.com,Male,1983-01-22,"April 19, 2007",,Marketing,Brand Manager,Active,Delhi,36500,15,3,77,3
+E0741,Olivia,Khan,olivia.khan741@acmecorp.com,FEMALE,18-Jul-1977,06-May-2015,,IT Support,IT Manager,Active,Hyderabad,32000,5,2,86,14
+E0376,Kavya,Taylor,kavya.taylor376@acmecorp.com,Non-binary,"March 05, 1993",16-Feb-2025,,Marketing,Content Strategist,Active,Delhi,79500,15,4,81,0
+E0413,Ritu,Nair,ritu.nair413@acmecorp.com,M,"May 07, 1979",20/02/2026,,IT Support,Support Engineer,Active,Lucknow,46500,8,3,47,8
+E0075,Rohan,Taylor,rohan.taylor75@acmecorp.com,FEMALE,"November 01, 1976",24/11/2013,2018-06-05,Marketing,Brand Manager,Terminated,Pune,"55,000",5,5.0,88,0
+E0972,Aarav,srivastava ,aarav.srivastava972@acmecorp.com,male,1986-06-01,04-Jan-2006,,Sales,Account Manager,Active,Bengaluru,57000,0,3,78,8
+E0501,  ANANYA,Joshi,ananya.joshi501@acmecorp.com,m ,1976-12-02,2005-11-29,,Marketing,Marketing Executive,Active,Hyderabad,"$89,500",8,3,64,3
+E0619,Daniel,Reddy,daniel.reddy619@acmecorp.com,Female,05/08/1968,2007-03-20,,Human Resources,HR Manager,Active,DELHI,59500,,3,65,15
+E0115,Olivia,Mishra,olivia.mishra115@acmecorp.com,MALE,21/06/1964,2028-08-20,"January 18, 2017",Human Resources,HR Manager,Terminated,Pune,57500,5,3,68,7
+E0418,Priya,joshi ,priya.joshi418@acmecorp.com,Male,"February 09, 1977",15/04/2013,,engineering,Senior Engineer,Active,Mumbai,102000,5,Average,NULL,10
+E0090,Meera,Singh,john.doe@,NaN,08/04/1968,28-Aug-2026,,Finance,Financial Analyst,Active,Bengaluru,54000,10,4,58,8
+E0939,  SNEHA,Wilson,sneha.wilson939@acmecorp.com,Female,"October 01, 1997",18-Mar-2024,,Finance,Financial Analyst,ACTIVE ,Bangalore,87500,12,Good,78,19
+E0957,Divya,Nair,divya.nair957@acmecorp.com,Male,18/05/1980,"March 14, 2007",,Engineering,Senior Engineer,Active,Lucknow,111500,10,2,93,19
+E0671,Rajesh,Reddy,rajesh.reddy671@acmecorp.com,Female,27-Feb-1980,23-Mar-2019,,HR,Recruiter,active,Hyderabad,56000,12,NULL,53,19
+E0853,Olivia,Taylor,olivia.taylor853@acmecorp.com,Male,17/07/1997,30/09/2023,,Human Resources,HR Executive,Active,Pune,31500,8,2,68,13
+E0012,  VIKRAM,Johnson,vikram.johnson12@acmecorp.com,F,"November 30, 1977",13/02/2013,,Finance ,Finance Manager,Active,Lucknow,98000,-,4,83,15
+E0397,Neha,Taylor,neha.taylor397@acmecorp.com,female,"August 13, 1996",10-Nov-2015,,Sales ,Sales Manager,ACTIVE ,Bengaluru,58500,8,4,74,2
+E0589,Rohan,Reddy,rohan.reddy589@acmecorp.com,Male,29-Aug-1964,21/11/2010,,Marketing,Marketing Executive,Active,Delhi,33000,15,4,63,4
+E0043,Kavya,Patel,kavya.patel43@acmecorp.com,Female,1976-05-10,2025-03-01,10-May-2025,Human Resources,HR Manager,terminated,Pune,34000,0,2,86,3
+E0168,Daniel,Mishra,daniel.mishra168@acmecorp.com,,26-Oct-1994,22-Aug-2020,,Marketing,Marketing Executive,Active,Delhi,72000,8,2,NaN,3
+E0417,  MEERA,Joshi,meera.joshi417@acmecorp.com,M,31/10/1973,09-Aug-2022,,Finance,Accountant,ACTIVE ,Hyderabad,"$72,500",10,5,95,6
+E0835,  LIAM,taylor ,liam.taylor835@acmecorp.com,Male,"March 09, 1998",09-Feb-2024,,Engineering,QA Analyst,Active,Pune,59500,0,Below Average,79,17
+E0427,Meera,Verma,meera.verma427@acmecorp.com,male,16-May-1989,2018-04-01,,Sales,Account Manager,Active,Bengaluru,49000,5,?,70,11
+E0545,Ritu,Wilson,ritu.wilson545@acmecorp.com,NaN,28-Feb-1987,22-Apr-2007,,Finance,Accountant,Active,Hyderabad,75500,,5,69,8
+E0973,Sneha,brown ,sneha.brown973@acmecorp.com,Male,"February 18, 1977",08/10/2010,,Marketing,Content Strategist,Active,Delhi,50000.0,5,2.0,65,1
+E0693,POOJA,Srivastava,POOJA.SRIVASTAVA693@ACMECORP.COM,F,12/09/1986,16/08/2007,23/07/2024,finance,Accountant,Terminated,Mumbai,55000,10,3,52,5
+E0756,  ROHAN,Iyer,rohan.iyer756@acmecorp.com,FEMALE,15/04/1988,21-Sep-2021,,Finance,Accountant,Active,Delhi,79000,0,4,70,1
+E0678,Rahul,Gupta,rahul.gupta678@acmecorp.com,Male,06/12/1985,2023-10-19,, Human Resources ,Recruiter,Active,Bengaluru,41000.0,5,Average,62,2
+E0258,Aarav,Joshi,aarav.joshi258@acmecorp.com,Female,"July 18, 1973",2018-01-24,,sales,Account Manager,Active,Pune,74000,5,Below Average,67,35
+E0336,Noah,Smith,noah.smith336@acmecorp.com,Female,1995-01-08,07/04/2023,,Sales,Sales Executive,Active,Lucknow,"Rs. 52,500",12,4,64,2
+E0016,Daniel,tiwari ,daniel.tiwari16@acmecorp.com,Female,1982-10-09,21-Jun-2025,,Marketing,Marketing Executive,Active,mumbai ,76500,12,3,65,1
+E0695,Rajesh,Sharma,rajesh.sharma695@acmecorp.com,f,21-Nov-1994,29-May-2017,2022-06-19,Sales,Sales Executive,Terminated,Hyderabad,50000,5,2,56,-3
+E0325,Divya,Iyer,divya.iyer325@acmecorp.com,Male,03-Oct-1984,04/08/2008,,Marketing,Marketing Executive,Active,Bengaluru,87000,15,10,NULL,16
+E0837,Kavya,Tiwari,kavya.tiwari837@acmecorp.com,Female,25-Apr-1983,2008-01-19,,Finance ,Accountant,Active,Lucknow,38000.0,0,4,68,4
+E0223,Pooja,Tiwari,pooja.tiwari223@acmecorp.com,FEMALE,11/05/1961,2016-03-03,15/05/2022,Marketing,Brand Manager,Terminated,Pune,50000.0,10,Good,75,6
+E0180,Rajesh,Gupta,rajesh.gupta180@acmecorp.com,Female,12/07/1991,31/01/2026,,Engineering,QA Analyst,On Leave,Bengaluru,-,12,2,78,19
+E0100,Rohan,Khan,rohan.khan100@acmecorp.com,Non-Binary,16/06/1974,17-Jul-2018,,Fin.,Finance Manager,Active,Hyderabad,97500.0,12,2.0,62,12
+E0522,Ritu,Gupta,ritu.gupta522@acmecorp.com,Female,27-May-1989,25-Aug-2012,,Engineering,QA Analyst,active,Mumbai,0,10,5,66,1
+E0023,Rahul,Gupta,rahul.gupta23@acmecorp.com,female,1963-01-09,"April 23, 2025",,hr,HR Executive,Active,Mumbai,70500,15,Average,54,8
+E0357,Divya,Srivastava,divya.srivastava357@acmecorp.com,Female,"June 12, 1986","May 17, 2021",,Engineering,Software Engineer,Active,Delhi,"$48,000",8,2,61,3
+E0738,Amit,Smith,amit.smith738@acmecorp.com,m ,"June 25, 1970",2027-04-23,,IT Support,IT Manager,Active,Hyderabad,74500,10,4,81,1
+E0952,Manish,Joshi,manish.joshi952@acmecorp.com,m ,18/01/1961,17/08/2005,2017-10-26,IT Support,Support Engineer,Terminated,Mumbai,"$31,000",15,3,82,1
+E0281,Priya,Gupta,priya.gupta281@acmecorp.com,Male,"December 01, 1976",10-Feb-2020,,hr,HR Manager,Active,Hyderabad,"62,000",15,3,85,10
+E0341,  ANANYA,Yadav,ananya.yadav341@acmecorp.com,Male,26-Sep-1975,09-Dec-2016,,Human Resources,Recruiter,Active,Pune,"$40,000",8,5,NaN,4
+E0432,Sophia,Yadav,sophia.yadav432@acmecorp.com,M,1976-10-09,01/06/2023,,Finance,Finance Manager,Active,Pune,n/a,12,3,61,2
+E0503,KAVYA,Gupta,-,Female,02-Jan-1982,19/09/2022,,it support,System Administrator,Active,Mumbai,63000,12,4,65,19
+E0977,Ananya,Nair,john.doe@,Male,30/01/1972,2006-05-12,,Finance,Accountant,Active,Lucknow,49500,10,N/A,52,23
+E0204,Anjali,Brown,anjali.brown204@acmecorp.com,Male,1979-04-26,2018-07-07,,Finance ,Accountant,On Leave,Lucknow,46000,0,3,82,3
+E0697,Amit,Johnson,amit.johnson697@acmecorp.com,Male,15/03/1969,2021-04-02,10/03/2025,IT Support,Support Engineer,Active,Mumbai,"Rs. 40,500",0,4,82,11
+E0094,Arjun,gupta ,arjun.gupta94@acmecorp.com,?,"March 19, 1994","November 10, 2016",,IT Support,Support Engineer,Active,Delhi,"34,500",12,3,74,N/A
+E0617,Vikram,Wilson,vikram.wilson617@acmecorp.com,M,"August 24, 1990",16-Oct-2019,,Engineering,NaN,Active,Bengaluru,123000,15,3,79,3
+E0069,  AARAV,Gupta,aarav.gupta69@acmecorp.com,Female,03-Sep-1977,11-Apr-2018,,Marketing,Marketing Executive,Active,Delhi,33000,10,3,92,1
+E0715,Daniel,Sharma,daniel.sharma715@acmecorp.com,Female,25-Aug-1996,02/10/2017,20-Apr-2026,Human Resources,HR Executive,terminated,Bangalore,50000,5,4,68,13
+E0285,Sneha,Smith,sneha.smith285@acmecorp.com,Female,"January 01, 1983",19-Oct-2024,,Sales,Account Manager,Active,DELHI,72500,5,5,71,8
+E0887,Neha,Gupta,neha.gupta887@acmecorp.com,Non-binary,"January 19, 1985",08-Jul-2019,,human resources,HR Executive,ACTIVE ,Delhi,60000,8,4,84,10
+E0435,  KAVYA,Smith,kavya.smith435@acmecorp.com,female,"July 22, 1965",12/04/2020,,Finance,Finance Manager,active,Delhi,93500,10,Average,58,3
+E0154,Neha,Nair,neha.nair154@acmecorp.com,Female,25/02/1965,"February 08, 2022",,Marketing,Content Strategist,ACTIVE ,Hyderabad,52000,12,4,73,1
+E0076,Sophia,Singh,-,Female,26-Aug-1994,27-May-2019,"March 20, 2026",Human Resources,Recruiter,Terminated,Hyderabad,"$46,500",0,3,100,12
+E0808,  NOAH,Joshi,noah.joshi808@acmecorp.com,m ,13-Aug-1983,25/12/2009,,Engineering,-,active,Lucknow,59500,12,NaN,66,3
+E0581,Kavya,Pandey,kavya.pandey581@acmecorp.com,Female,06/03/1980,13-Sep-2021,,IT Support,Support Engineer,Active,Mumbai,78500,8,3,55,0
+E0447,Neha,Tiwari,neha.tiwari447@acmecorp.com,,1989-05-10,06/05/2009,,IT Support,System Administrator,active,Mumbai,41000,8,3,66,2
+E0189,  KAVYA,Sharma,-,Male,16/12/1969,27/04/2023,,Finance,Accountant,Active,Bengaluru,"81,500",12,n/a,72,2
+E0272,Aarav,khan ,aarav.khan272@acmecorp.com,M,23/04/1996,13-Sep-2023,,Human Resources,HR Executive,Active,Lucknow,30500,12,3,64,4
+E0237,Rahul,Singh,rahul.singh237@acmecorp.com,Non-binary,12-Jun-1973,27-Aug-2015,2001-01-15,IT Support,IT Manager,Terminated,Hyderabad,"42,000",8,5,83,5
+E0488,Emma,Wilson,emma.wilson488@acmecorp.com,female,"October 07, 1992","August 19, 2013",,Marketing,Marketing Executive,Active,Mumbai,82500,12,4,100,3
+E0560,Amit,Reddy,amit.reddy560@acmecorp.com,Female,1994-12-22,"December 02, 2021",,Human Resources,HR Manager,Active,Hyderabad,46000,n/a,,NULL,365
+E0118,Olivia,Gupta,olivia.gupta118@acmecorp.com,Male,23/04/1988,2021-08-24,2023-01-01,Human Resources,HR Executive,Terminated,Lucknow,36000,15,5,83,1
+E0903,Arjun,Taylor,arjun.taylor903@acmecorp.com,Female,14-Jun-1997,19/03/2019,,Sales,Sales Executive,Active,Hyderabad,65500,5,3.0,62,7
+E0513,Rahul,Sharma,-,m ,27-Mar-1980,2019-02-19,,Finance,Financial Analyst,Active,Lucknow,77000,12,Good,82,3
+E0924,Meera,Mishra,meera.mishra924@acmecorp.com,NULL,22/03/1991,"June 05, 2013",2018-03-15,Human Resources,HR Executive,Terminated,Bengaluru,68000,15,3,69,20
+E0896,Ananya,Verma,ananya.verma896@acmecorp.com,FEMALE,1977-09-14,21-Jan-2020,,Finance,Financial Analyst,Active,Mumbai,73500,5,5.0,83,5
+E0127,  OLIVIA,Mishra,n/a,Female,07-Nov-1987,17/06/2011,,IT  Support,Support Engineer,Active,Pune,"40,500",15,,65,1
+E0117,  NOAH,Smith,noah.smith117@acmecorp.com,Female,"March 16, 1974","January 22, 2019",,Marketing,Content Strategist,active,Lucknow,64000,12,4.0,74,3
+E0474,Liam,Wilson,liam.wilson474@acmecorp.com,Male,17/01/1990,15/08/2015,,Marketing,Marketing Executive,Active,Pune,82500,15,?,80,7
+E0765,Anjali,iyer ,anjali.iyer765@acmecorp.com,M,16/07/1967,"August 14, 2020",,Engineering,Senior Engineer,Active,Hyderabad,119500,0,4,82,1
+E0058,Liam,reddy ,liam.reddy58@acmecorp.com,Female,01/04/1988,2019-02-23,,Finance,Financial Analyst,Active,Delhi,80000,5,,89,2
+E0604,Amit,Iyer,amit.iyer604@acmecorp.com,Male,21/06/1965,25/03/2022,,Finance,Accountant,Active,Lucknow,63500,5,,76,2
+E0746,Rohan,Iyer,rohan.iyer746@acmecorp.com,F,13-May-1971,"August 11, 2011",,IT Support,Support Engineer,Active,Mumbai,"$31,000",10,4.0,65,5
+E0412,Ananya,Gupta,ananya.gupta412@acmecorp.com,Male,"November 03, 1976",11-Aug-2008,,Sales,Sales Executive,Active,Hyderabad,79000,10,2.0,59,1
+E0370,  MEERA,taylor ,meera.taylor370@acmecorp.com,M,01/06/1980,2016-06-16,,hr,HR Manager,ACTIVE ,Delhi,36500,NaN,3,71,32
+E0269,Kavya,Singh,kavya.singh269@acmecorp.com,Male,07/09/1989,2019-10-07,,Human Resources,Recruiter,active,DELHI,-,10,4,63,3
+E0047,Rohan,Joshi,rohan.joshi47@acmecorp.com,Male,30/08/1968,,,Human Resources,Recruiter,Active,Hyderabad,-,10,4,61,2
+E0350,Arjun,Gupta,N/A,Male,1972-04-16,04-Feb-2007,,Sale,Sales Executive,ACTIVE ,lucknow,60000,5,Average,64,19
+E0196,Rajesh,johnson ,rajesh.johnson196@acmecorp.com,Female,13-Jan-1963,21-May-2026,,MARKETING,Content Strategist,Active,Bengaluru,66000,10,4,55,3
+E0103,Divya,Smith,divya.smith103@acmecorp.com,Male,09-Sep-1964,2024-03-28,,Sales,Sales Manager,Active,Bengaluru,70500,12,3,94,6
+E0923,Pooja,Gupta,pooja.gupta923@acmecorp.com,NaN,"December 18, 1990",03/02/2024,,IT Support,IT Manager,Active,Lucknow,31000,5,3,51,6
+E0878,Liam,Pandey,liam.pandey878@acmecorp.com,Female,03-Apr-1977,09/12/2011,,Sale,Sales Manager,Active,NULL,83000,0,2,65,12
+E0763,Rahul,Singh,rahul.singh763@acmecorp.com,Non-binary,2031-05-01,26-Jul-2012,31-Aug-2021,Human Resources,HR Executive,Terminated,Hyderabad,56000,12,2,85,0
+E0814,Anjali,Brown,anjali.brown814@acmecorp.com,m ,14-May-1978,01-May-2019,2001-01-15,Human Resources,HR Executive,Terminated,Bangalore,72500,5,4,78,2
+E0264,Liam,Taylor,liam.taylor264@acmecorp.com,Female,?,11/08/2007,,Sales ,Sales Manager,Active,Hyderabad,43500,10,3.0,69,3
+E0829,Rohan,Sharma,rohan.sharma829@acmecorp.com,FEMALE,27-Dec-1990,"February 01, 2026",,H.R.,HR Manager,Active,Bengaluru,N/A,0,4,999,16
+E0444,Liam,Taylor,liam.taylor444@acmecorp.com,Female,"June 01, 1977",11/07/2021,,Finance,Financial Analyst,Active,Mumbai,45500,15,3,96,3
+E0747,Noah,Gupta,noah.gupta747@acmecorp.com,MALE,"July 14, 1994",10-Oct-2019,,IT,IT Manager,Active,Lucknow,47000,10,2,80,0
+E0305,  AARAV,tiwari ,aarav.tiwari305@acmecorp.com,m ,"March 16, 1974",02-Feb-2013,,IT Support,System Administrator,Active,Bangalore,84000,0,4,77,12
+E0342,  VIKRAM,Nair,vikram.nair342@acmecorp.com,Female,"December 29, 1971","May 13, 2026",06/07/2026,Sales,Sales Manager,Terminated,Mumbai,94000,15,4,63,3
+E0848,Sanjay,Srivastava,sanjay.srivastava848@acmecorp.com,FEMALE,1979-04-22,27/09/2024,23-Nov-2025,Human Resources,HR Executive,Terminated,Bengaluru,0,10,3,64,5
+E0314,Ananya,Yadav,john.doe@,Female,17/04/1985,25-Jun-2009,,Sales,Sales Executive,ACTIVE ,Hyderabad,94500,0,10,69,9
+E0150,Rohan,Gupta,rohan.gupta150@acmecorp.com,Male,1966-11-05,"May 28, 2020",28-Mar-2021,Sales,Account Manager,terminated,Lucknow,48500,15,2,75,4
+E0125,Emma,Reddy,emma.reddy125@acmecorp.com,m ,09/04/1973,"September 07, 2020",,Sales,Sales Manager,active,Hyderabad,38000,15,Below Average,78,3
+E0868,Sophia,Tiwari,sophia.tiwari868@acmecorp.com,Male,"September 22, 1966","April 22, 2009",,Engineering,Software Engineer,Active,Hyderabad,52000,10,-,69,0
+E0908,Daniel,Tiwari,daniel.tiwari908@acmecorp.com,Male,1969-06-25,12-May-2024,,Marketing,Marketing Executive,Active,Lucknow,"77,500",15,4.0,86,18
+E0051,Divya,Gupta,divya.gupta51@acmecorp.com,Female,"January 22, 1993",01-Feb-2026,,it support,IT Manager,Active,Mumbai,73500,12,5,73,4
+E0354,Kavya,Tiwari,kavya.tiwari354@acmecorp.com,M,"February 25, 1996",2016-06-08,,human resources,NaN,Active,N/A,74500,15,3,81,999
+E0372,Priya,Brown,priya.brown372@acmecorp.com,Female,"April 29, 1976",04-Aug-2013,"September 08, 2017",Human Resources,HR Manager,Terminated,lucknow,43500,15,4,64,0
+E0143,Sneha,Gupta,sneha.gupta143@acmecorp.com,MALE,07-Sep-1965,21-Aug-2021,,Sales,Sales Executive,Active,Mumbai,42000,12,Average,65,14
+E0471,Sanjay,Yadav,sanjay.yadav471@acmecorp.com,Female,26-Aug-1981,30/12/2022,,Finance,Finance Manager,Active,Mumbai,79500.0,12,3,78,11
+E0400,Aarav,Johnson,aarav.johnson400@acmecorp.com,m ,"July 09, 1962",21-Mar-2010,,Human Resources,HR Executive,Active,Mumbai,"$71,000",12,Good,62,4
+E0909,Arjun,yadav ,arjun.yadav909@acmecorp.com,Male,06-Jan-1987,2013-07-22,,Human Resources,Recruiter,Active,Bengaluru,43000,0,4,n/a,6
+E0321,Manish,Johnson,-,Male,18-Jul-1977,,,Finance,Financial Analyst,Active,mumbai ,75000,10,1,64,12
+E0020,Karan,Brown,karan.brown20@acmecorp.com,-,"September 02, 1983","July 26, 2024",,ENGINEERING,Senior Engineer,Active,DELHI,5,5,5,76,4
+E0893,Amit,Patel,,Female,1981-01-12,28-Dec-2007,2023-08-13,Human Resources,n/a,TERMINATED ,Bengaluru ,68000.0,10,4,79,5
+E0931,Aarav,yadav ,aarav.yadav931@acmecorp.com,male,NaN,"January 21, 2015",,Marketing,Brand Manager,Active,Delhi,52500,10,n/a,70,9
+E0911,Emma,Singh,emma.singh911@acmecorp.com,Female,22/09/1990,2022-03-31,,IT Support,System Administrator,Active,Hyderabad,48500.0,5,3,75,3
+E0408,Arjun,Patel,arjun.patel408@acmecorp.com,male,17-Sep-1992,25-Mar-2018,,IT Support,IT Manager,Active,Lucknow,30500,8,4,61,29
+E0538,Divya,Srivastava,divya.srivastava538@acmecorp.com,F,"March 05, 1992","October 25, 2012",,Sales,Sales Manager,Active,Bengaluru,47500,15,3,58,24
+E0686,Kavya,Brown,kavya.brown686@acmecorp.com,f,1978-08-07,15-Apr-2014,,Engineering,QA Analyst,active,NaN,104500,0,2,48,6
+E0039,  LIAM,Srivastava,liam.srivastava39@acmecorp.com,Male,"March 20, 1972",28-Apr-2011,,marketing,Marketing Executive,Active,Pune,"61,500",8,4,57,1
+E0176,Divya,Srivastava,divya.srivastava176@acmecorp.com,f,"April 28, 1976","May 13, 2013",18/02/2022,Marketing,Marketing Executive,Terminated,Lucknow,51000,15,4,44,15
+E0246,Noah,Mishra,noah.mishra246@acmecorp.com,Male,12/09/1977,11-May-2023,,Mktg,Content Strategist,Active,Mumbai,72000,15,4,90,8
+E0916,Ananya,Gupta,ananya.gupta916@acmecorp.com,female,1979-03-09,"August 18, 2011",,engineering,QA Analyst,Active,Hyderabad,65000,0,3,65,1
+E0928,Ananya,Tiwari,ananya.tiwari928@acmecorp.com,m ,1993-01-23,"January 11, 2024",,Finance,Financial Analyst,Active,Bengaluru,55000,?,4,n/a,10
+E0688,Olivia,Taylor,olivia.taylor688@acmecorp.com,Female,1990-10-06,"March 23, 2016",,Human Resources,HR Executive,Active,DELHI,"43,500",5,3,72,4
+E0949,Sophia,Wilson,sophia.wilson949@acmecorp.com,Female,"November 18, 1988",21-Jun-2011,2025-07-21,Fin.,Financial Analyst,Terminated,Pune,53000,8,4,62,0
+E0155,Emma,Joshi,emma.joshi155@acmecorp.com,Male,21/12/1984,"August 04, 2005",,IT Support,IT Manager,Active,Mumbai,33500,15,4,91,11
+E0639,Meera,Brown,meera.brown639@acmecorp.com,Male,"September 17, 1994",16/08/2015,,Marketing,Content Strategist,Active,Bengaluru,47000,15,2,82,8
+E0288,  MEERA,Smith,meera.smith288@acmecorp.com,Male,20-Sep-1990,11/04/2016,,Mktg,Brand Manager,Active,Pune,N/A,8,2,61,3
+E0626,Ritu,Iyer,ritu.iyer626@acmecorp.com,F,"June 30, 1989",n/a,,Marketing,Content Strategist,Active,Mumbai,51000,12,Average,77,0
+E0668,Noah,Taylor,noah.taylor668@acmecorp.com,Female,,2021-08-18,,FINANCE,Accountant,Active,Pune,55000,12,4,54,12
+E0570,Noah,Brown,noah.brown570@acmecorp.com,FEMALE,04/10/1989,2018-10-17,, Human Resources ,Recruiter,ACTIVE ,Bengaluru,46500,8,3,96,3
+E0821,Kavya,Verma,kavya.verma821@acmecorp.com,Male,25/03/1972,"February 06, 2013",,Engineering,Software Engineer,Active,Hyderabad,101000,15,4,82,5
+E0018,  SOPHIA,Tiwari,sophia.tiwari18@acmecorp.com,male,1965-01-06,03/11/2025,,Finance,Accountant,active,Delhi,"$55,000",12,,61,6
+E0128,Kavya,Mishra,kavya.mishra128@acmecorp.com,Male,17/05/1995,01/04/2023,,Human Resources,HR Manager,Active,Mumbai,35000,8,,70,3
+E0323,Sanjay,iyer ,sanjay.iyer323@acmecorp.com,Male,"August 30, 1981",2012-10-24,, Engineering,QA Analyst,Active,Mumbai,"77,000",0,Excellent,50,5
+E0256,Amit,nair ,amit.nair256@acmecorp.com,FEMALE,"May 28, 1987",04/08/2024,,Engineering,Software Engineer,Active,Lucknow,127500,10,Good,66,0
+E0941,Daniel,Pandey,daniel.pandey941@acmecorp.com,M,1982-05-10,"June 07, 2021","May 18, 2022",Finance,Finance Manager,Terminated,Delhi,61000,0,3,68,3
+E0448,  PRIYA,Taylor,PRIYA.TAYLOR448@ACMECORP.COM,Female,1973-03-10,"May 28, 2015","January 14, 2026",sales,Sales Manager,Terminated,Hyderabad,79000,0,2,73,13
+E0191,Meera,Mishra,meera.mishra191@acmecorp.com,Female,04/03/1966,2005-11-10,,Sales,Sales Executive,Active,Bengaluru,"72,000",10,3,69,2
+E0116,Liam,Reddy,liam.reddy116@acmecorp.com,Female,21-Jan-1995,2018-12-27,,Human Resources,HR Manager,Active,Mumbai,53000,15,4,91,11
+E0884,Neha,Johnson,neha.johnson884@acmecorp.com,Female,"October 30, 1985",05-Nov-2006,,SALES,Account Manager,Active,Pune,32000,5,5,62,1
+E0607,Emma,Patel,emma.patel607@acmecorp.com,Non-binary,"March 02, 1976",2024-11-27,,SALES,Sales Executive,Active,Delhi,93500,15,4.0,65,14
+E0181,  KARAN,Srivastava,karan.srivastava181@acmecorp.com,Female,06-Apr-1976,06-Dec-2011,,Sales,Sales Executive,Active,Bengaluru,"39,500",5,-1,70,35
+E0302,Rahul,Sharma,john.doe@,Female,"September 19, 1986",24/11/2013,,Marketing,Brand Manager,On Leave,Bengaluru,43500,10,3,65,0
+E0838,Ritu,Tiwari,ritu.tiwari838@acmecorp.com,female,1965-03-10,2013-08-19,,Sales,Account Manager,Active,Bengaluru,44500,5,2,80,5
+E0788,Karan,Gupta,karan.gupta788@acmecorp.com,Female,1987-06-23,2017-08-17,,Sales,Sales Manager,Active,Mumbai,61500,15,2,80,5
+E0800,Kavya,Tiwari,kavya.tiwari800@acmecorp.com,m ,1972-12-03,N/A,"March 06, 2023",Finance,Financial Analyst,Terminated,Delhi,65000,12,5,70,1
+E0757,Amit,Gupta,amit.gupta757@acmecorp.com,Female,1992-04-14,"July 28, 2023",,Engineering,Software Engineer,Active,Pune,87500,8,4,85,6
+E0733,Arjun,Sharma,arjun.sharma733@acmecorp.com,f,11/12/1965,2018-10-24,,Sale,Account Manager,active,Bengaluru ,"$42,000",5,4,66,3
+E0518,Ananya,Gupta,ananya.gupta518@acmecorp.com,M,1985-09-09,20-May-2018,,Human Resources,HR Executive,Active,Pune,N/A,15,3,57,1
+E0373,Olivia,Srivastava,olivia.srivastava373@acmecorp.com,Male,"January 26, 1970",21-Mar-2012,,IT Support,System Administrator,Active,Lucknow,58000,12,2,83,6
+E0046,Sanjay,Pandey,sanjay.pandey46@acmecorp.com,Male,10/02/1981,28-Dec-2009,,Finance,Accountant,Active,DELHI,41500,5,4,57,365
+E0738,Amit,Smith,amit.smith738@acmecorp.com,m ,"June 25, 1970",2027-04-23,,IT Support,IT Manager,Active,Hyderabad,74500,10,4,81,1
+E0158,Manish,wilson ,manish.wilson158@acmecorp.com,Male,14-May-1992,2017-08-18,,Sales,Account Manager,Active,Lucknow,53000,5,3,83,10
+E0741,Olivia,Khan,olivia.khan741@acmecorp.com,FEMALE,18-Jul-1977,06-May-2015,,IT Support,IT Manager,Active,Hyderabad,32000,5,2,86,14
+E0172,Kavya,Tiwari,@acmecorp.com,m ,1980-09-17,"February 20, 2015",,Human Resources,HR Manager,Active,Lucknow,61500,12,4,58,6
+E0017,Noah,Johnson,noah.johnson17@acmecorp.com,Female,"October 09, 1976","February 07, 2022",,Engineering,Software Engineer,Active,DELHI,118000,-,2,85,0
+E0512,Arjun,Brown,arjun.brown512@acmecorp.com,M,1963-04-15,21-Mar-2006,,HR,HR Executive,Active,Delhi,"55,500",8,2,81,8
+E0049,Rahul,Nair,rahul.nair49@acmecorp.com,Female,29-Jun-1979,02/10/2012,,Human Resources,Recruiter,Active,Hyderabad,"59,500",0,Average,74,3
+E0192,Vikram,Brown,vikram.brown192@acmecorp.com,f,"July 22, 1963","June 05, 2005",,Marketing,Marketing Executive,Active,Hyderabad,73500,12,Good,75,3
+E0929,  MEERA,Khan,meera.khan929@acmecorp.com,Female,03/07/1992,2024-03-16,28/10/2026,marketing,Brand Manager,Terminated,Hyderabad,65500,0,3,?,6
+E0516,Neha,Mishra,neha.mishra516@acmecorp.com,Female,"May 19, 1961",19/08/2015,,Finance ,Finance Manager,Active,Hyderabad,94500,8,2,64,5
+E0880,Sophia,Nair,sophia.nair880@acmecorp.com,Female,1979-09-08,01/03/2019,,engineering,Software Engineer,Active,Mumbai,,NaN,2,64,3
+E0758,  AARAV,Verma,aarav.verma758@acmecorp.com,-,1997-06-03,"June 26, 2025",,Finance,Finance Manager,On Leave,Mumbai,52500,15,4,,5
+E0481,Ritu,Smith,ritu.smith481@acmecorp.com,Female,22-Nov-1974,25-Jul-2017,,Engineering,Senior Engineer,Active,Mumbai,119000,15,4,64,5
+E0284,Amit,Iyer,amit.iyer284@acmecorp.com,FEMALE,06/10/1984,19-Mar-2012,,Finance,Accountant,Active,DELHI,40000,8,2,66,9
+E0794,  LIAM,gupta ,liam.gupta794@acmecorp.com,Male,"November 08, 1987","February 04, 2014",,Sales,Account Manager,Active,Bengaluru,81500,0,Good,60,1
+E0723,Divya,Iyer,divya.iyer723@acmecorp.com,Female,19/10/1963,30/01/2008,,Finance,Accountant,Active,Pune,49000,12,?,97,0
+E0226,  SNEHA,Joshi,sneha.joshi226@acmecorp.com,m ,05-Oct-1964,28/02/2012,,Marketing,?,Active,Delhi,N/A,0,Good,76,25
+E0027,Anjali,Joshi,NULL,Male,"January 21, 1984",24-Jan-2015,,Engineering,Software Engineer,active,Lucknow,72000,10,3,68,3
+E0907,Ritu,Iyer,ritu.iyer907@acmecorp.com,Male,11/10/1974,"October 02, 2026",,IT Support,Support Engineer,Active,Pune,46000,15,5,75,14
+E0438,Anjali,Wilson,n/a,Female,25/05/1960,20-Aug-2015,22/12/2022,Human Resources,Recruiter,Terminated,Delhi,62500.0,8,2,79,5
+E0585,Rahul,srivastava ,rahul.srivastava585@acmecorp.com,f,20/07/1963,20/08/2008,,Finance,Accountant,Active,Pune,69500,8,3,72,4
+E0365,Daniel,Gupta,daniel.gupta365@acmecorp.com,Male,22-Apr-1986,25/03/2019,,Sales,Account Manager,Active,Bengaluru,38500,15,5,68,9
+E0230,Meera,Tiwari,meera.tiwari230@acmecorp.com,Female,20-Oct-1986,16/10/2024,2026-10-04,Sales,Account Manager,Terminated,Lucknow,"Rs. 44,000",10,3,62,13
+E0038,Vikram,Joshi,vikram.joshi38@acmecorp.com,Male,1996-08-26,2021-05-09,06/01/2022,H.R.,Recruiter,Terminated,Lucknow,31500,15,Excellent,82,0
+E0670,Liam,Yadav,liam.yadav670@acmecorp.com,Female,21-Mar-1971,2012-04-08,,Finance,Accountant,Active,Lucknow,80500,0,3,92,0
+E0885,MEERA,Mishra,MEERA.MISHRA885@ACMECORP.COM,Male,28-May-1978,2022-10-12,"May 23, 2025", marketing ,Brand Manager,Terminated,Pune,69000,12,N/A,68,14
+E0375,Ananya,Iyer,ananya.iyer375@acmecorp.com,Male,1994-09-12,27-Aug-2019,,Finance,Financial Analyst,Active,Delhi,"$64,000",NaN,3,58,3
+E0470,Liam,Verma,liam.verma470@acmecorp.com,Non-Binary,1995-09-30,22/06/2017,,Finance,Finance Manager,Active,Delhi,"76,000",0,n/a,63,2
+E0083,DANIEL,Smith,DANIEL.SMITH83@ACMECORP.COM,m ,"January 03, 1994",2017-05-20,,finance,Finance Manager,Active,Lucknow,53000,0,4,63,10
+E0688,Olivia,Taylor,olivia.taylor688@acmecorp.com,Female,1990-10-06,"March 23, 2016",,Human Resources,HR Executive,Active,DELHI,"43,500",5,3,72,4
+E0940,Karan,Pandey,karan.pandey940@acmecorp.com,male,23-Sep-1964,30-Sep-2008,,Human Resources,Recruiter,Active,-,36500.0,15,5,65,5
+E0102,Meera,Gupta,meera.gupta102@acmecorp.com,Male,"April 04, 1986",2014-10-11,,Sales ,Sales Executive,Active,Bengaluru,34500,8,4,N/A,4
+E0803,Anjali,Brown,anjali.brown803@acmecorp.com,MALE,20/08/1966,13-May-2013,,Sales,Account Manager,Active,Lucknow,31500,10,3,59,4
+E0195,Manish,Nair,manish.nair195@acmecorp.com,M,26/01/1960,16/10/2018,,sales,Account Manager,Active,Pune,83000,0,2,,3
+E0945,Liam,Johnson,liam.johnson945@acmecorp.com,Female,1979-11-08,2008-04-07,,Sales,Sales Executive,active,Lucknow,66500,8,Average,82,2
+E0955,Ritu,Khan,ritu.khan955@acmecorp.com,Male,"January 21, 1992","February 14, 2024",,Marketing,Brand Manager,Active,Mumbai,57500,15,4,-20,3
+E0504,Anjali,Nair,anjali.nair504@acmecorp.com,NaN,1983-05-09,2006-07-13,,Engineering,Software Engineer,Active,Bengaluru,114500,0,4,65,7
+E0192,VIKRAM,Brown,VIKRAM.BROWN192@ACMECORP.COM,f,"July 22, 1963","June 05, 2005",,marketing,Marketing Executive,Active,Hyderabad,73500,12,Good,75,3
+E0919,Rahul,Taylor,not_an_email,Female,02/09/1978,2024-08-31,,human resources,HR Executive,Active,Pune,48000,10,4,NaN,2
+E0580,Anjali,Verma,anjali.verma580@acmecorp.com,Male,20/02/1962,08/12/2013,, Marketing ,Brand Manager,Active,Mumbai,69000,10,?,63,1
+E0161,Amit,Wilson,amit.wilson161@acmecorp.com,n/a,1989-12-04,30-Oct-2014,,Finance,Finance Manager,Active,Delhi,59500,8,4,73,6
+E0681,Sneha,Joshi,sneha.joshi681@acmecorp.com,M,"November 29, 1962",2011-07-27,,finance,Finance Manager,Active,Bengaluru,"Rs. 95,500",12,2,74,?
+E0983,  VIKRAM,brown ,vikram.brown983@acmecorp.com,NB,1977-09-24,2020-08-31,,Sales,Sales Executive,Active,Bengaluru,38500,5,5,58,4
+E0163,Ananya,Pandey,ananya.pandey163@acmecorp.com,Male,21-Nov-1983,2020-10-13,, Engineering,Senior Engineer,Active,Bengaluru ,"$56,500",0,-1,87,5
+E0706,Liam,Iyer,liam.iyer706@acmecorp.com,Male,1980-06-08,"December 18, 2011",,Finance,Accountant,Active,Delhi,80500,5,3,56,3
+E0775,Sneha,Srivastava,sneha.srivastava775@acmecorp.com,male,"May 12, 1990","August 27, 2015",,Engineering,QA Analyst,Active,Delhi,"$62,500",15,3,76,3
+E0153,Emma,smith ,emma.smith153@acmecorp.com,Male,03/12/1985,2016-05-19,,Sale,Sales Executive,Active,Lucknow,79000.0,8,3,100,3
+E0753,Liam,Smith,liam.smith753@acmecorp.com,M,1970-02-17,"January 28, 2005",,Human Resources,Recruiter,Active,Hyderabad,45000,8,2,74,33
+E0950,Priya,Brown,priya.brown950@acmecorp.com,M,13-Oct-1994,12-Mar-2017,22-Mar-2018,IT Support,System Administrator,TERMINATED ,Pune,52000,15,0,78,16
+E0834,Anjali,Brown,anjali.brown834@acmecorp.com,Male,09-Feb-1992,23/05/2014,,Marketing,Marketing Executive,On Leave,lucknow,33500,0,4,97,1
+E0112,Amit,Iyer,amit.iyer112@acmecorp.com,F,29-Nov-1974,"May 19, 2017",,Finance,Financial Analyst,Active,Delhi,87500,15,-,76,17
+E0227,  NEHA,Yadav,neha.yadav227@acmecorp.com,Female,1977-03-25,20/05/2024,,hr,HR Manager,Active,Hyderabad,64500,15,2,51,8
+E0760,Olivia,Mishra,-,F,14/06/1970,"September 29, 2025",,IT  Support,IT Manager,Active,,76000.0,10,4,88,7
+E0104,Sneha,Reddy,sneha.reddy104@acmecorp.com,female,"December 13, 1963",21/01/2012,,human resources,HR Manager,Active,Bangalore,56000,n/a,3,84,6
+E0422,Anjali,yadav ,anjali.yadav422@acmecorp.com,NB,12/08/1966,13/09/2007,"November 07, 2017",IT Support,IT Manager,Terminated,Delhi,62500,5,4,79,3
+E0420,Amit,Johnson,amit.johnson420@acmecorp.com,Male,"March 16, 1970",02/06/2017,,finance,Finance Manager,Active,Hyderabad,86000,15,1,82,1
+E0828,  LIAM,Khan,liam.khan828@acmecorp.com,MALE,1969-12-22,21-Nov-2007,2011-03-01,IT Support,Support Engineer,Terminated,Bengaluru ,39000,5,4,60,14
+E0587,Neha,Joshi,neha.joshi587@acmecorp.com,F,"April 26, 1998",24/07/2016,,Engineering,Software Engineer,Active,Pune,110500,15,4,91,22
+E0862,  POOJA,Johnson,pooja.johnson862@acmecorp.com,F,1975-07-31,"November 05, 2022",,Finance,Accountant,ACTIVE ,Bengaluru,37500,15,5,64,3
+E0673,Divya,Tiwari,divya.tiwari673@acmecorp.com,Male,09-Jan-1968,02/04/2022,,Engineering,Software Engineer,Active,Bengaluru,128000,,3,70,8
+E0120,Divya,Taylor,divya.taylor120@acmecorp.com,Female,1979-04-27,2008-04-07,,Sales,Account Manager,active,Delhi,88500,-,4,-,9
+E0054,Pooja,Patel,pooja.patel54@acmecorp.com,male,20/03/1978,"April 16, 2017",2001-01-15,Marketing,Content Strategist,Terminated,Hyderabad,,12,Average,81,3
+E0152,Olivia,verma ,olivia.verma152@acmecorp.com,Non-binary,04/11/1989,28-Aug-2024,,Finance,Financial Analyst,Active,Hyderabad,39000,8,3,81,7
+E0404,Ritu,Pandey,ritu.pandey404@acmecorp.com,Male,21/09/1991,24-Apr-2022,,Sales,Sales Executive,Active,Hyderabad,83000,5,3,54,11
+E0537,  RAJESH,Joshi,RAJESH.JOSHI537@ACMECORP.COM,male,25/09/1979,"September 18, 2008",,mktg,Marketing Executive,Active,Delhi,39500,5,3,75,
+E0208,Noah,Pandey,noah.pandey208@acmecorp.com,Male,24/07/1961,01-Nov-2007,,IT,System Administrator,Active,Hyderabad,66500,0,3,74,1
+E0659,Ritu,Joshi,ritu.joshi659@acmecorp.com,F,05/03/1961,2022-02-06,,ENGINEERING,Software Engineer,On Leave,mumbai ,108500,5,3,66,2
+E0933,  DIVYA,Pandey,divya.pandey933@acmecorp.com,Female,27/02/1973,"March 20, 2021",,Finance,Accountant,Active,Delhi,n/a,12,1,58,16
+E0842,Divya,Smith,divya.smith842@acmecorp.com,,10-Nov-1997,18/05/2020,,Eng,QA Analyst,Active,Pune,"Rs. 116,000",12,3,56,10
+E0009,Ananya,Khan,ananya.khan9@acmecorp.com,female,1972-02-09,03/10/2025,,finance,Financial Analyst,Active,Lucknow,"79,000",5,2,70,4
+E0891,  POOJA,Patel,pooja.patel891@acmecorp.com,Male,2031-05-01,"November 01, 2009",,Finance,Accountant,On Leave,Bengaluru,"$91,000",5,3,50,6
+E0037,Ananya,Tiwari,ananya.tiwari37@acmecorp.com,NaN,13-Oct-1972,16/07/2008,,ENGINEERING,Senior Engineer,Active,Pune,52500,12,3,83,1
+E0453,Ananya,Patel,ananya.patel453@acmecorp.com,Female,31-May-1981,2013-08-07,,finance,Financial Analyst,Active,Lucknow,48000,8,2,74,9
+E0652,Rajesh,Joshi,rajesh.joshi652@acmecorp.com,F,1973-07-24,19/04/2010,,Sales ,Sales Manager,ON LEAVE ,Pune,73500,8,Average,81,6
+E0254,Arjun,Patel,n/a,Female,"January 07, 1966",02/02/2024,, Marketing ,Content Strategist,Active,Mumbai,49000,5,3,74,5
+E0304,  VIKRAM,reddy ,vikram.reddy304@acmecorp.com,female,27-Dec-1991,"August 16, 2011",,Sales,Sales Executive,Active,Pune,50500,5,3,72,1
+E0824,Noah,Smith,noah.smith824@acmecorp.com,Male,1966-02-21,15/08/2016,,Engineering,Software Engineer,Active,Delhi,79000.0,0,3,79,7
+E0572,Rajesh,Nair,rajesh.nair572@acmecorp.com,Male,1993-08-25,2024-07-27,,Finance,Accountant,Active,Hyderabad,97500.0,0,2,85,1
+E0624,Divya,Singh,divya.singh624@acmecorp.com,female,"January 10, 1968",2017-07-11,,Marketing,Brand Manager,Active,Hyderabad,83500,8,5.0,67,4
+E0783,Meera,Singh,meera.singh783@acmecorp.com,M,04/07/1961,20-Jul-2014,,IT Support,IT Manager,ACTIVE ,Delhi,"78,500",0,2,66,4
+E0917,Olivia,Taylor,olivia.taylor917@acmecorp.com,Female,11-Jul-1978,2007-02-14,,marketing,Content Strategist,Active,Mumbai,42000,8,3.0,75,5
+E0785,Liam,Iyer,N/A,f,1981-07-09,"January 03, 2020",,Human Resources,HR Executive,Active,Pune,46000,12,3,85,2
+E0263,Rajesh,patel ,rajesh.patel263@acmecorp.com,female,08/10/1962,04/08/2023,,Marketing,Marketing Executive,Active,Delhi,89000,5,4,70,
+E0611,Neha,Srivastava,neha.srivastava611@acmecorp.com,Non-binary,03-Jul-1995,24/11/2015,,IT Support,IT Manager,Active,Bengaluru ,61000,8,3,91,0
+E0298,Arjun,Brown,arjun.brown298@acmecorp.com,FEMALE,"February 01, 1962","September 23, 2025",,Finance,Financial Analyst,Active,Lucknow,46000,5,2,75,NaN
+E0415,Meera,Mishra,meera.mishra415@acmecorp.com,Male,1962-03-24,24/10/2013,,Engineering,,Active,Lucknow,104000,10,4,65,1
+E0151,Manish,Brown,manish.brown151@acmecorp.com,Female,1996-05-31,26/04/2017,,IT Support,System Administrator,Active,Pune,59000,0,3.0,999,1
+E0870,Olivia,smith ,olivia.smith870@acmecorp.com,Female,25-Nov-1988,"January 03, 2026",,Marketing,Marketing Executive,Active,Lucknow,33000,0,,66,12
+E0641,Divya,Nair,not_an_email,Male,02-Nov-1985,"January 04, 2007",,Sales,Sales Manager,active,Delhi,"Rs. 54,000",8,4,84,4
+E0981,Meera,Joshi,meera.joshi981@acmecorp.com,Female,1890-01-01,13/01/2011,,Marketing,Content Strategist,Active,Pune,56000,10,1,85,4
+E0551,Manish,Pandey,manish.pandey551@acmecorp.com,Female,18/05/1971,"November 11, 2010",10/06/2020,IT  Support,IT Manager,Terminated,Pune,76500,10,3,75,4
+E0873,Noah,Srivastava,noah.srivastava873@acmecorp.com,MALE,18/01/1964,05/05/2010,,SALES,Account Manager,Active,Hyderabad,30500,15,3,84,0
+E0489,Neha,Joshi,neha.joshi489@acmecorp.com,MALE,26/04/1987,05/11/2025,,Finance,Financial Analyst,Active,Mumbai,0,8,5,68,6
+E0711,Divya,Nair,,,"April 14, 1975",02/09/2009,2001-01-15,finance,Accountant,Terminated,Mumbai,86500,12,3,n/a,5
+E0148,Noah,Brown,noah.brown148@acmecorp.com,FEMALE,30/07/1995,17/02/2016,"July 06, 2023",Finance,Accountant,terminated,Delhi,85000.0,10,3,60,3
+E0147,Ritu,Johnson,ritu.johnson147@acmecorp.com,n/a,06-Aug-1984,21-Dec-2020,,it support,IT Manager,Active,mumbai ,81000,12,5,91,2
+E0797,Daniel,Sharma,daniel.sharma797@acmecorp.com,male,21/07/1975,04-Jun-2014,,engineering,Senior Engineer,Active,Lucknow,108500,0,3,58,3
+E0346,  DANIEL,Pandey,daniel.pandey346@acmecorp.com,Female,06/03/1964,"May 24, 2021",,Human Resources,Recruiter,On Leave,Hyderabad,,10,Average,?,10
+E0817,Pooja,Nair,pooja.nair817@acmecorp.com,,27-Jul-1965,01/09/2019,,IT Support,System Administrator,Active,Bangalore,"Rs. 54,000",15,3,57,11
+E0975,Rahul,Mishra,rahul.mishra975@acmecorp.com,Male,1962-08-16,08/09/2011,,hr,Recruiter,Active,Mumbai,NULL,8,3,56,9
+E0660,Rohan,smith ,rohan.smith660@acmecorp.com,Male,1970-05-11,2020-06-01,,Marketing,Marketing Executive,Active,Hyderabad,57000,10,Below Average,73,21
+E0771,Arjun,Verma,arjun.verma771@acmecorp.com,Male,22-Jul-1994,2026-08-04,,Engineering,Senior Engineer,Active,Delhi,"$64,000",15,2,69,1
+E0349,Divya,Patel,divya.patel349@acmecorp.com,Non-binary,18/10/1979,29/03/2015,,Human Resources,HR Executive,Active,Delhi,74500,15,4.0,95,8
+E0464,Meera,Srivastava,meera.srivastava464@acmecorp.com,Male,02/08/1984,19/02/2016,07/12/2023,Engineering,Software Engineer,TERMINATED ,Lucknow,114500,15,,76,365
+E0326,Aarav,Wilson,NULL,Female,1988-09-23,16/06/2021,,engineering,Software Engineer,Active,Bengaluru,50000,12,NULL,N/A,1
+E0187,Daniel,smith ,daniel.smith187@acmecorp.com,Female,"March 17, 1966",31-Jul-2024,,Engineering,QA Analyst,Active,Hyderabad,,0,3.0,78,2
+E0124,  AMIT,Smith,amit.smith124@acmecorp.com,m ,01-Dec-1997,2019-04-17,,Sales ,Account Manager,active,mumbai ,71000,12,3.0,71,1
+E0944,Divya,Iyer,divya.iyer944@acmecorp.com,FEMALE,1995-12-19,"July 27, 2023",,Eng,Software Engineer,Active,mumbai ,74000,15,Good,89,0
+E0609,Vikram,Pandey,vikram.pandey609@acmecorp.com,Female,22-Feb-1995,"October 16, 2023",,Human Resources,-,ACTIVE ,lucknow,64000,5,3,57,8
+E0144,Ritu,Verma,ritu.verma144@acmecorp.com,Female,"April 10, 1980",20-Apr-2016,,Marketing,Marketing Executive,Active,Pune,36500,12,1,80,24
+E0752,Liam,Smith,NaN,Male,1977-07-21,2017-11-21,,IT Support,System Administrator,Active,Bengaluru,-45000,15,4,74,16
+E0531,MANISH,Taylor,MANISH.TAYLOR531@ACMECORP.COM,Female,18-Apr-1966,2015-01-04,,eng,QA Analyst,Active,Delhi,n/a,15,4,50,1
+E0198,Olivia,Srivastava,olivia.srivastava198@acmecorp.com,Male,"March 07, 1988",2008-06-29,,IT Support,IT Manager,Active,Mumbai,71500,12,Good,72,10
+E0610,Noah,Verma,noah.verma610@acmecorp.com,Male,"October 08, 1990",18/08/2022,,Finance,Accountant,Active,Pune,51000,5,5,86,1
+E0280,Sanjay,Pandey,sanjay.pandey280@acmecorp.com,MALE,1969-02-13,2012-05-29,, Engineering,Senior Engineer,Active,Pune,47500,5,5,76,12
+E0294,  SOPHIA,Reddy,john.doe@,M,28-Apr-1971,2023-04-15,,Marketing,Brand Manager,ACTIVE ,Bangalore,46000,10,3,85,4
+E0920,Anjali,Patel,anjali.patel920@acmecorp.com,Male,1975-04-24,07-Sep-2026,"November 27, 2026",Marketing,Content Strategist,Terminated,Pune,39500,12,3.0,76,5
+E0401,Sophia,Srivastava,sophia.srivastava401@acmecorp.com,MALE,"April 14, 1975",30-Jan-2021,,Engineering,Software Engineer,Active,Delhi,116500,12,4,NaN,6
+E0123,Kavya,Taylor,john.doe@,N/A,01/02/1967,29/08/2006,,IT Support,IT Manager,Active,Bengaluru,"Rs. 55,000",15,3,77,2
+E0184,Kavya,Khan,kavya.khan184@acmecorp.com,Non-binary,"May 07, 1992","February 25, 2020",,Marketing,Marketing Executive,Active,Hyderabad,"$34,000",8,5,59,0
+E0203,Sophia,Johnson,sophia.johnson203@acmecorp.com,Male,,09-Mar-2020,,Engineering,Senior Engineer,Active,Lucknow,56500,15,5,91,7
+E0439,Divya,reddy ,divya.reddy439@acmecorp.com,Female,1991-12-21,13/11/2025,,Marketing,Content Strategist,Active,Bengaluru,58500,8,Average,76,3
+E0247,  MEERA,Patel,meera.patel247@acmecorp.com,Male,04/11/1979,2019-09-18,,Human Resources,HR Manager,ACTIVE ,Hyderabad,37000,8,Average,62,8
+E0416,Aarav,Patel,aarav.patel416@acmecorp.com,Male,1996-12-15,18-Sep-2025,,human resources,HR Manager,Active,Mumbai,56000,0,5,68,0
+E0913,Priya,Johnson,priya.johnson913@acmecorp.com,Male,"June 22, 1979",2019-02-23,,MARKETING,Marketing Executive,Active,Bengaluru ,73000,-,2,63,0
+E0845,Emma,Sharma,emma.sharma845@acmecorp.com,NB,04/02/1993,"April 07, 2012","July 09, 2023", Human Resources ,HR Executive,TERMINATED ,Bengaluru,51000,12,2,68,6
+E0999,Anjali,Srivastava,anjali.srivastava999@acmecorp.com,Male,04/05/1963,2025-07-27,,IT Support,System Administrator,ACTIVE ,Pune,39000,15,2,73,2
+E0849,Noah,Tiwari,sam smith@acmecorp.com,Female,"December 07, 1967","June 27, 2017",,Human Resources,HR Executive,ACTIVE ,Delhi,48000,10,4,77,6
+E0979,Daniel,johnson ,daniel.johnson979@acmecorp.com,Male,28/06/1985,"February 15, 2014",,Engineering,Senior Engineer,Active,Delhi,80500,8,4,75,10
+E0130,Rahul,Singh,rahul.singh130@acmecorp.com,M,05/03/1996,12-Oct-2020,,Sales,Account Manager,Active,,70500,,4.0,65,8
+E0638,Priya,Brown,priya.brown638@acmecorp.com,NaN,14/09/1963,"September 04, 2015",, Engineering,Senior Engineer,Active,Lucknow,111000,10,4.0,73,0
+E0403,Anjali,Nair,anjali.nair403@acmecorp.com,Female,"February 05, 1975",2011-10-09,, Marketing ,Marketing Executive,Active,Bengaluru,34500,15,3.0,71,8
+E0866,  DIVYA,Nair,divya.nair866@acmecorp.com,m ,"September 28, 1990",24-Nov-2025,,Engineering,QA Analyst,Active,Lucknow,71000.0,15,1,87,1
+E0852,Noah,Tiwari,noah.tiwari852@acmecorp.com,MALE,11-Dec-1976,2018-11-02,,Finance,Finance Manager,Active,Lucknow,-,12,3,68,11
+E0736,  DANIEL,Yadav,daniel.yadav736@acmecorp.com,Male,03-Sep-1970,27/10/2019,,Finance,Financial Analyst,Active,Pune,56000.0,8,3,65,7
+E0679,Liam,Wilson,liam.wilson679@acmecorp.com,Female,03-Oct-1972,"September 16, 2018",,Engineering,QA Analyst,Active,Hyderabad,50000,5,5,68,6
+E0220,  RITU,Brown,ritu.brown220@acmecorp.com,male,23-Apr-1972,"October 23, 2007",,I.T. Support,IT Manager,Active,Pune,0,5,2,NaN,1
+E0642,Anjali,pandey ,anjali.pandey642@acmecorp.com,f,"May 26, 1989",2007-12-06,,Sales,Sales Manager,Active,Bengaluru,89500,12,4,83,12
+E0514,Olivia,Taylor,olivia.taylor514@acmecorp.com,Male,1992-04-23,2024-03-01,,hr,Recruiter,Active,DELHI,60000,8,3,59,9
+E0890,Arjun,Tiwari,arjun.tiwari890@acmecorp.com,Female,10-Feb-1969,"April 10, 2009","November 24, 2026",Engineering,QA Analyst,Terminated,Bengaluru,0,5,,N/A,5
+E0889,Noah,Iyer,,Female,19-Aug-1960,"February 12, 2021",,Marketing,Marketing Executive,Active,Bengaluru,70500,0,-,70,29
+E0637,Rohan,Khan,rohan.khan637@acmecorp.com,Male,08/10/1993,NaN,,Finance,Financial Analyst,Active,Bengaluru,"40,000",5,5,77,1
+E0625,Sneha,Yadav,sneha.yadav625@acmecorp.com,F,"July 07, 1991",02/06/2024,,IT Support,System Administrator,Active,?,57000,10,4,56,1
+E0927,Rahul,sharma ,rahul.sharma927@acmecorp.com,N/A,1985-07-17,09/08/2023,"December 21, 2023",Engineering,Senior Engineer,Terminated,DELHI,99000,10,5,72,2
+E0900,Karan,Mishra,karan.mishra900@acmecorp.com,M,22/07/1988,"June 12, 2024",,Marketing,Brand Manager,Active,Delhi,"Rs. 74,500",0,3,47,16
+E0387,Sophia,Mishra,sophia.mishra387@acmecorp.com,,17-Mar-1971,15-Feb-2007,,IT Support,IT Manager,Active,Lucknow,58000.0,5,3,73,1
+E0696,NOAH,Srivastava,NOAH.SRIVASTAVA696@ACMECORP.COM,male,08/09/1981,"June 06, 2021",02/04/2023,engineering,Senior Engineer,Terminated,?,NULL,12,4,46,4
+E0807,Kavya,Gupta,kavya.gupta807@acmecorp.com,M,13/09/1987,"July 18, 2024",,Human Resources,HR Manager,Active,Hyderabad,"Rs. 62,500",,4,61,2
+E0510,Noah,Patel,noah.patel510@acmecorp.com,F,08-Dec-1962,23-Sep-2009,10/03/2025,H.R.,Recruiter,Active,Bengaluru,62500,0,3,63,1
+E0268,Amit,Iyer,amit.iyer268@acmecorp.com,Female,09-Nov-1978,2013-05-26,,IT Support,IT Manager,On Leave,Bengaluru,-,10,5,78,4
+E0904,Divya,Gupta,divya.gupta904@acmecorp.com,Male,06/08/1983,"March 15, 2022",,Marketing,Marketing Executive,Active,Bengaluru,87500,15,5,95,4
+E0442,Daniel,Tiwari,daniel.tiwari442@acmecorp.com,Male,1988-09-25,05/01/2014,14-Dec-2019,Sales,Account Manager,Terminated,Hyderabad,85500.0,5,3,NULL,7
+E0497,Neha,Johnson,?,Female,03/03/1993,04-Oct-2023,"January 07, 2026",marketing,Brand Manager,Terminated,Pune,32000,8,4,65,5
+E0830,Manish,Verma,manish.verma830@acmecorp.com,M,21/06/1961,2022-10-15,,Engineering,Software Engineer,Active,Mumbai,114500,0,Excellent,82,14
+E0113,Priya,Srivastava,priya.srivastava113@acmecorp.com,female,1977-03-06,29/03/2010,2019-07-15,Engineering,QA Analyst,Terminated,Pune,?,10,3,53,1
+E0692,  AMIT,Brown,amit.brown692@acmecorp.com,FEMALE,"September 12, 1966",17-Apr-2011,24-Dec-2018,Sales,Sales Executive,Terminated,NULL,N/A,12,Average,76,2
+E0233,Amit,Pandey,amit.pandey233@acmecorp.com,FEMALE,30/04/1965,"November 21, 2007",,IT Support,IT Manager,On Leave,Mumbai,"$42,500",12,3,65,1
+E0960,  VIKRAM,Johnson,vikram.johnson960@acmecorp.com,Female,1965-09-13,16/11/2015,,engineering,QA Analyst,Active,Lucknow,64000,15,3,75,3
+E0608,Manish,Singh,manish.singh608@acmecorp.com,Male,1890-01-01,2008-10-03,,Finance ,Financial Analyst,Active,Delhi,"$96,000",0,3,79,23
+E0672,Anjali,Srivastava,anjali.srivastava672@acmecorp.com,female,"September 07, 1984",15/07/2013,,Engineering,Senior Engineer,Active,lucknow,"$78,500",5,3,77,7
+E0374,Neha,Johnson,neha.johnson374@acmecorp.com,Non-binary,09/07/1982,07/02/2020,12/03/2022,sales,Sales Executive,Terminated,DELHI,64000,0,2,69,13
+E0827,Rajesh,Srivastava,rajesh.srivastava827@acmecorp.com,M,1996-08-25,2024-07-19,21-Apr-2026,Sales,NaN,Terminated,Mumbai,62000,0,4,53,3
+E0664,Olivia,taylor ,olivia.taylor664@acmecorp.com,Female,"April 21, 1992",23/04/2017,,I.T. Support,System Administrator,Active,Hyderabad,66000,15,Average,77,0
+E0077,Rajesh,Srivastava,rajesh.srivastava77@acmecorp.com,m ,20/03/1979,2019-11-03,,sales,Sales Manager,active,Bengaluru,72500,10,3,73,5
+E0234,Rajesh,Verma,rajesh.verma234@acmecorp.com,m ,1968-12-05,2018-07-07,,Sales,Sales Executive,Active,NULL,,15,3,70,?
+E0819,Liam,Singh,liam.singh819@acmecorp.com,MALE,"July 27, 1971",01/02/2019,,Marketing,Content Strategist,Active,Pune,35500,12,2,76,21
+E0867,Anjali,Joshi,anjali.joshi867@acmecorp.com,female,N/A,2023-06-23,,Engineering,Senior Engineer,ACTIVE ,Delhi,59500,10,5,66,14
+E0677,Vikram,Verma,vikram.verma677@acmecorp.com,Female,14-Oct-1996,2019-06-06,,IT Support,IT Manager,Active,Lucknow,40500,5,Good,79,0
+E0318,Neha,Pandey,neha.pandey318@acmecorp.com,Male,16-Aug-1988,08/07/2008,,Marketing,Brand Manager,Active,Hyderabad,63500,0,10,52,7
+E0649,Liam,Singh,liam.singh649@acmecorp.com,FEMALE,"May 15, 1970",16-Jul-2013,,IT  Support,System Administrator,Active,Bengaluru,32500,12,5.0,72,12
+E0411,  AARAV,Srivastava,aarav.srivastava411@acmecorp.com,Male,22-Apr-1963,"December 05, 2022","August 29, 2024",Engineering,Senior Engineer,TERMINATED ,Lucknow,75000,0,Good,89,0
+E0990,Pooja,Khan,pooja.khan990@acmecorp.com,Male,03/08/1968,08/01/2007,"February 14, 2021",IT Support,System Administrator,Terminated,Bengaluru,45500,8,N/A,69,2
+E0710,Neha,Wilson,neha.wilson710@acmecorp.com,Male,"September 04, 1980",28/12/2013,,sales,Sales Manager,Active,lucknow,"$43,000",10,1,75,0
+E0359,Karan,Reddy,karan.reddy359@acmecorp.com,m ,"March 20, 1969",12/08/2016,,I.T. Support,System Administrator,Active,Lucknow,51500,5,5,58,4
+E0259,Amit,Johnson,amit.johnson259@acmecorp.com,Female,20/04/1965,10/06/2015,, Human Resources ,Recruiter,Active,Pune,49000.0,8,2,70,10
+E0745,Amit,Taylor,amit.taylor745@acmecorp.com,Female,16/11/1963,17/03/2024,,it support,Support Engineer,Active,Delhi,77000,0,Average,NaN,1
+E0628,Kavya,Iyer,kavya.iyer628@acmecorp.com,M,07-May-1994,"September 03, 2024",20-Jun-2025,Engineering,Senior Engineer,Terminated,Bengaluru,113500,0,3,-20,7
+E0633,  DANIEL,tiwari ,daniel.tiwari633@acmecorp.com,Male,"November 05, 1985",20/05/2023,20-Oct-2026,IT,IT Manager,Terminated,Hyderabad,42500,10,4,82,11
+E0283,Meera,khan ,@acmecorp.com,Female,06-Apr-1965,02-Oct-2021,,Engineering,QA Analyst,On Leave,Pune,83000,5,Good,n/a,8
+E0377,  NEHA,Brown,neha.brown377@acmecorp.com,MALE,1966-10-02,2005-02-22,2005-10-05,Marketing,Marketing Executive,Terminated,Pune,56000,NULL,3,72,2
+E0385,Rahul,Mishra,rahul.mishra385@acmecorp.com,Male,"January 23, 1987",14-Dec-2005,,I.T. Support,IT Manager,active,Delhi,66000,8,4,82,6
+E0225,Olivia,Pandey,olivia.pandey225@acmecorp.com,Non-binary,08/01/1974,2024-04-28,,marketing,Marketing Executive,Active,Delhi,89500.0,8,10,64,3
+E0987,DANIEL,Gupta,DANIEL.GUPTA987@ACMECORP.COM,Female,20/02/1984,"October 27, 2006",,finance,Financial Analyst,Active,Pune,51500,10,4,93,10
+E0211,Liam,Iyer,liam.iyer211@acmecorp.com,Male,13-Apr-1965,15/11/2010,,Finance,Finance Manager,Active,Hyderabad,"$41,500",8,4,68,4
+E0473,Emma,Johnson,emma.johnson473@acmecorp.com,Female,19/05/1989,"June 01, 2014",, Human Resources ,HR Manager,Active,Hyderabad,43500,15,4,56,17
+E0348,Priya,Singh,priya.singh348@acmecorp.com,Female,12-May-1995,2021-01-20,2021-09-05,Marketing,Content Strategist,Terminated,Bengaluru,62500,0,2,57,7
+E0506,Kavya,Iyer,kavya.iyer506@acmecorp.com,M,"December 12, 1996",n/a,,Finance,Finance Manager,Active,Bengaluru ,42500,12,5.0,66,0
+E0640,Rajesh,khan ,rajesh.khan640@acmecorp.com,Male,04-Mar-1985,26/10/2018,,Mktg,Marketing Executive,On Leave,Mumbai,76000,10,NaN,61,4
+E0858,RAHUL,Smith,RAHUL.SMITH858@ACMECORP.COM,FEMALE,27/06/1964,2020-06-30,,h.r.,HR Manager,Active,Pune,62500,8,3,75,11
+E0798,  RAHUL,Srivastava,rahul.srivastava798@acmecorp.com,?,n/a,09-Jun-2014,,ENGINEERING,,Active,Pune,52500,15,4,72,0
+E0528,Arjun,Brown,arjun.brown528@acmecorp.com,Female,17/07/1969,30-Apr-2025,,Finance,Finance Manager,Active,Hyderabad,70000,10,4,58,5
+E0998,  ROHAN,Taylor,rohan.taylor998@acmecorp.com,f,25-Mar-1960,16-Oct-2013,,Fin.,Financial Analyst,Active,lucknow,62500,5,3,74,1
+E0620,Ritu,Gupta,ritu.gupta620@acmecorp.com,Male,25/06/1971,07-Feb-2006,,IT Support,,Active,Delhi,35500,15,2,N/A,0
+E0946,Amit,Verma,amit.verma946@acmecorp.com,FEMALE,"August 24, 1994",2016-04-26,,SALES,Account Manager,Active,Pune,39000,5,3,,5
+E0886,Anjali,reddy ,anjali.reddy886@acmecorp.com,Female,"November 28, 1968",23-Nov-2006,,Sales,Account Manager,Active,Hyderabad,"Rs. 49,000",5,3,55,2
+E0646,Liam,sharma ,not_an_email,m ,"December 12, 1987",2022-04-21,,MARKETING,Content Strategist,On Leave,Pune,77500,12,3,89,-
+E0936,Rajesh,Verma,rajesh.verma936@acmecorp.com,female,"January 06, 1976",08/03/2020,,Sales,Account Manager,Active,Mumbai,,10,2,64,3
+E0557,Pooja,Wilson,pooja.wilson557@acmecorp.com,Male,21/12/1977,09/10/2018,,it support,System Administrator,Active,NaN,42500,15,N/A,150,16
+E0682,Manish,johnson ,manish.johnson682@acmecorp.com,Non-Binary,18-May-1969,23-Sep-2018,,Engineering,QA Analyst,Active,Bengaluru,108000,15,4,93,0
+E0578,Vikram,Mishra,NaN,male,22/05/1979,16-Mar-2024,, Engineering,QA Analyst,Active,Lucknow,63000,5,N/A,91,2
+E0796,Daniel,Sharma,daniel.sharma796@acmecorp.com,m ,01/10/1966,2024-08-16,, Engineering,Senior Engineer,Active,Pune,45000,12,4,77,6
+E0086,Ananya,Yadav,ananya.yadav86@acmecorp.com,m ,21-Aug-1968,"January 29, 2012",, Human Resources ,Recruiter,Active,Pune,,10,3,83,NaN
+E0243,Daniel,joshi ,daniel.joshi243@acmecorp.com,F,26-Apr-1990,14/08/2025,27-Aug-2026,MARKETING,Content Strategist,Terminated,Delhi,79500,5,5,58,5
+E0699,Karan,Srivastava,karan.srivastava699@acmecorp.com,Male,"November 27, 1985",2022-01-05,,Sales,Sales Executive,ACTIVE ,mumbai ,40000,8,3.0,78,7
+E0965,Rahul,Reddy,rahul.reddy965@acmecorp.com,Male,"September 15, 1985",13/12/2011,,Fin.,Financial Analyst,Active,Pune,92000,12,4,73,0
+E0160,Divya,Singh,divya.singh160@acmecorp.com,MALE,11/11/1993,05-May-2023,,SALES,Sales Executive,Active,Pune,78500,12,2.0,72,14
+E0525,Sanjay,Pandey,sanjay.pandey525@acmecorp.com,Female,15/11/1974,2024-09-09,,IT Support,IT Manager,ACTIVE ,Bengaluru,71500,12,2,68,14
+E0036,  KARAN,Johnson,karan.johnson36@acmecorp.com,male,1985-04-03,2007-03-31,,Finance ,Finance Manager,ACTIVE ,Mumbai,"Rs. 58,500",0,5,89,5
+E0541,Aarav,Tiwari,aarav.tiwari541@acmecorp.com,Female,19-Nov-1986,"September 28, 2026",,Marketing,Content Strategist,Active,Delhi,61500,10,5,69,12
+E0171,  POOJA,Joshi,pooja.joshi171@acmecorp.com,Female,23/01/1963,"July 09, 2015",,Engineering,Senior Engineer,Active,Mumbai,46500,12,5,79,15
+E0655,Vikram,patel ,vikram.patel655@acmecorp.com,FEMALE,"February 26, 1987","July 11, 2012",,Finance ,Financial Analyst,Active,Hyderabad,82500,12,3.0,70,9
+E0982,Priya,yadav ,priya.yadav982@acmecorp.com,FEMALE,1969-07-17,2018-02-15,"May 12, 2021",SALES,Sales Manager,terminated,Hyderabad,94500,0,Good,62,3
+E0948,Arjun,Johnson,arjun.johnson948@acmecorp.com,F,1992-05-13,21/05/2017,22/07/2017,Marketing,Content Strategist,Terminated,Delhi,59500,15,?,77,9
+E0937,Meera,Joshi,meera.joshi937@acmecorp.com,Non-binary,"March 03, 1970",16-Sep-2007,,Human Resources,N/A,Active,Mumbai,35000,0,3,84,NULL
+E0485,Divya,Verma,divya.verma485@acmecorp.com,Female,"February 25, 1992",2017-09-19,,Finance,Accountant,Active,Pune,92500.0,12,4.0,64,0
+E0734,  SOPHIA,Yadav,sophia.yadav734@acmecorp.com,Male,1966-10-12,"October 14, 2019",,Marketing,Brand Manager,Active,Pune,79500,5,4,79,2
+E0900,Karan,Mishra,karan.mishra900@acmecorp.com,M,22/07/1988,"June 12, 2024",,Marketing,Brand Manager,Active,Delhi,"Rs. 74,500",0,3,47,16
+E0096,Neha,Joshi,neha.joshi96@acmecorp.com,Female,1991-07-14,14-Sep-2019,,I.T. Support,System Administrator,Active,Pune,84000,12,3,88,1
+E0564,Manish,Smith,manish.smith564@acmecorp.com,F,1991-02-20,2019-01-21,,MARKETING,Content Strategist,on leave,Mumbai,"Rs. 40,000",N/A,3,83,4
+E0241,Meera,Verma,meera.verma241@acmecorp.com,Female,05/07/1982,"May 20, 2022",,Engineering,Senior Engineer,ACTIVE ,?,106000,5,3,72,1
+E0743,Sanjay,Pandey,sanjay.pandey743@acmecorp.com,Male,19-May-1964,2016-10-12,,Human Resources,HR Manager,Active,Mumbai,NaN,8,NaN,80,5
+E0864,Karan,Iyer,n/a,Male,"July 20, 1991",2021-02-10,16-Oct-2026,HR,Recruiter,Terminated,DELHI,74500,12,3,68,6
+E0575,Arjun,Smith,arjun.smith575@acmecorp.com,Female,24-May-1968,21/04/2017,,Marketing,Content Strategist,Active,Mumbai,44000,8,2.0,55,0
+E0691,Ananya,Sharma,ananya.sharma691@acmecorp.com,Male,08-Jul-1992,"September 18, 2025",,Sales,Sales Manager,Active,Pune,34500,8,Good,60,13
+E0461,Emma,Singh,emma.singh461@acmecorp.com,Female,10-Apr-1988,21/06/2006,,IT Support,IT Manager,Active,Bengaluru ,64500,12,2,69,0
+E0892,Neha,Pandey,neha.pandey892@acmecorp.com,female,"September 29, 1971","April 14, 2010",,HR,HR Manager,Active,Pune,48500,10,Below Average,63,5
+E0554,Anjali,Singh,anjali.singh554@acmecorp.com,Male,13/01/1980,"July 26, 2022",,IT Support,Support Engineer,Active,Bengaluru,33500,8,N/A,79,2
+E0858,Rahul,Smith,rahul.smith858@acmecorp.com,FEMALE,27/06/1964,2020-06-30,,H.R.,HR Manager,Active,Pune,62500,8,3,75,11
+E0969,Karan,Wilson,karan.wilson969@acmecorp.com,Female,1965-07-21,11/06/2019,,Marketing,Brand Manager,active,Lucknow,89000,12,4,74,1
+E0207,Olivia,Yadav,olivia.yadav207@acmecorp.com,Female,22-Mar-1978,"February 24, 2013",,IT Support,IT Manager,Active,Delhi,69500,12,4,51,N/A
+E0393,Sophia,Johnson,not_an_email,Male,?,22-Jun-2009,,Finance ,Accountant,Active,Hyderabad,76500,0,3,72,21
+E0795,Rohan,Singh,rohan.singh795@acmecorp.com,M,08/01/1968,21-Jun-2011,,Human Resources,HR Manager,On Leave,Lucknow,39500,15,3,78,2
+E0871,Divya,Pandey,divya.pandey871@acmecorp.com,Female,14/05/1973,2024-06-13,,Sales,Sales Manager,Active,Lucknow,"$90,000",10,3,71,0
+E0398,  OLIVIA,pandey ,olivia.pandey398@acmecorp.com,NULL,1970-08-11,16/04/2018,,Engineering,Software Engineer,Active,Lucknow,55000,15,n/a,70,6
+E0767,Liam,Smith,liam.smith767@acmecorp.com,FEMALE,27-Mar-1989,15-Jul-2020,14/04/2025,Human Resources,Recruiter,Terminated,Delhi,42500,5,4,73,4
+E0938,Rajesh,Wilson,rajesh.wilson938@acmecorp.com,Female,12-Oct-1966,22-Feb-2024,,Marketing,Content Strategist,Active,Pune,70000,0,5,63,0
+E0218,Priya,Singh,priya.singh218@acmecorp.com,Female,"June 10, 1994",28/04/2015,,Marketing,Marketing Executive,Active,Mumbai,72000,5,4,69,21
+E0005,Ananya,Singh,ananya.singh5@acmecorp.com,NB,"January 30, 1987",31/12/2010,2021-05-20,SALES,Account Manager,TERMINATED ,Bengaluru,69500,0,3,63,3
+E0769,Sophia,Tiwari,sophia.tiwari769@acmecorp.com,Male,15-Jun-1987,2026-10-02,,IT  Support,System Administrator,Active,Lucknow,83500,12,4,76,17
+E0643,Emma,Pandey,emma.pandey643@acmecorp.com,M,05-Jan-1962,24/09/2025,2026-02-03,Eng,Senior Engineer,Terminated,Pune,,0,3,78,3
+E0989,Aarav,Khan,aarav.khan989@acmecorp.com,Female,1976-08-13,31/12/2025,,Human Resources,HR Manager,Active,Mumbai,41500,15,5.0,54,4
+E0613,Meera,Patel,meera.patel613@acmecorp.com,female,"January 28, 1985",12/08/2011,,IT Support,System Administrator,Active,mumbai ,64500,8,3,59,999
+E0739,Rahul,Johnson,rahul.johnson739@acmecorp.com,FEMALE,07-Oct-1995,2023-10-26,,Human Resources,HR Manager,Active,Lucknow,33500,0,3,89,3
+E0547,Divya,Khan,divya.khan547@acmecorp.com,Female,14/11/1978,23/04/2013,"April 10, 2025",Finance,Finance Manager,Terminated,Bengaluru,87000,10,3,64,19
+E0726,Manish,Smith,manish.smith726@acmecorp.com,Female,1976-06-17,"October 02, 2005",,Marketing,Brand Manager,On Leave,Lucknow,78500,12,2,73,7
+E0137,Priya,Pandey,,m ,1978-04-22,23/01/2026,,Finance,Finance Manager,On Leave,Bengaluru,42500,5,N/A,83,7
+E0684,  DANIEL,Smith,daniel.smith684@acmecorp.com,Female,28/03/1985,19-Feb-2016,,ENGINEERING,QA Analyst,ACTIVE ,Delhi,67500,12,4,-20,7
+E0099,Ananya,smith ,ananya.smith99@acmecorp.com,Male,"January 20, 1978","February 22, 2026",,Sales,Sales Manager,Active,Hyderabad,33500,0,Excellent,81,5
+E0805,Noah,Taylor,noah.taylor805@acmecorp.com,FEMALE,"April 04, 1981",2025-02-04,,IT Support,System Administrator,Active,Hyderabad,32500,15,3,,3
+E0728,Emma,Gupta,emma.gupta728@acmecorp.com,Female,1970-12-31,2015-08-07,,MARKETING,Marketing Executive,Active,Hyderabad,83500,12,4,75,9
+E0574,Karan,Reddy,karan.reddy574@acmecorp.com,Female,"December 01, 1990","February 02, 2009",,Finance,Financial Analyst,active,Mumbai,97000,8,1.0,72,4
+E0407,Kavya,srivastava ,kavya.srivastava407@acmecorp.com,M,1974-11-08,19/09/2021,,Fin.,Accountant,Active,Lucknow,76000,15,Average,n/a,4
+E0503,Kavya,Gupta,-,Female,02-Jan-1982,19/09/2022,,IT Support,System Administrator,Active,Mumbai,63000,12,4,65,19
+E0048,Arjun,Yadav,arjun.yadav48@acmecorp.com,female,08-Nov-1974,25-Jan-2026,,I.T. Support,IT Manager,ACTIVE ,Mumbai,"47,500",0,4,?,11
+E0033,Sneha,Taylor,sneha.taylor33@acmecorp.com,m ,"January 18, 1963",23-Feb-2020,2024-10-02,human resources,Recruiter,Terminated,Hyderabad,32000,0,Good,69,2
+E0930,Daniel,Nair,not_an_email,F,"March 02, 1974",30-May-2017,,Finance,Finance Manager,Active,DELHI,65000,10,4,61,5
+E0780,Divya,Johnson,divya.johnson780@acmecorp.com,Female,1984-10-17,"March 06, 2024",,Engineering,QA Analyst,Active,Delhi,49500,12,2,44,8
+E0840,Sanjay,Johnson,sanjay.johnson840@acmecorp.com,Female,"January 20, 1982",28-Jan-2020,,Human Resources,Recruiter,Active,Lucknow,45500,0,4.0,66,2
+E0201,Priya,Patel,priya.patel201@acmecorp.com,Male,29-Jul-1996,2026-09-28,,Mktg,Content Strategist,Active,Lucknow,33000,15,2,79,5
+E0135,Ananya,Mishra,ananya.mishra135@acmecorp.com,Male,17-Mar-1965,"March 08, 2007",,Sale,Account Manager,Active,Mumbai,64500,15,3,NaN,NaN
+E0028,Aarav,Gupta,aarav.gupta28@acmecorp.com,female,1962-04-08,18/08/2019,, Marketing ,Marketing Executive,ON LEAVE ,Delhi,?,5,1,76,2
+E0971,  LIAM,taylor ,liam.taylor971@acmecorp.com,male,17/04/1995,"November 22, 2017",,HR,HR Manager,Active,Hyderabad,60000,12,2,93,4
+E0231,Kavya,Verma,kavya.verma231@acmecorp.com,Male,1992-08-19,2018-10-28,, Engineering,Senior Engineer,Active,Hyderabad,n/a,12,5,64,1
+E0490,Olivia,Johnson,olivia.johnson490@acmecorp.com,M,"March 13, 1966",2014-04-05,,finance,Accountant,Active,Pune,"Rs. 93,000",-,5,59,6
+E0773,Priya,Singh,priya.singh773@acmecorp.com,FEMALE,30/12/1974,2018-11-01,"December 31, 2023",Finance,Financial Analyst,Terminated,Hyderabad,56000,5,2,63,1
+E0379,Liam,Joshi,liam.joshi379@acmecorp.com,Male,08/09/1962,25/10/2026,,Finance,Financial Analyst,On Leave,Delhi,35500,12,?,72,5
+E0289,Ananya,Verma,ananya.verma289@acmecorp.com,Female,23-Apr-1992,22-Jul-2022,, Engineering,Software Engineer,Active,mumbai ,128500,15,2,96,8
+E0419,Emma,Singh,emma.singh419@acmecorp.com,Male,06/10/1962,"May 23, 2008",,SALES,Sales Manager,Active,Mumbai,62000,12,4,64,7
+E0675,Meera,Khan,meera.khan675@acmecorp.com,M,1982-05-14,11/03/2017,03-Feb-2024,Fin.,Financial Analyst,Terminated,Pune,82000,10,3,71,6
+E0392,  DIVYA,Brown,divya.brown392@acmecorp.com,Male,"January 09, 1971",2019-07-09,,Marketing,Brand Manager,Active,Lucknow,43500,8,4,61,9
+E0593,Sophia,Gupta,sophia.gupta593@acmecorp.com,Male,"July 29, 1975",2015-10-21,,Marketing,Content Strategist,Active,Mumbai,46000,10,5,71,4
+E0499,Neha,pandey ,neha.pandey499@acmecorp.com,FEMALE,09-Feb-1969,02/12/2018,"December 20, 2023",IT Support,System Administrator,Terminated,Hyderabad,34500.0,15,3,75,3
+E0139,Daniel,Wilson,daniel.wilson139@acmecorp.com,NB,"February 10, 1964",2019-11-13,,hr,HR Manager,Active,Lucknow,56000,8,Average,91,1
+E0063,Liam,Tiwari,liam.tiwari63@acmecorp.com,m ,24/09/1970,28-Feb-2011,,Finance,Finance Manager,Active,Mumbai,"Rs. 65,000",8,2,76,5
+E0472,  MEERA,Singh,meera.singh472@acmecorp.com,Female,12-Aug-1997,"July 13, 2018",,Human Resources,Recruiter,Active,Bengaluru,42500,0,5,84,4
+E0648,  EMMA,Pandey,emma.pandey648@acmecorp.com,female,07/06/1977,"October 24, 2019",,Human Resources,HR Executive,Active,Lucknow,61500,8,Good,88,20
+E0129,  ANANYA,Pandey,ananya.pandey129@acmecorp.com,F,17-Nov-1967,2009-07-03,,IT Support,System Administrator,Active,Mumbai,57500.0,5,3.0,73,10
+E0144,RITU,Verma,RITU.VERMA144@ACMECORP.COM,Female,"April 10, 1980",20-Apr-2016,,marketing,Marketing Executive,Active,Pune,36500,12,1,80,24
+E0521,Olivia,Taylor,,F,1963-01-08,16/08/2010,,Sales,Sales Manager,Active,Mumbai,56500,8,n/a,58,6
+E0839,Rohan,Smith,rohan.smith839@acmecorp.com,Female,13/01/1973,"March 09, 2024",,Mktg,?,active,Mumbai,"Rs. 52,500",5,4,77,4
+E0605,KARAN,Smith,KARAN.SMITH605@ACMECORP.COM,Male,01/08/1994,2014-09-04,,finance,Finance Manager,Active,Mumbai,97000,8,Average,76,2
+E0065,Karan,Nair,karan.nair65@acmecorp.com,MALE,"May 04, 1984",14-Jun-2015,,Finance,Financial Analyst,Active,Hyderabad,85000,15,4,57,1
+E0813,Rajesh,Srivastava,rajesh.srivastava813@acmecorp.com,Male,1969-04-27,2011-10-21,,Human Resources,HR Executive,Active,Hyderabad,57500,10,2,86,11
+E0015,Sanjay,Sharma,@acmecorp.com,F,01/01/1965,02-Aug-2011,,IT Support,System Administrator,Active,Pune,37500,8,n/a,83,8
+E0157,Karan,Reddy,karan.reddy157@acmecorp.com,M,17-May-1961,22-Jan-2007,,IT Support,IT Manager,active,Mumbai,39000,5,4,84,4
+E0041,Sanjay,Brown,sanjay.brown41@acmecorp.com,f,30/07/1988,2012-06-09,,Sales,Sales Executive,Active,Hyderabad,"Rs. 52,000",0,3,79,6
+E0493,  MANISH,Taylor,not_an_email,Female,15-Feb-1994,05/01/2020,,IT Support,Support Engineer,Active,DELHI,"82,000",10,5,79,4
+E0380,Rohan,Taylor,rohan.taylor380@acmecorp.com,Male,15-Sep-1976,2015-04-14,,Fin.,Finance Manager,On Leave,Delhi,"$64,500",15,2.0,72,2
+E0188,Noah,Yadav,noah.yadav188@acmecorp.com,Male,1998-03-07,"July 25, 2017",,I.T. Support,IT Manager,active,Bangalore,65000,5,3,71,1
+E0764,Manish,Yadav,manish.yadav764@acmecorp.com,Male,"July 09, 1997",2028-05-16,,Engineering,Senior Engineer,active,Lucknow,n/a,8,3,70,6
+E0217,  SANJAY,Johnson,sanjay.johnson217@acmecorp.com,Male,22-Mar-1974,"May 30, 2019",,Human Resources,HR Executive,Active,Hyderabad,39500,15,4,74,0
+E0922,Ritu,Smith,ritu.smith922@acmecorp.com,MALE,12-Jan-1991,07/02/2018,2026-07-13,Finance,Financial Analyst,Terminated,Hyderabad,67000,8,4,89,1
+E0792,Emma,Nair,emma.nair792@acmecorp.com,m ,"May 17, 1974","November 29, 2012",2024-04-15,IT Support,Support Engineer,TERMINATED ,Lucknow,"Rs. 61,000",8,Average,60,10
+E0053,Divya,Reddy,divya.reddy53@acmecorp.com,f,06/04/1973,2017-06-08,,Fin.,Finance Manager,Active,Delhi,76500,12,3,81,20
+E0879,Amit,Joshi,amit.joshi879@acmecorp.com,Male,05/11/1979,18-Sep-2013,,marketing,Marketing Executive,active,Delhi,36500,8,4,63,0
+E0338,Neha,Tiwari,neha.tiwari338@acmecorp.com,Female,04/08/1964,2027-12-25,20/10/2025,Engineering,Senior Engineer,Terminated,Lucknow,98000,10,5,57,1
+E0749,Vikram,Brown,john.doe@,f,1968-01-02,24-Jun-2019,,Marketing,Content Strategist,Active,Delhi,80500,12,4,,6
+E0720,Amit,Reddy,sam smith@acmecorp.com,Male,1977-09-07,2019-01-09,,IT  Support,IT Manager,Active,Hyderabad,60500,5,2,64,3
+E0725,Olivia,Khan,olivia.khan725@acmecorp.com,Female,"May 01, 1960",18/12/2017,,Finance,Finance Manager,active,Mumbai,84500,10,5,77,8
+E0296,Anjali,Gupta,anjali.gupta296@acmecorp.com,Female,"July 08, 1962",14/04/2019,,Marketing,Content Strategist,Active,Bengaluru,88000,15,4,57,2
+E0702,Ritu,Srivastava,ritu.srivastava702@acmecorp.com,FEMALE,"December 25, 1970",2008-11-04,,Sales,Sales Manager,active,Lucknow,36500,5,3,54,6
+E0252,Amit,smith ,amit.smith252@acmecorp.com,Male,29-Sep-1978,"October 15, 2024",21/12/2024,H.R.,HR Executive,Terminated,Pune,73000,8,4,55,16
+E0727,Rajesh,Joshi,rajesh.joshi727@acmecorp.com,M,1963-08-04,2008-03-09,,Finance,Finance Manager,ACTIVE ,Lucknow,75000,12,Average,78,1
+E0462,Rajesh,Wilson,rajesh.wilson462@acmecorp.com,M,25/02/1966,2014-05-25,30/10/2016,Mktg,Brand Manager,Terminated,Lucknow,64000,0,5,75,13
+E0456,Divya,Mishra,divya.mishra456@acmecorp.com,MALE,1983-05-04,2018-05-18,,Fin.,Finance Manager,Active,Bengaluru,,8,4.0,67,14
+E0271,Sanjay,Pandey,sanjay.pandey271@acmecorp.com,Male,"January 05, 1977","June 20, 2023",,Finance,Finance Manager,Active,Delhi,"52,000",15,3,84,4
+E0816,Aarav,Sharma,aarav.sharma816@acmecorp.com,MALE,1985-02-01,"August 05, 2021",,Sale,Account Manager,Active,Mumbai,94000,15,2,57,0
+E0863,Ritu,Johnson,ritu.johnson863@acmecorp.com,Male,22-Dec-1968,18-Apr-2014,,Marketing,Content Strategist,Active,Hyderabad,"$70,500",5,5,66,2
+E0270,Aarav,Tiwari,aarav.tiwari270@acmecorp.com,M,"August 25, 1992","August 19, 2015",2001-01-15,Marketing,Marketing Executive,Terminated,Pune,43500,12,Average,72,5
+E0902,Olivia,Mishra,olivia.mishra902@acmecorp.com,?,"July 13, 1980",22/01/2016,,Marketing,Content Strategist,Active,Lucknow,,5,3,69,3
+E0202,Amit,Iyer,amit.iyer202@acmecorp.com,F,1965-08-01,06/12/2022,,Sales ,Account Manager,Active,Bengaluru,72000,8,3,78,0
+E0162,Sneha,sharma ,sneha.sharma162@acmecorp.com,Female,12/04/1994,30-Dec-2017,,Engineering,Software Engineer,Active,Bengaluru,54500,5,4,79,2
+E0556,Arjun,Khan,arjun.khan556@acmecorp.com,Male,04-Dec-1986,07/10/2014,,Engineering,Senior Engineer,Active,Bengaluru ,49000,0,3,63,2
+E0730,Sophia,Tiwari,sophia.tiwari730@acmecorp.com,Male,1974-11-14,11-Jun-2014,,Marketing,Brand Manager,Active,Lucknow,68500,15,3,-,8
+E0402,Rohan,Pandey,rohan.pandey402@acmecorp.com,Female,26-Sep-1994,2015-03-18,"June 23, 2023",IT Support,Support Engineer,TERMINATED ,Bengaluru ,39500,10,NaN,72,17
+E0703,Priya,Gupta,priya.gupta703@acmecorp.com,Male,20/04/1990,02-Jun-2009,,Human Resources,HR Manager,ACTIVE ,Delhi,41000,15,3,65,2
+E0477,Rajesh,khan ,rajesh.khan477@acmecorp.com,FEMALE,1974-11-04,"October 05, 2026",,Sales,Sales Executive,Active,Bengaluru,65500,10,4,71,1
+E0822,Noah,Singh,noah.singh822@acmecorp.com,Female,10/09/1968,11-Mar-2022,,Human Resources,Recruiter,Active,Delhi,70500,12,4,80,0
+E0772,Priya,Verma,priya.verma772@acmecorp.com,Female,"November 28, 1967",01/08/2008,,Finance,Financial Analyst,Active,Mumbai,45500,5,Below Average,66,10
+E0106,Pooja,Iyer,pooja.iyer106@acmecorp.com,f,"December 24, 1971",27/04/2017,,Human Resources,HR Executive,active,Bengaluru,-,0,2,76,10
+E0566,Kavya,Johnson,kavya.johnson566@acmecorp.com,f,25/04/1970,12/12/2022,,IT Support,IT Manager,Active,Pune,71000,8,3,72,2
+E0390,Olivia,Reddy,olivia.reddy390@acmecorp.com,FEMALE,09-Apr-1962,08/10/2008,26-Jul-2018,Human Resources,HR Manager,Terminated,Bengaluru,37500,15,Good,64,9
+E0002,Rohan,Patel,rohan.patel2@acmecorp.com,,27-Jun-1986,19/06/2014,,Marketing,Marketing Executive,Active,Hyderabad,35000,0,4,84,7
+E0140,Noah,Brown,noah.brown140@acmecorp.com,Male,1995-04-20,13-Dec-2025,,Engineering,Software Engineer,Active,Delhi,69000,5,5,56,5
+E0501,  ANANYA,Joshi,ANANYA.JOSHI501@ACMECORP.COM,m ,1976-12-02,2005-11-29,,marketing,Marketing Executive,Active,Hyderabad,"$89,500",8,3,64,3
+E0562,Amit,Taylor,amit.taylor562@acmecorp.com,-,1987-03-14,14/10/2026,,Sales,Sales Executive,Active,Delhi,34500,10,2.0,81,8
+E0932,Emma,Srivastava,emma.srivastava932@acmecorp.com,Female,30-May-1970,"May 21, 2016",,SALES,Account Manager,Active,Pune,75500,15,5,58,3
+E0081,  RAHUL,Yadav,rahul.yadav81@acmecorp.com,Female,02-Feb-1975,"August 24, 2005",,IT Support,System Administrator,ACTIVE ,n/a,76000,8,3,68,7
+E0206,Divya,Joshi,divya.joshi206@acmecorp.com,Female,"August 08, 1992","July 01, 2018",,Finance,Accountant,Active,Lucknow,50500,0,2,,3
+E0035,Emma,Tiwari,emma.tiwari35@acmecorp.com,male,"September 15, 1970","December 16, 2010",,IT Support,System Administrator,Active,Lucknow,66500,0,3.0,81,8
+E0943,Kavya,khan ,kavya.khan943@acmecorp.com,MALE,1976-09-14,2021-01-15,,Human Resources,HR Manager,Active,Hyderabad,54500,10,4,75,5
+E0776,Meera,Taylor,meera.taylor776@acmecorp.com,Female,1976-11-04,29/12/2024,,Finance,Accountant,Active,Bengaluru,91000,,2,70,5
+E0509,Sneha,Yadav,sneha.yadav509@acmecorp.com,Non-binary,15/05/1974,2016-07-11,,IT Support,Support Engineer,Active,Hyderabad,NaN,12,4,-,12
+E0428,Amit,Srivastava,amit.srivastava428@acmecorp.com,Female,1990-07-16,"January 31, 2024",,marketing,Brand Manager,Active,DELHI,42500,15,3,89,4
+E0455,Anjali,Gupta,anjali.gupta455@acmecorp.com,Female,16/03/1977,"April 16, 2016",,Eng,Software Engineer,Active,Mumbai,122500,8,2,73,7
+E0761,  AARAV,Yadav,AARAV.YADAV761@ACMECORP.COM,Female,20-Nov-1970,24-Sep-2020,, marketing ,Marketing Executive,Active,Mumbai,80500,0,3,100,3
+E0367,Liam,mishra ,liam.mishra367@acmecorp.com,Female,22/03/1993,2015-02-23,,IT Support,IT Manager,Active,Delhi,50000,10,4,73,3
+E0092,Sophia,Wilson,sophia.wilson92@acmecorp.com,Male,"April 16, 1994",11-Aug-2021,,Human Resources,Recruiter,Active,Hyderabad,"Rs. 49,500",10,3,82,1
+E0340,Anjali,wilson ,anjali.wilson340@acmecorp.com,?,18/11/1991,22-Jul-2023,,IT Support,System Administrator,ACTIVE ,Delhi,"$31,000",5,5,91,5
+E0898,Meera,joshi ,meera.joshi898@acmecorp.com,Female,"January 19, 1974",28/12/2005,,Sales,Sales Executive,On Leave,Bengaluru,75000,8,4,56,8
+E0565,Sneha,joshi ,sneha.joshi565@acmecorp.com,Male,28/04/1986,"May 02, 2024",,IT,System Administrator,active,Pune,45500,5,n/a,61,0
+E0777,  VIKRAM,Iyer,vikram.iyer777@acmecorp.com,Female,29-May-1980,"December 29, 2008",,engineering,QA Analyst,Active,Bengaluru ,113000,8,4,59,4
+E0242,Rahul,Yadav,rahul.yadav242@acmecorp.com,m ,14-Sep-1989,02/06/2018,,marketing,Content Strategist,Active,Hyderabad,71500,8,1.0,62,5
+E0014,Olivia,singh ,olivia.singh14@acmecorp.com,Female,1984-10-25,2024-04-22,2026-04-18,Marketing,Content Strategist,terminated,Hyderabad,80000,8,2,?,5
+E0316,Emma,Mishra,emma.mishra316@acmecorp.com,f,1988-05-29,09/03/2013,,finance,Accountant,Active,Bengaluru,56000,0,4,79,9
+E0601,Neha,Gupta,neha.gupta601@acmecorp.com,MALE,"January 30, 1992",2019-11-25,,Sales,Sales Executive,Active,lucknow,64000,5,3,52,7
+E0388,Daniel,Gupta,N/A,Female,1996-12-12,2023-12-02,,Engineering,Software Engineer,Active,Mumbai,105500,0,3,N/A,2
+E0167,Anjali,Gupta,anjali.gupta167@acmecorp.com,Female,1975-03-25,"December 21, 2009",,Sales ,Sales Manager,Active,Lucknow,,12,Good,84,6
+E0841,Sneha,Yadav,sneha.yadav841@acmecorp.com,Male,"December 20, 1977",03-Aug-2020,,Eng,Senior Engineer,Active,Delhi,62500,8,3,62,4
+E0021,Sanjay,Johnson,sanjay.johnson21@acmecorp.com,Male,1977-11-24,2020-01-25,,IT Support,System Administrator,Active,Delhi,58500,5,3,71,1
+E0647,Sophia,Wilson,sophia.wilson647@acmecorp.com,male,22/08/1967,"May 08, 2006",,Human Resources,HR Manager,Active,Bengaluru,"Rs. 67,500",15,0,77,2
+E0832,  VIKRAM,Joshi,vikram.joshi832@acmecorp.com,Female,30-Jan-1990,"December 14, 2015",,Engineering,Software Engineer,Active,Bengaluru ,94000,8,2,-,999
+E0563,Rahul,Singh,rahul.singh563@acmecorp.com,Female,21/01/1985,"August 16, 2006",,Marketing,Marketing Executive,Active,Mumbai,79500,12,4,88,4
+E0859,KARAN,Smith,NOT_AN_EMAIL,FEMALE,1973-06-08,24/02/2013,,engineering,QA Analyst,On Leave,Lucknow,90500,12,10,86,3
+E0687,Rohan,Tiwari,rohan.tiwari687@acmecorp.com,male,1990-12-14,04-Apr-2015,,IT Support,Support Engineer,Active,Hyderabad,81000,8,3.0,51,0
+E0958,Emma,Johnson,emma.johnson958@acmecorp.com,Male,1969-08-20,2015-01-03,,Engineering,Senior Engineer,Active,Hyderabad,90500,12,2,78,6
+E0190,Aarav,srivastava ,aarav.srivastava190@acmecorp.com,FEMALE,27/04/1977,31-Oct-2006,,Sales ,Sales Executive,Active,Pune,45000,15,Average,70,1
+E0976,Ritu,Taylor,ritu.taylor976@acmecorp.com,Male,1962-04-29,2009-07-18,,Finance ,Accountant,Active,Hyderabad,"99,500",12,-1,?,N/A
+E0700,Arjun,Mishra,arjun.mishra700@acmecorp.com,Male,31/08/1994,"July 18, 2022",,Marketing,Content Strategist,Active,Lucknow,45000,0,-1,93,1
+E0511,Rohan,Mishra,rohan.mishra511@acmecorp.com,Male,"March 05, 1997",2024-12-03,,Eng,QA Analyst,Active,Pune,5,8,2,64,4
+E0475,Amit,Mishra,amit.mishra475@acmecorp.com,F,"July 05, 1975",21-Nov-2019,,Eng,Senior Engineer,Active,Hyderabad,67000,12,4,80,5
+E0857,Rahul,Reddy,rahul.reddy857@acmecorp.com,FEMALE,25-Jan-1981,10-Mar-2018,,Human Resources,Recruiter,Active,Mumbai,63500,12,5.0,76,3
+E0748,Arjun,Yadav,arjun.yadav748@acmecorp.com,male,"September 11, 1962","October 17, 2010",,Finance,Financial Analyst,on leave,Bengaluru,84500,5,5,80,?
+E0253,Rahul,Tiwari,rahul.tiwari253@acmecorp.com,m ,"May 20, 1973",2017-09-27,,Human Resources,HR Executive,Active,Pune,34500,12,4,NULL,0
+E0022,Manish,Khan,manish.khan22@acmecorp.com,M,1960-12-10,13-Mar-2018,,Human Resources,HR Manager,Active,Pune,31000,15,2,85,4
+E0460,Ananya,Joshi,ananya.joshi460@acmecorp.com,m ,1978-09-11,19/12/2014,,it support,Support Engineer,Active,Delhi,83000,5,4,71,7
+E0277,Kavya,Reddy,kavya.reddy277@acmecorp.com,Female,07/12/1984,"February 13, 2016",,IT  Support,System Administrator,Active,Mumbai,31500,15,3,63,1
+E0956,Rajesh,Khan,rajesh.khan956@acmecorp.com,M,-,16/04/2011,,I.T. Support,IT Manager,ACTIVE ,Hyderabad,-,12,5.0,75,6
+E0386,Anjali,Sharma,anjali.sharma386@acmecorp.com,Female,1962-03-13,10/03/2020,,Finance,Finance Manager,Active,Bengaluru,"39,000",12,2,73,8
+E0806,Priya,mishra ,priya.mishra806@acmecorp.com,F,29-Nov-1990,02/06/2011,,finance,Financial Analyst,Active,Lucknow,89500,8,n/a,68,0
+E0344,Divya,Reddy,divya.reddy344@acmecorp.com,Male,25/11/1985,"March 09, 2019",,Finance,Accountant,Active,Pune,43000,0,4,66,5
+E0770,Ritu,Pandey,ritu.pandey770@acmecorp.com,f,1965-04-09,22/11/2016,,Engineering,Software Engineer,On Leave,Hyderabad,52000,12,3,70,1
+E0131,Sophia,Brown,sophia.brown131@acmecorp.com,male,26/06/1992,,,Engineering,QA Analyst,On Leave,Bengaluru,60500,0,NULL,57,4
+E0872,Rajesh,Singh,rajesh.singh872@acmecorp.com,Female,03/08/1970,2007-07-06,,I.T. Support,Support Engineer,Active,Hyderabad,"Rs. 61,500",12,3,71,5
+E0088,Vikram,Joshi,vikram.joshi88@acmecorp.com,Male,"July 23, 1973",26/04/2005,,SALES,Sales Executive,ACTIVE ,Lucknow,88500,12,Average,65,18
+E0331,Amit,Nair,amit.nair331@acmecorp.com,female,29/09/1976,21-Jul-2020,,Human Resources,HR Executive,Active,Hyderabad,61500,10,4,61,2
+E0467,Divya,Singh,divya.singh467@acmecorp.com,M,27/02/1976,2022-12-24,,Human Resources,HR Manager,Active,Lucknow,,0,3,67,3
+E0122,Emma,Sharma,emma.sharma122@acmecorp.com,Female,12/08/1988,18-Apr-2012,,Engineering,Senior Engineer,Active,Bengaluru,57500.0,8,n/a,,2
+E0711,DIVYA,Nair,,,"April 14, 1975",02/09/2009,2001-01-15,finance,Accountant,Terminated,Mumbai,86500,12,3,n/a,5
+E0861,Rahul,Joshi,rahul.joshi861@acmecorp.com,Male,2031-05-01,04/05/2022,,Human Resources,Recruiter,Active,Hyderabad,"Rs. 53,000",10,?,51,2

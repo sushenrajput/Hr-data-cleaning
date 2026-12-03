@@ -1,0 +1,52 @@
+step,issue,column,rows_affected,action
+2,Extra whitespace,first_name,132,Trimmed / collapsed spaces
+2,Extra whitespace,last_name,127,Trimmed / collapsed spaces
+2,Extra whitespace,gender,60,Trimmed / collapsed spaces
+2,Extra whitespace,department,88,Trimmed / collapsed spaces
+2,Extra whitespace,employment_status,77,Trimmed / collapsed spaces
+2,Extra whitespace,location,43,Trimmed / collapsed spaces
+2,Inconsistent name casing,first_name,149,Converted to Title Case
+2,Inconsistent name casing,last_name,127,Converted to Title Case
+2,Inconsistent email casing,email,37,Converted to lower case
+3,Placeholder for missing value,email,43,Converted to NaN
+3,Placeholder for missing value,gender,53,Converted to NaN
+3,Placeholder for missing value,date_of_birth,20,Converted to NaN
+3,Placeholder for missing value,hire_date,11,Converted to NaN
+3,Placeholder for missing value,job_title,20,Converted to NaN
+3,Placeholder for missing value,location,32,Converted to NaN
+3,Placeholder for missing value,salary,64,Converted to NaN
+3,Placeholder for missing value,bonus_pct,42,Converted to NaN
+3,Placeholder for missing value,performance_rating,85,Converted to NaN
+3,Placeholder for missing value,engagement_score,73,Converted to NaN
+3,Placeholder for missing value,absence_days,31,Converted to NaN
+4,Inconsistent category labels,department,302,Mapped variants to canonical labels (6 unique values remain)
+4,Inconsistent category labels,gender,405,Mapped variants to canonical labels (3 unique values remain)
+4,Inconsistent category labels,employment_status,157,Mapped variants to canonical labels (3 unique values remain)
+4,Inconsistent category labels,location,77,Mapped variants to canonical labels (6 unique values remain)
+5,Mixed date formats,date_of_birth,1045,Parsed 4 formats into one datetime type (YYYY-MM-DD)
+5,Mixed date formats,hire_date,1054,Parsed 4 formats into one datetime type (YYYY-MM-DD)
+5,Mixed date formats,termination_date,174,Parsed 4 formats into one datetime type (YYYY-MM-DD)
+5,"Salary stored as text ($, Rs., commas, '.0')",salary,199,Converted to numeric
+5,Numeric columns stored as text,bonus_pct/engagement_score/absence_days,1065,Converted to numeric
+5,Rating given as text,performance_rating,112,Mapped Poor..Excellent to 1..5
+6,Exact duplicate rows (after standardising),ALL,65,Removed
+6,Duplicate employee_id with differing values,employee_id,0,Kept the most complete record
+7,"Salary outside plausible range 10,000-500,000",salary,67,Set to NaN (invalid)
+7,Rating outside 1-5 scale,performance_rating,19,Set to NaN (invalid)
+7,Engagement score outside 0-100,engagement_score,10,Set to NaN (invalid)
+7,Absence days negative or > 60,absence_days,14,Set to NaN (invalid)
+7,Implausible age (<18 or >70),date_of_birth,10,Set to NaN (invalid)
+7,Hire date in the future,hire_date,10,Set to NaN (invalid)
+7,Termination date earlier than hire date,termination_date,8,Set to NaN (invalid)
+7,Active / On Leave employee has a termination date,termination_date,6,Removed termination date (status taken as authoritative)
+7,Invalid email format,email,40,Set to NaN (invalid)
+8,Missing job title,job_title,20,Filled with 'Unknown'
+8,Missing/invalid salary,salary,127,Imputed with median of same job title (flag: salary_imputed)
+8,Missing/invalid engagement score,engagement_score,80,Imputed with department median (flag: engagement_imputed)
+8,Missing/invalid value,absence_days,44,Imputed with overall median
+8,Missing/invalid value,bonus_pct,40,Imputed with overall median
+8,Missing category,gender,50,Filled with 'Not Specified'
+8,Missing category,location,30,Filled with 'Unknown'
+8,Missing/invalid performance rating,performance_rating,99,Left blank on purpose (not imputed - subjective manager judgement)
+8,Terminated employee without termination date,termination_date,8,Left blank and reported (cannot be derived)
+9,Derived columns added,"age, tenure_years",1000,Calculated from dates
