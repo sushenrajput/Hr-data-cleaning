@@ -1,0 +1,271 @@
+{
+ "n": 1000,
+ "leavers": 157,
+ "rate": 0.157,
+ "features": [
+  "salary",
+  "compa_ratio",
+  "bonus_pct",
+  "performance_rating",
+  "engagement_score",
+  "absence_days",
+  "years_since_hire",
+  "department",
+  "job_title",
+  "location"
+ ],
+ "train_n": 750,
+ "test_n": 250,
+ "train_leavers": 118,
+ "test_leavers": 39,
+ "baseline_accuracy": 0.844,
+ "tuning": {
+  "Logistic regression": {
+   "best_params": {
+    "C": 0.1
+   },
+   "cv_auc": 0.4971264914349474,
+   "cv_auc_std": 0.058435125162146453,
+   "grid_size": 5
+  },
+  "Decision tree": {
+   "best_params": {
+    "max_depth": 5,
+    "min_samples_leaf": 20
+   },
+   "cv_auc": 0.5403537872983268,
+   "cv_auc_std": 0.08422011913575415,
+   "grid_size": 12
+  },
+  "Random forest": {
+   "best_params": {
+    "max_depth": 8,
+    "min_samples_leaf": 20
+   },
+   "cv_auc": 0.5198712932622553,
+   "cv_auc_std": 0.05550321452609102,
+   "grid_size": 9
+  }
+ },
+ "nested_cv": {
+  "Logistic regression": {
+   "scores": [
+    0.50753960679519,
+    0.4821530826493606,
+    0.5182286695934338,
+    0.543154761904762,
+    0.41927083333333337
+   ],
+   "mean": 0.49406939085521595,
+   "std": 0.042216853805804526
+  },
+  "Decision tree": {
+   "scores": [
+    0.5730101164344341,
+    0.5117388814659285,
+    0.47690398931093714,
+    0.43796502976190466,
+    0.4733072916666667
+   ],
+   "mean": 0.49458506172797423,
+   "std": 0.0456419425041279
+  },
+  "Random forest": {
+   "scores": [
+    0.5543042565375071,
+    0.5105936247375453,
+    0.46898263027295284,
+    0.5359002976190476,
+    0.4895833333333333
+   ],
+   "mean": 0.5118728285000772,
+   "std": 0.03071082030351865
+  }
+ },
+ "flag_share": 0.2,
+ "test": {
+  "Logistic regression": {
+   "auc": 0.5230283144975088,
+   "auc_ci": [
+    0.42562126245847176,
+    0.6202158595823842
+   ],
+   "perm_p": 0.328335832083958,
+   "pr_auc": 0.167795733730299,
+   "threshold": 0.5773098068930107,
+   "accuracy": 0.716,
+   "balanced_accuracy": 0.5391299064284847,
+   "precision": 0.2037037037037037,
+   "recall": 0.28205128205128205,
+   "f1": 0.23655913978494625,
+   "tn": 168,
+   "fp": 43,
+   "fn": 28,
+   "tp": 11
+  },
+  "Decision tree": {
+   "auc": 0.5195041924899744,
+   "auc_ci": [
+    0.4278086878358265,
+    0.6174267940199335
+   ],
+   "perm_p": 0.33933033483258374,
+   "pr_auc": 0.16432560970911056,
+   "threshold": 0.6146371090191318,
+   "accuracy": 0.704,
+   "balanced_accuracy": 0.5111192125410134,
+   "precision": 0.16981132075471697,
+   "recall": 0.23076923076923078,
+   "f1": 0.1956521739130435,
+   "tn": 167,
+   "fp": 44,
+   "fn": 30,
+   "tp": 9
+  },
+  "Random forest": {
+   "auc": 0.5738242799854174,
+   "auc_ci": [
+    0.477445211038961,
+    0.6669846832814122
+   ],
+   "perm_p": 0.06946526736631684,
+   "pr_auc": 0.18519897514039488,
+   "threshold": 0.49784514305888866,
+   "accuracy": 0.72,
+   "balanced_accuracy": 0.5205978855267955,
+   "precision": 0.1836734693877551,
+   "recall": 0.23076923076923078,
+   "f1": 0.20454545454545456,
+   "tn": 171,
+   "fp": 40,
+   "fn": 30,
+   "tp": 9
+  },
+  "Baseline (nobody leaves)": {
+   "auc": 0.5,
+   "accuracy": 0.844,
+   "recall": 0.0,
+   "precision": 0.0
+  }
+ },
+ "best_model": "Decision tree",
+ "importance": [
+  {
+   "feature": "department",
+   "mean": 0.04176,
+   "std": 0.02474
+  },
+  {
+   "feature": "job_title",
+   "mean": 0.01632,
+   "std": 0.01081
+  },
+  {
+   "feature": "performance_rating",
+   "mean": 0.0109,
+   "std": 0.02052
+  },
+  {
+   "feature": "absence_days",
+   "mean": 0.00877,
+   "std": 0.01732
+  },
+  {
+   "feature": "years_since_hire",
+   "mean": 0.00105,
+   "std": 0.02793
+  },
+  {
+   "feature": "compa_ratio",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "feature": "bonus_pct",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "feature": "salary",
+   "mean": -0.00112,
+   "std": 0.00355
+  },
+  {
+   "feature": "location",
+   "mean": -0.00308,
+   "std": 0.01647
+  },
+  {
+   "feature": "engagement_score",
+   "mean": -0.00869,
+   "std": 0.03686
+  }
+ ],
+ "gains_top20": 0.23076923076923078,
+ "gains_top10": 0.10256410256410256,
+ "salary": {
+  "Baseline (mean salary)": {
+   "r2": -1.0938933627580028e-05,
+   "rmse": 21504.52386256498,
+   "mae": 17252.917102055035,
+   "cv_r2": -0.008352797601229067
+  },
+  "Ridge regression": {
+   "r2": 0.19005704944772006,
+   "rmse": 19353.28404511297,
+   "mae": 16486.173708785307,
+   "cv_r2": 0.21711869868347627
+  },
+  "Random forest": {
+   "r2": 0.18803606038917975,
+   "rmse": 19377.414390888945,
+   "mae": 16141.574769214732,
+   "cv_r2": 0.19751389107830503
+  },
+  "n_train": 693,
+  "n_test": 232
+ },
+ "salary_best": "Ridge regression",
+ "salary_importance": [
+  {
+   "feature": "department",
+   "mean": 0.28431,
+   "std": 0.03526
+  },
+  {
+   "feature": "job_title",
+   "mean": 0.02339,
+   "std": 0.01609
+  },
+  {
+   "feature": "engagement_score",
+   "mean": 0.00333,
+   "std": 0.00499
+  },
+  {
+   "feature": "bonus_pct",
+   "mean": 0.00322,
+   "std": 0.00209
+  },
+  {
+   "feature": "years_since_hire",
+   "mean": 0.00026,
+   "std": 0.00033
+  },
+  {
+   "feature": "performance_rating",
+   "mean": -0.00029,
+   "std": 0.00033
+  },
+  {
+   "feature": "absence_days",
+   "mean": -0.00488,
+   "std": 0.00107
+  },
+  {
+   "feature": "location",
+   "mean": -0.02656,
+   "std": 0.01673
+  }
+ ]
+}
